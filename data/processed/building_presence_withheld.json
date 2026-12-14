@@ -1,0 +1,2659 @@
+{
+  "source_records": [
+    {
+      "official_id": "2000225718953454378600000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 180",
+      "height_m": 4.0,
+      "height_raw": 4.0,
+      "levels": 1,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          76.196042552765,
+          -523.151594858733
+        ],
+        [
+          65.92709701112472,
+          -521.9497645173687
+        ],
+        [
+          64.88823388621677,
+          -530.2077213698067
+        ],
+        [
+          75.29117610602407,
+          -531.2585506987525
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 4.0,
+      "height_basis": "official_A16",
+      "display_levels": 1,
+      "area_m2": 85.668,
+      "ground_z": 12.894098281860352,
+      "center": [
+        70.56716173924777,
+        -526.6796581142698
+      ],
+      "front_edge": [
+        2,
+        3
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225801513454324300000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 180",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim",
+        "suki"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          160.50555555411847,
+          -530.4712202533265
+        ],
+        [
+          146.53562296697055,
+          -528.4114541207673
+        ],
+        [
+          145.845710982132,
+          -533.7114267976722
+        ],
+        [
+          159.54564533871599,
+          -535.7611972312443
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 74.951,
+      "ground_z": 11.858076095581055,
+      "center": [
+        153.1340893214807,
+        -532.0913235254993
+      ],
+      "front_edge": [
+        1,
+        2
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225791503454314400000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 180",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim",
+        "suki"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          144.88369021052495,
+          -531.9484545679879
+        ],
+        [
+          141.8677024402714,
+          -531.3555061246152
+        ],
+        [
+          141.33275111048715,
+          -534.2164939210052
+        ],
+        [
+          144.3367384323501,
+          -534.775442797807
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 3,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 8.872,
+      "ground_z": 11.888837814331055,
+      "center": [
+        143.1045386447684,
+        -533.0824742444966
+      ],
+      "front_edge": [
+        1,
+        2
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225750523454163100000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 180",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim",
+        "suki"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          104.56721559038851,
+          -547.1059776187176
+        ],
+        [
+          100.02623934845906,
+          -546.5540527905105
+        ],
+        [
+          99.71728538663592,
+          -549.3500375114381
+        ],
+        [
+          104.26825973851373,
+          -549.7859630180756
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 3,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 12.597,
+      "ground_z": 10.145017623901367,
+      "center": [
+        102.14166022268782,
+        -548.2280075650779
+      ],
+      "front_edge": [
+        2,
+        3
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225774653454357400000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 180",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim",
+        "suki"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          118.6827711793012,
+          -525.184914063022
+        ],
+        [
+          118.31877313472796,
+          -525.1439200654277
+        ],
+        [
+          117.7908550837601,
+          -530.1308924517361
+        ],
+        [
+          134.2957712674688,
+          -532.2986180613516
+        ],
+        [
+          134.8806926869729,
+          -527.5526430484606
+        ],
+        [
+          121.13175929387216,
+          -525.5418730954407
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "roof_triangles": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          5,
+          0,
+          2
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 81.84,
+      "ground_z": 12.596738815307617,
+      "center": [
+        126.32456729462402,
+        -528.8417677500984
+      ],
+      "front_edge": [
+        2,
+        3
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225768383454396400000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 180",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim",
+        "suki"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          121.13175929387216,
+          -525.5418730954407
+        ],
+        [
+          121.18874239639263,
+          -524.4898797740461
+        ],
+        [
+          118.85875506012235,
+          -524.2369181272225
+        ],
+        [
+          118.6827711793012,
+          -525.184914063022
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 1.8,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 2.425,
+      "ground_z": 13.267206192016602,
+      "center": [
+        119.95860100280113,
+        -524.8373969185341
+      ],
+      "front_edge": [
+        3,
+        0
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225748713454026600000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 180",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim",
+        "suki"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          101.72739916737191,
+          -557.5229471732164
+        ],
+        [
+          99.9304107723292,
+          -557.4449759098934
+        ],
+        [
+          99.72344709699973,
+          -559.6679631569423
+        ],
+        [
+          96.85146198511939,
+          -559.3100107632345
+        ],
+        [
+          96.29653693304863,
+          -563.837986876606
+        ],
+        [
+          97.33653079398209,
+          -563.9199699801393
+        ],
+        [
+          97.27954116978799,
+          -564.5559662957676
+        ],
+        [
+          102.78851012850646,
+          -565.0838761219056
+        ],
+        [
+          102.80850151958293,
+          -564.5438796954695
+        ],
+        [
+          103.78049613465555,
+          -564.6428637411445
+        ],
+        [
+          104.287422283669,
+          -560.162888034014
+        ],
+        [
+          101.52043678081827,
+          -559.8279338331195
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "roof_triangles": [
+        [
+          8,
+          9,
+          10
+        ],
+        [
+          8,
+          6,
+          7
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          11,
+          0,
+          1
+        ],
+        [
+          10,
+          11,
+          8
+        ],
+        [
+          8,
+          5,
+          6
+        ],
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          11
+        ],
+        [
+          2,
+          5,
+          8
+        ],
+        [
+          8,
+          11,
+          2
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 41.277,
+      "ground_z": 9.102949142456055,
+      "center": [
+        100.30061700385376,
+        -562.00043745531
+      ],
+      "front_edge": [
+        2,
+        3
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225695533454211000000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 180",
+      "height_m": 9.7,
+      "height_raw": 9.7,
+      "levels": 2,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          55.079293978749774,
+          -529.5748797169654
+        ],
+        [
+          43.13835616852157,
+          -528.1050775158219
+        ],
+        [
+          39.148841777438065,
+          -557.2649301916827
+        ],
+        [
+          51.22877626068657,
+          -558.5857312882436
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 9.7,
+      "height_basis": "official_A16",
+      "display_levels": 2,
+      "area_m2": 354.797,
+      "ground_z": 12.67927360534668,
+      "center": [
+        47.14237061233732,
+        -543.419904954324
+      ],
+      "front_edge": [
+        0,
+        1
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225759593454335400000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 180",
+      "height_m": 4.2,
+      "height_raw": 4.2,
+      "levels": 1,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim",
+        "suki"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          104.66804251575377,
+          -536.1120551621425
+        ],
+        [
+          105.36095482693054,
+          -530.8340822834289
+        ],
+        [
+          124.46385433053365,
+          -533.1207663050736
+        ],
+        [
+          124.67082225010381,
+          -531.1687771079596
+        ],
+        [
+          110.77789131490863,
+          -529.2490087558981
+        ],
+        [
+          110.91486235120101,
+          -527.4640194563544
+        ],
+        [
+          106.85988463141257,
+          -527.0390860945918
+        ],
+        [
+          106.68791346839862,
+          -528.8000761179137
+        ],
+        [
+          103.30593110018526,
+          -528.3851321309339
+        ],
+        [
+          102.22805527615128,
+          -535.8150955581223
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          8,
+          9
+        ],
+        [
+          7,
+          5,
+          6
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          9,
+          0,
+          1
+        ],
+        [
+          7,
+          4,
+          5
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          1,
+          7,
+          8
+        ],
+        [
+          7,
+          1,
+          4
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "official_A16",
+      "display_levels": 1,
+      "area_m2": 66.048,
+      "ground_z": 12.084978103637695,
+      "center": [
+        120.43887942348097,
+        -532.1447717065166
+      ],
+      "front_edge": [
+        1,
+        2
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225819093454287600000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 180",
+      "height_m": 4.2,
+      "height_raw": 4.2,
+      "levels": 1,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim",
+        "suki"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          172.87053391482914,
+          -534.7199957948178
+        ],
+        [
+          169.07054869874264,
+          -533.933061040123
+        ],
+        [
+          168.49959690403193,
+          -536.7480497337529
+        ],
+        [
+          172.34258253889857,
+          -537.5809834829415
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "official_A16",
+      "display_levels": 1,
+      "area_m2": 11.29,
+      "ground_z": 10.866739273071289,
+      "center": [
+        170.69433916951454,
+        -535.7340227642853
+      ],
+      "front_edge": [
+        3,
+        0
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225755073454232900000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 180",
+      "height_m": 7.6,
+      "height_raw": 7.6,
+      "levels": 2,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim",
+        "suki"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          102.22805527615128,
+          -535.8150955581223
+        ],
+        [
+          103.25792250939412,
+          -527.8151369844563
+        ],
+        [
+          92.75197747742641,
+          -526.5383109021932
+        ],
+        [
+          91.9821076663793,
+          -534.4922657242278
+        ],
+        [
+          60.685271756810835,
+          -530.7097836576286
+        ],
+        [
+          59.20746106709703,
+          -542.1127247539116
+        ],
+        [
+          73.1923877246154,
+          -543.8014933306258
+        ],
+        [
+          73.24137903525843,
+          -543.2694963909453
+        ],
+        [
+          100.02623934845906,
+          -546.5540527905105
+        ],
+        [
+          104.56721559038851,
+          -547.1059776187176
+        ],
+        [
+          140.51202735709376,
+          -551.4633826659992
+        ],
+        [
+          140.47103597398382,
+          -551.9943794902647
+        ],
+        [
+          154.24896488536615,
+          -553.7321509509347
+        ],
+        [
+          155.72577652905602,
+          -542.3902094203513
+        ],
+        [
+          104.66804251575377,
+          -536.1120551621425
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "roof_triangles": [
+        [
+          10,
+          13,
+          14
+        ],
+        [
+          10,
+          11,
+          12
+        ],
+        [
+          3,
+          7,
+          8
+        ],
+        [
+          7,
+          5,
+          6
+        ],
+        [
+          7,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          12,
+          13,
+          10
+        ],
+        [
+          0,
+          3,
+          8
+        ],
+        [
+          4,
+          5,
+          7
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          9,
+          10,
+          14
+        ],
+        [
+          14,
+          0,
+          8
+        ],
+        [
+          8,
+          9,
+          14
+        ]
+      ],
+      "display_height_m": 7.6,
+      "height_basis": "official_A16",
+      "display_levels": 2,
+      "area_m2": 1145.039,
+      "ground_z": 11.082437515258789,
+      "center": [
+        94.33243747723404,
+        -539.112389958027
+      ],
+      "front_edge": [
+        5,
+        6
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "1985225535893452265500000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 165-11",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 2,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          -107.49423634537379,
+          -740.6879090665025
+        ],
+        [
+          -104.17131300852634,
+          -737.3098812866956
+        ],
+        [
+          -111.45037696516374,
+          -729.9150486143772
+        ],
+        [
+          -120.86415853266953,
+          -739.5641267425381
+        ],
+        [
+          -114.8431074161781,
+          -745.5669891553698
+        ],
+        [
+          -110.36620901021524,
+          -741.123950952664
+        ],
+        [
+          -108.5041942600219,
+          -742.9129088859772
+        ],
+        [
+          -106.99623121222248,
+          -741.2418972750893
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "roof_triangles": [
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          5,
+          0
+        ]
+      ],
+      "display_height_m": 6.2,
+      "height_basis": "estimated_official_levels_times_3.1m",
+      "display_levels": 2,
+      "area_m2": 129.524,
+      "ground_z": 19.039731979370117,
+      "center": [
+        -112.52228528023505,
+        -738.4370040146168
+      ],
+      "front_edge": [
+        1,
+        2
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "1947225833723451873200000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 152-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 1,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "nongshim",
+        "suki",
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          191.58914706934593,
+          -773.7129826019518
+        ],
+        [
+          186.30513170961058,
+          -770.328089800023
+        ],
+        [
+          179.12534376283293,
+          -780.5871285586618
+        ],
+        [
+          182.23135536466725,
+          -782.7410643646726
+        ],
+        [
+          182.37835549289593,
+          -782.8160615197849
+        ],
+        [
+          184.26336232825997,
+          -784.11002265563
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "roof_triangles": [
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "display_height_m": 3.1,
+      "height_basis": "estimated_official_levels_times_3.1m",
+      "display_levels": 1,
+      "area_m2": 78.908,
+      "ground_z": 6.723752975463867,
+      "center": [
+        185.3490773012452,
+        -777.1500555803068
+      ],
+      "front_edge": [
+        1,
+        2
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "2003225794863472432800000000",
+      "name": "3동",
+      "parcel_address": "세종특별자치시  조치원읍 신안리 173-14",
+      "height_m": 7.3,
+      "height_raw": 7.3,
+      "levels": 1,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "hongik"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          150.54137574034394,
+          1270.8386462433264
+        ],
+        [
+          152.56036340311402,
+          1270.704678890179
+        ],
+        [
+          153.9491206710518,
+          1285.5425936711254
+        ],
+        [
+          140.30519766020007,
+          1286.8553701080382
+        ],
+        [
+          138.93844056042144,
+          1271.9964558262145
+        ],
+        [
+          139.72443624195876,
+          1271.913468758692
+        ],
+        [
+          144.1484118954686,
+          1271.4485415267409
+        ],
+        [
+          144.41041009922628,
+          1271.4435456744395
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "roof_triangles": [
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          7,
+          0
+        ],
+        [
+          6,
+          7,
+          3
+        ],
+        [
+          2,
+          3,
+          7
+        ]
+      ],
+      "display_height_m": 7.3,
+      "height_basis": "official_A16",
+      "display_levels": 1,
+      "area_m2": 204.713,
+      "ground_z": 4.83949089050293,
+      "center": [
+        146.43831854784548,
+        1278.76952474867
+      ],
+      "front_edge": [
+        1,
+        2
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "2003225806893472263400000000",
+      "name": "1동",
+      "parcel_address": "세종특별자치시  조치원읍 신안리 173-14",
+      "height_m": 7.2,
+      "height_raw": 7.2,
+      "levels": 1,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "hongik"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          147.36061602074187,
+          1256.973696322355
+        ],
+        [
+          166.06655564153334,
+          1252.2950235863682
+        ],
+        [
+          169.42529616871616,
+          1267.3019680629368
+        ],
+        [
+          150.54137574034394,
+          1270.8386462433264
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 7.2,
+      "height_basis": "official_A16",
+      "display_levels": 1,
+      "area_m2": 284.754,
+      "ground_z": 6.033506393432617,
+      "center": [
+        158.40740972241557,
+        1262.1378321926459
+      ],
+      "front_edge": [
+        2,
+        3
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "2003225794363472285500000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 신안리 173-14",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "hongik"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          150.54137574034394,
+          1270.8386462433264
+        ],
+        [
+          144.41041009922628,
+          1271.4435456744395
+        ],
+        [
+          141.47265035199234,
+          1257.4696003566496
+        ],
+        [
+          147.1106303910201,
+          1256.171698184451
+        ],
+        [
+          147.36061602074187,
+          1256.973696322355
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "roof_triangles": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          4,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 87.755,
+      "ground_z": 5.898366928100586,
+      "center": [
+        145.94291221489883,
+        1264.154123299988
+      ],
+      "front_edge": [
+        2,
+        3
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "1942225526183461530900000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 신안리 352",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 1,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          -118.21282056890777,
+          194.47818902577274
+        ],
+        [
+          -124.14279466334847,
+          195.5280884624226
+        ],
+        [
+          -126.26057608230622,
+          182.5531487338012
+        ],
+        [
+          -120.23360646283254,
+          181.74424907536013
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 3.1,
+      "height_basis": "estimated_official_levels_times_3.1m",
+      "display_levels": 1,
+      "area_m2": 78.773,
+      "ground_z": 13.921857833862305,
+      "center": [
+        -122.22319916998296,
+        188.51566887978697
+      ],
+      "front_edge": [
+        3,
+        0
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225760263449539500000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          110.26948479856947,
+          -1013.4255330319866
+        ],
+        [
+          113.81145625576028,
+          -1013.2164790101815
+        ],
+        [
+          113.5023705267522,
+          -1007.6065242076293
+        ],
+        [
+          109.91140272610937,
+          -1008.026577480603
+        ],
+        [
+          110.06844353515771,
+          -1010.7015557744307
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "roof_triangles": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          4,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 3,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 19.791,
+      "ground_z": 6.213174819946289,
+      "center": [
+        111.79456355389237,
+        -1009.3640666275169
+      ],
+      "front_edge": [
+        2,
+        3
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225757813449524100000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          110.26948479856947,
+          -1013.4255330319866
+        ],
+        [
+          110.06844353515771,
+          -1010.7015557744307
+        ],
+        [
+          108.58345582248876,
+          -1010.8095782772289
+        ],
+        [
+          108.75849582758383,
+          -1013.441556600621
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 1.8,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 4.023,
+      "ground_z": 6.398122787475586,
+      "center": [
+        109.42169671524094,
+        -1012.1175556546077
+      ],
+      "front_edge": [
+        1,
+        2
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225756513449632800000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          111.37932139329496,
+          -1003.5055869906209
+        ],
+        [
+          111.26524814736331,
+          -998.780622763792
+        ],
+        [
+          104.87429597965092,
+          -998.9237219222123
+        ],
+        [
+          104.99636998178903,
+          -1003.7006856437074
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 30.364,
+      "ground_z": 6.91465950012207,
+      "center": [
+        108.12842615123014,
+        -1001.2146544564166
+      ],
+      "front_edge": [
+        3,
+        0
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225750883449719100000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          100.82513448875397,
+          -986.7778727666009
+        ],
+        [
+          99.41931912550353,
+          -997.9178146694321
+        ],
+        [
+          104.14929071295774,
+          -998.2577380755101
+        ],
+        [
+          105.63911188216298,
+          -987.52679191262
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 52.972,
+      "ground_z": 7.821809768676758,
+      "center": [
+        102.49638465410702,
+        -992.722303291026
+      ],
+      "front_edge": [
+        3,
+        0
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225751893449793400000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          100.82513448875397,
+          -986.7778727666009
+        ],
+        [
+          101.01812276249984,
+          -986.1178744873614
+        ],
+        [
+          109.56908460101113,
+          -987.5747299615177
+        ],
+        [
+          110.17204874538584,
+          -985.561734988587
+        ],
+        [
+          99.62106627202593,
+          -981.8779268887592
+        ],
+        [
+          98.82410830812296,
+          -984.1969227016089
+        ],
+        [
+          98.30715640258859,
+          -987.0299104247242
+        ],
+        [
+          100.60814678759198,
+          -987.4638712332235
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "roof_triangles": [
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          6,
+          1
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 37.397,
+      "ground_z": 7.738122940063477,
+      "center": [
+        103.45856009615335,
+        -984.8793288450979
+      ],
+      "front_edge": [
+        1,
+        2
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "1984225750333449598700000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 1,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          105.16145899437834,
+          -1009.4546416678932
+        ],
+        [
+          104.44130817466066,
+          -999.5047245301539
+        ],
+        [
+          98.73035440142849,
+          -999.8548115385347
+        ],
+        [
+          99.42150432997732,
+          -1009.734729633783
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 3.1,
+      "height_basis": "estimated_official_levels_times_3.1m",
+      "display_levels": 1,
+      "area_m2": 56.99,
+      "ground_z": 7.70945930480957,
+      "center": [
+        101.9400926965678,
+        -1004.6547266032139
+      ],
+      "front_edge": [
+        3,
+        0
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225757913449700600000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          112.53210355647025,
+          -990.132665110752
+        ],
+        [
+          108.72212571962154,
+          -989.8127271410776
+        ],
+        [
+          107.95221005417989,
+          -994.8427030256717
+        ],
+        [
+          106.38221967223217,
+          -994.741728364781
+        ],
+        [
+          106.09227473419742,
+          -998.1227085887804
+        ],
+        [
+          110.98224643431604,
+          -998.5426289109746
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "roof_triangles": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          5,
+          0,
+          2
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 36.392,
+      "ground_z": 6.861574172973633,
+      "center": [
+        110.2139077937916,
+        -992.4371967377665
+      ],
+      "front_edge": [
+        0,
+        1
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225753393449483500000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          105.52150763571262,
+          -1012.7216125257546
+        ],
+        [
+          102.15953294961946,
+          -1012.8066646150546
+        ],
+        [
+          101.98963298660237,
+          -1019.1116219277028
+        ],
+        [
+          108.45358243907685,
+          -1018.8285226328298
+        ],
+        [
+          108.24450907090795,
+          -1014.0525602659909
+        ],
+        [
+          105.55652931277291,
+          -1014.1206019109813
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "roof_triangles": [
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 35.226,
+      "ground_z": 6.735322952270508,
+      "center": [
+        105.2056145030254,
+        -1016.4745622719056
+      ],
+      "front_edge": [
+        1,
+        2
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225747383449748100000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          100.06121680312208,
+          -991.6818494648323
+        ],
+        [
+          100.50815679418156,
+          -988.0568685351172
+        ],
+        [
+          97.92016978797619,
+          -987.7079116167151
+        ],
+        [
+          97.4952300148725,
+          -991.3568920301041
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 3,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 9.519,
+      "ground_z": 8.334688186645508,
+      "center": [
+        98.99605032030551,
+        -989.7068802826107
+      ],
+      "front_edge": [
+        3,
+        0
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225746613449701100000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          97.4952300148725,
+          -991.3568920301041
+        ],
+        [
+          97.166231907584,
+          -991.3278973951237
+        ],
+        [
+          96.41632926466991,
+          -997.1978669258533
+        ],
+        [
+          99.29031233399292,
+          -997.4258202319033
+        ],
+        [
+          100.06121680312208,
+          -991.6818494648323
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "roof_triangles": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "display_height_m": 3,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 16.988,
+      "ground_z": 8.427576065063477,
+      "center": [
+        98.22986648587961,
+        -994.4398581953428
+      ],
+      "front_edge": [
+        1,
+        2
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225749883449436900000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          103.06466677458957,
+          -1021.7565860504401
+        ],
+        [
+          102.91463399029453,
+          -1019.5966039389605
+        ],
+        [
+          99.81466378533514,
+          -1020.0866490068729
+        ],
+        [
+          100.00469032968977,
+          -1021.8666332253488
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 3,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 6.119,
+      "ground_z": 7.047861099243164,
+      "center": [
+        101.4552362883399,
+        -1020.9216175286565
+      ],
+      "front_edge": [
+        2,
+        3
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "0000225746073449507600000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 142-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          100.2945152031316,
+          -1010.8257080999902
+        ],
+        [
+          95.33455403518747,
+          -1011.0457842717296
+        ],
+        [
+          95.05464192578802,
+          -1016.5257492423989
+        ],
+        [
+          99.94460846835864,
+          -1016.6166719331522
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "display_height_m": 3,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 27.734,
+      "ground_z": 8.049177169799805,
+      "center": [
+        97.65512895167298,
+        -1013.7857667570643
+      ],
+      "front_edge": [
+        3,
+        0
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    },
+    {
+      "official_id": "1958225950273451989600000000",
+      "name": "",
+      "parcel_address": "세종특별자치시  조치원읍 서창리 169-2",
+      "height_m": null,
+      "height_raw": 0.0,
+      "levels": 0,
+      "dataset_date": "2026-10-09",
+      "record_date": "2026-10-06",
+      "areas": [
+        "ku",
+        "suki",
+        "seochang"
+      ],
+      "source": "VWorld GIS건물통합정보, A16 높이(m)",
+      "part_index": 0,
+      "points": [
+        [
+          304.38621429834166,
+          -765.5472728067543
+        ],
+        [
+          303.789208132308,
+          -764.8822869510041
+        ],
+        [
+          306.46214232902275,
+          -761.9012664881884
+        ],
+        [
+          304.92812823323766,
+          -760.3043020282057
+        ],
+        [
+          297.332304521231,
+          -768.0923650988843
+        ],
+        [
+          299.62032366220956,
+          -770.3543129545869
+        ]
+      ],
+      "rings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "roof_triangles": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          5,
+          0,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "display_height_m": 4.2,
+      "height_basis": "assumed_mass_by_footprint_area_unverified",
+      "display_levels": 1,
+      "area_m2": 31.367,
+      "ground_z": 5.597177505493164,
+      "center": [
+        302.11328554137015,
+        -765.2147798788792
+      ],
+      "front_edge": [
+        5,
+        0
+      ],
+      "osm_match_id": null,
+      "osm_match_iou": 0,
+      "facade_basis": "procedural provisional, not observed",
+      "facade_color": null,
+      "roof_shape": "flat"
+    }
+  ],
+  "review": "output/reality_alignment_20261101/batch37-integration/presence-overrides.json"
+}

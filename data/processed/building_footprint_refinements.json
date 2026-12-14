@@ -1,0 +1,526 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "official_id": "2013226028523450910300000000",
+      "decision": "admit_mapped_display_footprint",
+      "source_anchor_xy": [
+        380.1263659567485,
+        -873.4703089353861
+      ],
+      "source_register_area_m2_A12": 119.7,
+      "source_height_m_A16": 13.0,
+      "original_geometry_area_m2": 0.08,
+      "osm_way_id": "777290438",
+      "osm_source_url": "https://www.openstreetmap.org/way/777290438",
+      "mapped_name": "크로바하우스",
+      "mapped_outline_xy": [
+        [
+          376.5950906302314,
+          -873.3779497895157
+        ],
+        [
+          386.0589148023573,
+          -869.7648279948044
+        ],
+        [
+          389.39560307198553,
+          -878.4326834551757
+        ],
+        [
+          379.9317706860602,
+          -882.0458088290761
+        ]
+      ],
+      "mapped_area_m2": 94.08696480251862,
+      "admitted_anchor_distance_m": 0,
+      "evidence_receipt": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/receipt.json",
+      "satellite_screenshot": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/micro-2013226028523450910300000000.png",
+      "review": "Register point lies in a unique mapped polygon; source address/nearby building/road arrangement and approximate roof outline agree with inspected NAVER satellite. Replaces0.08m2 source micro-polygon for display only. Roof eaves, balconies and wall boundary differ; no field-accuracy or all-facades claim.",
+      "height_review": "Retained A16 register height; imagery does not independently validate vertical dimensions.",
+      "facade_status": "procedural_unverified"
+    },
+    {
+      "official_id": "2012225506523451122300000000",
+      "decision": "admit_mapped_display_footprint",
+      "source_anchor_xy": [
+        -141.86524189818005,
+        -852.2856447516242
+      ],
+      "source_register_area_m2_A12": 217.21,
+      "source_height_m_A16": 13.0,
+      "original_geometry_area_m2": 0.08,
+      "osm_way_id": "895355657",
+      "osm_source_url": "https://www.openstreetmap.org/way/895355657",
+      "mapped_name": "",
+      "mapped_outline_xy": [
+        [
+          -129.37389586027712,
+          -845.4915589345619
+        ],
+        [
+          -141.52056477667065,
+          -846.5708436963614
+        ],
+        [
+          -141.2800228872802,
+          -849.2334481506841
+        ],
+        [
+          -145.38555558866938,
+          -849.6007726474782
+        ],
+        [
+          -144.9226977105136,
+          -854.8150642645778
+        ],
+        [
+          -147.60605141194537,
+          -855.0560875976225
+        ],
+        [
+          -146.97696880367585,
+          -862.0121400367934
+        ],
+        [
+          -128.0413847246964,
+          -860.3245050352416
+        ]
+      ],
+      "mapped_area_m2": 250.8465786386514,
+      "admitted_anchor_distance_m": 0,
+      "evidence_receipt": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/receipt.json",
+      "satellite_screenshot": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/micro-2012225506523451122300000000.png",
+      "review": "Register point lies in a unique mapped polygon; source address/nearby building/road arrangement and approximate roof outline agree with inspected NAVER satellite. Replaces0.08m2 source micro-polygon for display only. Roof eaves, balconies and wall boundary differ; no field-accuracy or all-facades claim.",
+      "height_review": "Retained A16 register height; imagery does not independently validate vertical dimensions.",
+      "facade_status": "procedural_unverified"
+    },
+    {
+      "official_id": "2013226017463450875600000000",
+      "decision": "admit_mapped_display_footprint",
+      "source_anchor_xy": [
+        369.069499240868,
+        -876.9414573333343
+      ],
+      "source_register_area_m2_A12": 119.7,
+      "source_height_m_A16": 13.0,
+      "original_geometry_area_m2": 0.08,
+      "osm_way_id": "777290437",
+      "osm_source_url": "https://www.openstreetmap.org/way/777290437",
+      "mapped_name": "",
+      "mapped_outline_xy": [
+        [
+          366.44413595154765,
+          -877.5812963870121
+        ],
+        [
+          369.85258426363,
+          -886.3155244604568
+        ],
+        [
+          378.0562328363012,
+          -883.1390259019099
+        ],
+        [
+          374.64777738324483,
+          -874.4048010004917
+        ]
+      ],
+      "mapped_area_m2": 82.47943055756997,
+      "admitted_anchor_distance_m": 0,
+      "evidence_receipt": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/receipt.json",
+      "satellite_screenshot": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/micro-2013226017463450875600000000.png",
+      "review": "Register point lies in a unique mapped polygon; source address/nearby building/road arrangement and approximate roof outline agree with inspected NAVER satellite. Replaces0.08m2 source micro-polygon for display only. Roof eaves, balconies and wall boundary differ; no field-accuracy or all-facades claim.",
+      "height_review": "Retained A16 register height; imagery does not independently validate vertical dimensions.",
+      "facade_status": "procedural_unverified"
+    },
+    {
+      "official_id": "2013226157003450667400000000",
+      "decision": "admit_mapped_display_footprint",
+      "source_anchor_xy": [
+        508.60483041458065,
+        -897.7601197214099
+      ],
+      "source_register_area_m2_A12": 135.85,
+      "source_height_m_A16": 12.1,
+      "original_geometry_area_m2": 0.08,
+      "osm_way_id": "1152878669",
+      "osm_source_url": "https://www.openstreetmap.org/way/1152878669",
+      "mapped_name": "킹덤빌딩",
+      "mapped_outline_xy": [
+        [
+          499.60400639194995,
+          -893.1228220570483
+        ],
+        [
+          500.3406283661607,
+          -902.8971852643881
+        ],
+        [
+          506.4554755978461,
+          -904.2323873013956
+        ],
+        [
+          513.9997050890524,
+          -899.0047934200848
+        ],
+        [
+          506.523236386216,
+          -888.3188334596343
+        ]
+      ],
+      "mapped_area_m2": 144.1352459811305,
+      "admitted_anchor_distance_m": 0,
+      "evidence_receipt": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/receipt.json",
+      "satellite_screenshot": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/micro-2013226157003450667400000000.png",
+      "review": "Register point lies in a unique mapped polygon; source address/nearby building/road arrangement and approximate roof outline agree with inspected NAVER satellite. Replaces0.08m2 source micro-polygon for display only. Roof eaves, balconies and wall boundary differ; no field-accuracy or all-facades claim.",
+      "height_review": "Retained A16 register height; imagery does not independently validate vertical dimensions.",
+      "facade_status": "procedural_unverified"
+    },
+    {
+      "official_id": "2013225385883452730400000000",
+      "decision": "admit_mapped_display_footprint",
+      "source_anchor_xy": [
+        -262.5119012387877,
+        -691.4726933026686
+      ],
+      "source_register_area_m2_A12": 149.4,
+      "source_height_m_A16": 11.8,
+      "original_geometry_area_m2": 0.08,
+      "osm_way_id": "856400997",
+      "osm_source_url": "https://www.openstreetmap.org/way/856400997",
+      "mapped_name": "",
+      "mapped_outline_xy": [
+        [
+          -269.9990110350773,
+          -680.0063834014582
+        ],
+        [
+          -262.58185168451746,
+          -680.1175861211959
+        ],
+        [
+          -262.61902598661254,
+          -682.6700450771023
+        ],
+        [
+          -260.2659601922205,
+          -682.6963674856815
+        ],
+        [
+          -259.5686213997251,
+          -685.5462744684191
+        ],
+        [
+          -257.6449938288715,
+          -685.5738681203802
+        ],
+        [
+          -257.7863166651514,
+          -695.2510179864476
+        ],
+        [
+          -270.2138466591714,
+          -695.0769746660953
+        ]
+      ],
+      "mapped_area_m2": 168.011152755516,
+      "admitted_anchor_distance_m": 0,
+      "evidence_receipt": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/receipt.json",
+      "satellite_screenshot": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/micro-2013225385883452730400000000.png",
+      "review": "Register point lies in a unique mapped polygon; source address/nearby building/road arrangement and approximate roof outline agree with inspected NAVER satellite. Replaces0.08m2 source micro-polygon for display only. Roof eaves, balconies and wall boundary differ; no field-accuracy or all-facades claim.",
+      "height_review": "Retained A16 register height; imagery does not independently validate vertical dimensions.",
+      "facade_status": "procedural_unverified"
+    },
+    {
+      "official_id": "2012225807543452896600000000",
+      "decision": "admit_mapped_display_footprint",
+      "source_anchor_xy": [
+        159.14382868398383,
+        -674.8462026551715
+      ],
+      "source_register_area_m2_A12": 0.0,
+      "source_height_m_A16": 5.2,
+      "original_geometry_area_m2": 0.08,
+      "osm_way_id": "1075575112",
+      "osm_source_url": "https://www.openstreetmap.org/way/1075575112",
+      "mapped_name": "",
+      "mapped_outline_xy": [
+        [
+          151.48573783235042,
+          -663.7336768128444
+        ],
+        [
+          149.80973231926328,
+          -677.6101880419883
+        ],
+        [
+          162.11590703568072,
+          -679.082358698186
+        ],
+        [
+          163.7918930176529,
+          -665.2058449954493
+        ]
+      ],
+      "mapped_area_m2": 173.23400103508604,
+      "admitted_anchor_distance_m": 0,
+      "evidence_receipt": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/receipt.json",
+      "satellite_screenshot": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/micro-2012225807543452896600000000.png",
+      "review": "Register point lies in a unique mapped polygon; source address/nearby building/road arrangement and approximate roof outline agree with inspected NAVER satellite. Replaces0.08m2 source micro-polygon for display only. Roof eaves, balconies and wall boundary differ; no field-accuracy or all-facades claim.",
+      "height_review": "Retained A16 register height; imagery does not independently validate vertical dimensions.",
+      "facade_status": "procedural_unverified"
+    },
+    {
+      "official_id": "2013225906943453870500000000",
+      "decision": "admit_mapped_display_footprint",
+      "source_anchor_xy": [
+        258.5475924528582,
+        -577.4533448537113
+      ],
+      "source_register_area_m2_A12": 137.75,
+      "source_height_m_A16": 14.8,
+      "original_geometry_area_m2": 0.08,
+      "osm_way_id": "1556713452",
+      "osm_source_url": "https://www.openstreetmap.org/way/1556713452",
+      "mapped_name": "",
+      "mapped_outline_xy": [
+        [
+          263.8922367132618,
+          -569.0464361151098
+        ],
+        [
+          278.5647409950907,
+          -574.9834477571421
+        ],
+        [
+          276.015947109001,
+          -581.2277697778773
+        ],
+        [
+          269.54859262990067,
+          -578.6172959794058
+        ],
+        [
+          267.84343885449925,
+          -582.7838926430559
+        ],
+        [
+          261.6448173582612,
+          -580.2835721914307
+        ],
+        [
+          256.3956726529286,
+          -578.1576819652691
+        ],
+        [
+          259.3885194420873,
+          -570.8245004526107
+        ],
+        [
+          262.63118854162167,
+          -572.1463603426237
+        ]
+      ],
+      "mapped_area_m2": 174.39763158086544,
+      "admitted_anchor_distance_m": 0,
+      "evidence_receipt": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/receipt.json",
+      "satellite_screenshot": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/micro-2013225906943453870500000000.png",
+      "review": "Register point lies in a unique mapped polygon; source address/nearby building/road arrangement and approximate roof outline agree with inspected NAVER satellite. Replaces0.08m2 source micro-polygon for display only. Roof eaves, balconies and wall boundary differ; no field-accuracy or all-facades claim.",
+      "height_review": "Retained A16 register height; imagery does not independently validate vertical dimensions.",
+      "facade_status": "procedural_unverified"
+    },
+    {
+      "official_id": "2013225973493460200400000000",
+      "decision": "admit_mapped_display_footprint",
+      "source_anchor_xy": [
+        325.0861918566952,
+        55.53214230723097
+      ],
+      "source_register_area_m2_A12": 238.77,
+      "source_height_m_A16": 18.3,
+      "original_geometry_area_m2": 0.08,
+      "osm_way_id": "1549866750",
+      "osm_source_url": "https://www.openstreetmap.org/way/1549866750",
+      "mapped_name": "",
+      "mapped_outline_xy": [
+        [
+          322.5945218730776,
+          64.55839758913498
+        ],
+        [
+          337.8756273612962,
+          55.23869233264122
+        ],
+        [
+          333.21984313995927,
+          47.667391605093144
+        ],
+        [
+          317.93872940636356,
+          56.98710508039221
+        ]
+      ],
+      "mapped_area_m2": 159.08840775401666,
+      "admitted_anchor_distance_m": 0,
+      "evidence_receipt": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/receipt.json",
+      "satellite_screenshot": "data/raw/map_verification/reality_alignment_20261031/micro-footprints/micro-2013225973493460200400000000.png",
+      "review": "Register point lies in a unique mapped polygon; source address/nearby building/road arrangement and approximate roof outline agree with inspected NAVER satellite. Replaces0.08m2 source micro-polygon for display only. Roof eaves, balconies and wall boundary differ; no field-accuracy or all-facades claim.",
+      "height_review": "Retained A16 register height; imagery does not independently validate vertical dimensions.",
+      "facade_status": "procedural_unverified"
+    }
+  ],
+  "held": [
+    {
+      "official_id": "2012226136303449594700000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "1410396830",
+      "source_center_xy": [
+        487.9146598001389,
+        -1005.0346727220458
+      ]
+    },
+    {
+      "official_id": "2013225300103462089900000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "1549619910",
+      "source_center_xy": [
+        -348.3029602086026,
+        244.47022067115176
+      ]
+    },
+    {
+      "official_id": "2013225289643462245500000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "1549619911",
+      "source_center_xy": [
+        -358.7661293208221,
+        260.02594449731987
+      ]
+    },
+    {
+      "official_id": "2013226125143451470100000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "777731492",
+      "source_center_xy": [
+        476.74779923158343,
+        -817.4971964964643
+      ]
+    },
+    {
+      "official_id": "2013226004173449936800000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "777731450",
+      "source_center_xy": [
+        355.78506576726795,
+        -970.8229904037144
+      ]
+    },
+    {
+      "official_id": "2013225787193468862700000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "857307750",
+      "source_center_xy": [
+        138.77293640762218,
+        921.7539786465641
+      ]
+    },
+    {
+      "official_id": "2013225876873453997900000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "1556713449",
+      "source_center_xy": [
+        228.47860730112006,
+        -564.7139080133638
+      ]
+    },
+    {
+      "official_id": "2013225385963452889100000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "856400996",
+      "source_center_xy": [
+        -262.4331505658629,
+        -675.6008063179906
+      ]
+    },
+    {
+      "official_id": "1989225744943469271200000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "477809325",
+      "source_center_xy": [
+        96.5185977280635,
+        962.6020212326839
+      ]
+    },
+    {
+      "official_id": "1989225736383469289300000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "477809325",
+      "source_center_xy": [
+        87.9616305517848,
+        964.4098739488109
+      ]
+    },
+    {
+      "official_id": "2013225849043454059700000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "1556713447",
+      "source_center_xy": [
+        200.65070910718345,
+        -558.5403887805587
+      ]
+    },
+    {
+      "official_id": "2013225976473459942800000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "1549866752",
+      "source_center_xy": [
+        328.06757460066,
+        29.769374573690584
+      ]
+    },
+    {
+      "official_id": "2013225736983463437700000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "1547462876",
+      "source_center_xy": [
+        88.56780434973189,
+        379.25610081877676
+      ]
+    },
+    {
+      "official_id": "2013225727363463049000000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "1547462868",
+      "source_center_xy": [
+        78.95248275555787,
+        340.3792301004287
+      ]
+    },
+    {
+      "official_id": "2013225579883451196400000000",
+      "status": "hold",
+      "reason": "No containing nearby OSM roof, or large registered/mapped-area difference, ambiguous building part, or overlap with another retained official footprint. No automatic nearest-polygon association.",
+      "candidate": "470917156",
+      "source_center_xy": [
+        -68.50388157728594,
+        -844.8745481037768
+      ]
+    }
+  ],
+  "source_registry_attribute_file": "output/reality_alignment_20261031/micro-source-attributes.json"
+}

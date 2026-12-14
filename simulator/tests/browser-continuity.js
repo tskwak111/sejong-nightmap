@@ -1,0 +1,34 @@
+async page => {
+ const assert=(v,m)=>{if(!v)throw Error(m)};
+ const ready=()=>page.waitForFunction(()=>window.nightmapDebug&&document.body.dataset.calculating==='false'&&document.querySelector('#loading').hidden,null,{timeout:60000});
+ const state=()=>page.evaluate(()=>({stats:nightmapDebug.stats,context:nightmapDebug.continuousContext,render:nightmapDebug.renderer,target:nightmapDebug.cameraTargetWorld,distance:nightmapDebug.cameraDistance,selectedId:nightmapDebug.selectedId}));
+ await page.reload();await ready();await page.waitForFunction(()=>nightmapDebug.continuousContext?.ready,null,{timeout:60000});
+ const expectedSourceMeshes=await page.evaluate(async()=>{const metadata=await(await fetch('data/all-overview.metadata.json')).json();return metadata.batches;});assert(expectedSourceMeshes>0,'empty overview metadata');
+ const first=await state();assert(first.context.visible&&first.context.batching?.sourceMeshes===expectedSourceMeshes&&first.context.meshes===first.context.batching.meshes,'continuous source not loaded');
+ await page.locator('#contextToggle').click();await page.waitForFunction(f=>!nightmapDebug.continuousContext.visible&&nightmapDebug.renderer.frame>f,first.render.frame);const isolated=await state();assert(JSON.stringify(first.stats)===JSON.stringify(isolated.stats),'context toggle changes numerical analysis');assert(first.context.batching.triangles>1500000&&first.render.triangles>isolated.render.triangles,'outside world geometry missing');
+ await page.locator('#contextToggle').click();await page.waitForFunction(()=>nightmapDebug.continuousContext.visible);const enabled=await state();assert(enabled.context.batching?.sourceMeshes===expectedSourceMeshes&&enabled.context.meshes===enabled.context.batching.meshes,'cached model duplicated');
+ const regions=[];for(const id of ['ku','hongik','nongshim','suki','seochang']){
+  await page.locator(`#regions button[data-id="${id}"]`).click();await ready();let s=await state();assert(s.context.regionId===id&&s.context.visible&&s.context.ready&&s.context.batching?.sourceMeshes===expectedSourceMeshes&&s.context.meshes===s.context.batching.meshes,'background not rebased for '+id);regions.push({id,offset:s.context.offset,samples:s.stats.samples});
+ }
+ if(await page.locator('#heatToggle').getAttribute('aria-pressed')==='true')await page.locator('#heatToggle').click();
+ await page.locator('.viewport').screenshot({path:'/Users/ss020/Dev/한두리/output/continuous_view_20261029/connected-neighborhood.png'});
+ const box=await page.locator('#scene canvas').boundingBox();await page.mouse.move(box.x+box.width*.5,box.y+box.height*.45);await page.mouse.wheel(0,2500);await page.waitForTimeout(350);const wide=await state();assert(wide.distance>650,'old camera zoom boundary remains');
+ await page.mouse.move(box.x+box.width*.75,box.y+box.height*.6);await page.mouse.down({button:'right'});await page.mouse.move(box.x+box.width*.3,box.y+box.height*.35,{steps:8});await page.mouse.up({button:'right'});await page.waitForTimeout(300);const panned=await state();assert(Math.hypot(panned.target[0]-wide.target[0],panned.target[1]-wide.target[1])>150,'camera cannot move into surrounding town');assert(panned.context.visible,'background lost while panning');
+ await page.locator('.viewport').screenshot({path:'/Users/ss020/Dev/한두리/output/continuous_view_20261029/connected-wide-view.png'});
+ await page.locator('#regions button[data-id="all"]').click();await ready();assert(!(await state()).context.visible,'night context leaks into all-area map');assert(await page.locator('#contextToggle').isHidden(),'local context toggle leaks into map UI');await page.locator('#overview3DView').click();await ready();assert(await page.locator('#overviewScene3D canvas').isVisible(),'whole3D broken');
+ await page.locator('#regions button[data-id="demo"]').click();await ready();await page.locator('#lightSelect').selectOption('public-security-39/modeled-head-1');const baseline=await state();await page.locator('#singleFailure').click();await ready();const off=await state();assert(off.stats.mean<baseline.stats.mean,'lighting controls stop working with context');
+ await page.locator('#powerNumber').fill('50.5');await page.locator('#powerNumber').press('Tab');await ready();assert((await page.evaluate(()=>nightmapDebug.controls[nightmapDebug.selectedId].powerPercent))===50.5,'decimal output lost');await page.locator('#resetState').click();await ready();
+ const clipping=await page.evaluate(async()=>{
+  const T=await import('/vendor/three/three.module.js'),{ContinuousContext}=await import('/continuous-context.js');
+  const scene=new T.Scene(),c=new ContinuousContext(scene,[0,0],()=>{},()=>{}),background=new T.Group();c.model=background;c.root.add(background);
+  const plane=new T.PlaneGeometry(200,200);plane.rotateX(-Math.PI/2);
+  const red=new T.MeshBasicMaterial({color:0xff0000,toneMapped:false,side:T.DoubleSide,clippingPlanes:c.planes,clipIntersection:true});const bg=new T.Mesh(plane,red);background.add(bg);
+  const green=new T.MeshBasicMaterial({color:0x00ff00,toneMapped:false,side:T.DoubleSide}),detail=new T.Mesh(plane.clone(),green);detail.position.y=.1;scene.add(detail);c.setRegion({id:'fixture',mode:'3d',center:[0,0],size:[20,20]},detail);
+  const renderer=new T.WebGLRenderer({preserveDrawingBuffer:true});renderer.localClippingEnabled=true;renderer.setSize(120,120);const camera=new T.OrthographicCamera(-60,60,60,-60,.1,100);camera.up.set(0,0,-1);camera.position.set(0,80,0);camera.lookAt(0,0,0);renderer.render(scene,camera);
+  const canvas=document.createElement('canvas');canvas.width=canvas.height=120;const ctx=canvas.getContext('2d');ctx.drawImage(renderer.domElement,0,0);const pixel=x=>Array.from(ctx.getImageData(x,60,1,1).data).slice(0,3);const result={inside:pixel(60),beforeEdge:pixel(94),afterEdge:pixel(96),outside:pixel(110)};
+  plane.dispose();detail.geometry.dispose();red.dispose();green.dispose();renderer.dispose();return result;
+ });assert(clipping.inside[1]===255&&clipping.beforeEdge[1]===255&&clipping.afterEdge[0]===255&&clipping.outside[0]===255,'overlap/gap at detailed/background clipping seam '+JSON.stringify(clipping));
+ await page.setViewportSize({width:390,height:844});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'mobile horizontal overflow');const button=await page.locator('#contextToggle').boundingBox();assert(button.x>=0&&button.x+button.width<=390,'mobile context button clipped');await page.setViewportSize({width:1600,height:1100});
+ await page.locator('#regions button[data-id="seochang"]').click();await ready();
+ return {regions,oneBackgroundReused:true,numericalStatsUnaffected:true,oldZoomLimitRemoved:wide.distance,panDistance:Math.hypot(panned.target[0]-wide.target[0],panned.target[1]-wide.target[1]),clipping,lightingControls:true,whole3D:true,mobile:true};
+}

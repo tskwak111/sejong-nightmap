@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sejong Nightmap - Lighting Simulator</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1018'/%3E%3Cpath d='M24 23A12 12 0 0 1 10 5a11 11 0 1 0 14 18' fill='%2370e1b6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+  <header><a class="brand" href="./"><span class="brand-icon" aria-hidden="true"></span><span>Sejong Nightmap<small>JOCHIWON LIGHT LAB</small></span></a>
+  </header>
+  <div class="workspace">
+    <aside class="navigation">
+      <p class="eyebrow">ANALYSIS AREA</p><h2>Jochiwon After Dark</h2>
+      <p class="muted">Adjust the lights and compare how pathways change.</p>
+      <nav id="regions" aria-label="Analysis area"></nav>
+      <div class="map-heading"><span>All Five Areas</span><span id="scopeCount">Loading map</span></div>
+      <canvas id="overview" width="480" height="480" aria-label="Overview map of all five areas"></canvas>
+      <div class="map-caption">Study area overview</div>
+      <div class="nav-bottom"><span class="source-line">Public geospatial data</span><p>A simulation based on public records, photo references, and model assumptions.</p></div>
+    </aside>
+    <main>
+      <div class="main-heading"><div><p class="eyebrow">LIGHTING SCENARIO</p><h1 id="regionTitle">Preparing simulation</h1></div><div class="view-buttons"><button id="orbitView" class="active">3D View</button><button id="walkView">Street View</button><button id="topView">Top View</button><button id="overview3DView" hidden aria-pressed="false">Full 3D</button></div></div>
+      <label class="mobile-region">Analysis area<select id="mobileRegion" aria-label="Select an analysis area"></select></label>
+      <p id="observedBuildingNote" class="coverage-note" hidden></p>
+      <section class="viewport" aria-label="Lighting simulation">
+        <div id="scene"></div>
+        <div id="overviewScene3D" hidden></div>
+        <canvas id="analysisMap" hidden aria-label="Brightness analysis map"></canvas>
+        <div class="viewport-top"><span id="sceneLabel" class="scene-label">NIGHT / SIMULATION</span><span id="sceneStatus" role="status">Loading map data</span></div>
+        <div id="loading" class="loading"><span class="spinner"></span><strong>Loading map and lighting data</strong><p id="loadMessage">Loading the 3D model.</p><button id="retryLoad" hidden>Retry</button></div>
+        <div class="viewport-controls"><button id="heatToggle" class="active" aria-pressed="true">Heatmap</button><button id="differenceToggle" aria-pressed="false">Compare</button><button id="contextToggle" class="active" aria-pressed="true">Surroundings</button><button id="resetCamera">Reset View</button></div>
+        <div class="legend"><span id="legendTitle">Relative brightness index</span><div id="legendBar" class="legend-bar"></div><div class="legend-ticks"><span id="legendLow">0</span><span id="legendMid">50</span><span id="legendHigh">100+</span></div></div>
+        <div id="viewInstructions" class="viewport-caption">Drag to orbit · Scroll to zoom · Right-drag to pan · Select a light</div>
+      </section>
+    </main>
+    <aside class="inspector">
+      <div class="inspector-heading"><p class="eyebrow">LIGHT CONTROL</p><h2>Lighting Controls</h2><span id="lightCount" class="muted">—</span></div>
+      <div class="demo-selection"><label class="field-label" for="lightSearch">Select a light</label><input id="lightSearch" type="search" aria-label="Search by name, address, or light ID" placeholder="Search name, address, or ID"><label class="sr-only" for="lightSelect">Selected light</label><select id="lightSelect" disabled></select></div>
+      <section class="demo-controls" aria-label="Basic lighting controls">
+        <div class="switch-row"><div><strong>Simulated light</strong><small id="powerSummary">Simulated on/off state</small></div><label class="switch"><input id="enabled" type="checkbox" aria-label="Simulated light" disabled><span></span></label></div>
+        <div class="control-heading"><label for="power">Light output</label><div><input id="powerNumber" type="number" min="0" max="500" step="0.1" value="100" aria-label="Light output percentage" disabled><span>%</span></div></div>
+        <input id="power" type="range" min="0" max="200" step="0.1" value="100" disabled><div class="range-labels"><span>0%</span><span>Baseline 100%</span><span>200%</span></div>
+        <div class="control-heading"><label for="azimuth">Beam direction</label><output id="azimuthValue">0°</output></div><input id="azimuth" type="range" min="0" max="360" step="1" disabled>
+      </section>
+      <section class="demo-scenarios" aria-label="Quick scenarios">
+        <p id="scenarioTitle" class="scenario-status" role="status">Baseline scenario</p>
+        <div class="button-grid"><button id="singleFailure" class="quiet danger-text" disabled>Switch Off Light</button><button id="reducePower">Area Output 70%</button><button id="addCandidate">Add Virtual Light</button><button id="resetState">Reset Scenario</button></div>
+        <div class="button-grid history-buttons"><button id="undoChange" disabled>Undo</button><button id="redoChange" disabled>Redo</button></div>
+      </section>
+      <details id="moreControls" class="inspector-more"><summary>Settings &amp; Saved Scenarios</summary>
+        <details id="lightInfo"><summary>Light details and location checks</summary><label class="field-label" for="qualityFilter">Filter by location</label><select id="qualityFilter"><option value="all">All lights</option><option value="blocked">Inside modeled buildings</option><option value="nearby">Nearby records, match unverified</option></select><p class="micro">The filter applies to this list only.</p><div id="lightEvidence" class="evidence-card">Select a light to see its height and source.</div></details>
+        <details id="aimDetails"><summary>Tilt and beam spread</summary><div class="two-controls"><div><label for="tilt">Tilt from vertical</label><input id="tilt" type="number" min="0" max="85" step="0.1" disabled><span>°</span></div><div><label for="beam">Full beam angle</label><input id="beam" type="number" min="5" max="170" step="0.1" disabled><span>°</span></div></div></details>
+        <details id="settingsDetails"><summary>Ambient light and analysis</summary><label class="field-label" for="ambient">Ambient light <output id="ambientValue">2</output></label><input id="ambient" type="range" min="0" max="50" step="0.1" value="2"><label class="field-label" for="threshold">Low-light threshold <span>Relative index</span></label><input id="threshold" type="number" min="0" max="200" step="0.5" value="10"><label class="check-row"><input id="occlusion" type="checkbox" checked>Include building and terrain occlusion</label><p class="micro">The model uses a uniform ambient light level. Actual indoor lighting is unverified.</p></details>
+        <details id="observationDetails"><summary>Field observations</summary><p id="observedSummary" class="micro">No field observation</p><p class="micro">These are manual observations from the recorded time.</p><label class="field-label" for="observedState">Observed state</label><select id="observedState"><option value="unknown">Unknown</option><option value="on">Observed on</option><option value="off">Observed off</option></select><label class="field-label" for="observedAt">Observation time</label><input id="observedAt" type="datetime-local"><label class="field-label" for="observationNote">Observation notes</label><input id="observationNote" type="text" maxlength="300" placeholder="Enter field observation notes"><div class="button-grid"><button id="recordObservation">Save Observation</button><button id="applyObservation">Apply to Model</button></div><div class="button-grid"><button id="exportObservations">Export Observations</button><button id="importObservations">Import Observations</button></div><button id="exportArchivedObservations" class="full quiet" hidden>Export Archived Observations</button><input id="observationFile" type="file" accept="application/json,.json" hidden><p class="micro">Observations are stored separately from lighting scenarios.</p></details>
+        <details id="scenarioDetails"><summary>Compare, save, and export</summary><button class="full quiet" id="setReference">Set Current State as Reference</button>
+<label class="field-label" for="scenarioName">Scenario name</label><input id="scenarioName" type="text" maxlength="120" value="My Lighting Plan">
+<button id="saveScenario" class="primary full">Save in This Browser</button>
+<div class="saved-row"><select id="savedScenarios" aria-label="Saved scenarios"><option value="">Saved scenarios</option></select><button id="loadScenario">Load</button></div>
+<div class="button-grid"><button id="exportScenario">Export Scenario</button><button id="importScenario">Import Scenario</button></div><input id="scenarioFile" type="file" accept="application/json,.json" hidden>
+<button id="exportArchivedScenarios" class="full quiet" hidden>Export Archived Scenarios &amp; Drafts</button>
+<h3 class="export-heading">Images and analysis</h3><button id="exportFigure" class="full">Export Comparison PNG</button><div class="button-grid"><button id="exportAnalysis">Export Analysis JSON</button><button id="exportCSV">Export Samples CSV</button></div><p class="micro">Exports include the model assumptions and fixed reference scale.</p></details>
+      </details>
+      <p id="saveStatus" class="micro" role="status">Drafts are saved in this browser.</p>
+    </aside>
+  </div>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <dialog id="helpDialog"><button id="closeHelp" class="dialog-close" aria-label="Close">×</button><p class="eyebrow">DATA & ASSUMPTIONS</p><h2>About this simulation</h2><p>Compare lighting scenarios using public geospatial data and photo references. <strong>Results are relative estimates. Current lighting levels and safety have not been verified.</strong></p><ul id="limitations"></ul><h3>Method and visualization</h3><p>The model samples roads and sidewalks on a 2.5 m grid in detailed areas and a 5 m grid on the full map. It accounts for distance, incidence angle, an assumed beam pattern, and occlusion from buildings and terrain. All areas and scenarios share a fixed index scale. The 3D preview approximates lighting and uses fewer rendered shadows on some devices. The analysis includes all modeled lights, and its heatmap uses a fixed color scale independent of camera exposure.</p><p>Output is a percentage of the modeled light output. Virtual lights represent possible locations with unverified installation feasibility. A single support can carry multiple modeled lights, and the model may omit existing fixtures.</p><p id="shadowPolicy">Checking 3D shadow support.</p><p>Full 3D overlays the road heatmap on buildings, terrain, and fields. Select a detailed area for a closer look at nighttime lighting, shadows, and building details.</p><p>Surroundings provides geographic context beyond the selected area. The background uses fixed shading. Select another area or open the full map to change the analysis area.</p><h3>Sources</h3><p>VWorld Integrated Building GIS (Oct 2026), Sejong City security light records (Aug 2026), © OpenStreetMap contributors (ODbL), Copernicus GLO30 DSM, Korean Farm Map, and NAVER Street View (Apr 2025). Original imagery references and records are retained in the project.</p><p class="micro" id="sourceBlend"></p></dialog>
+  <script>
+    import('./app.js').catch(error=>{
+      const loading=document.getElementById('loading');loading.hidden=false;
+      loading.querySelector('strong').textContent='Could not open the simulator';
+      loading.querySelector('.spinner').hidden=true;
+      document.getElementById('loadMessage').textContent='Reload the page to start the simulator.';
+      document.getElementById('sceneStatus').textContent='Startup failed';
+      document.body.dataset.calculating='error';
+      const old=document.getElementById('retryLoad'),retry=old.cloneNode(false);old.replaceWith(retry);
+      retry.hidden=false;retry.textContent='Reload Page';retry.onclick=()=>location.reload();
+      console.error('Nightmap could not start',error);
+    });
+  </script>
+</body>
+</html>

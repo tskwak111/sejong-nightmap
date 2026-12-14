@@ -1,0 +1,35 @@
+{
+  "dataset_date": "2026-10-09",
+  "retrieved_date": "2026-10-27",
+  "source_url": "https://www.vworld.kr/dtmk/dtmk_ntads_s002.do?svcCde=NA&dsId=18&sidoCd=36&fileGbnCd=AL",
+  "source_crs": "EPSG:5186",
+  "geojson_crs": "EPSG:4326",
+  "dbf_encoding": "cp949",
+  "selection": "representative interior point within bbox; individual SHP feature records, not household count",
+  "campus_bbox": [
+    127.282,
+    36.602,
+    127.299,
+    36.615
+  ],
+  "sample_bbox": [
+    127.2904,
+    36.6057,
+    127.2932,
+    36.6074
+  ],
+  "all_sejong_records": 77352,
+  "campus_records": 2845,
+  "campus_height_records": 750,
+  "sample_records": 89,
+  "sample_height_records": 46,
+  "sample_missing_height": 43,
+  "sample_model_parts": 89,
+  "sample_courtyards": 0,
+  "skipped_invalid_geometry_ids": [],
+  "osm_spatial_matches": 34,
+  "osm_height_comparisons": 22,
+  "osm_height_disagreements": [],
+  "raw_zip_sha256": "727aada2be02a4ccb3f083078d6ed3c071ceceacc5867236a7898c4dba1bbe15",
+  "limitation": "Register attributes and mapped footprints; no field survey, roof/facade detail or terrain."
+}

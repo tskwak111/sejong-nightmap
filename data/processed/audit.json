@@ -1,0 +1,42 @@
+{
+  "retrieved_date_kst": "2026-10-27",
+  "campus_bbox": [
+    127.282,
+    36.602,
+    127.299,
+    36.615
+  ],
+  "sample_bbox": [
+    127.2904,
+    36.6057,
+    127.2932,
+    36.6074
+  ],
+  "campus_building_selection": "centroid of closed OSM building ways; multipolygon relations not reconstructed",
+  "buildings": 1291,
+  "buildings_with_height": 289,
+  "sample_buildings": 53,
+  "sample_with_height": 31,
+  "sample_missing_height": 22,
+  "lamp_rows": 14101,
+  "lamp_invalid_coordinates": 0,
+  "jochiwon_lamp_rows": 43,
+  "campus_lamp_rows": 0,
+  "osm_lamp_nodes": 0,
+  "lamp_latitude_range": [
+    36.4431199,
+    36.5974322
+  ],
+  "source_files": {
+    "ku_sejong_osm.osm": {
+      "bytes": 5394121,
+      "sha256": "354cfd6d06ae82bd51f754d7589a4402378bc2bd09c840122b4fc7a2a4ca2fcc"
+    },
+    "sejong_streetlights_20260831.csv": {
+      "bytes": 1426366,
+      "sha256": "f1e206204e02fc13bae2890fc48aca62bc0c35ec63027fbc45f234fbed382e9c"
+    }
+  },
+  "vworld_status": "SHP download requires user login; not downloaded",
+  "simulation_status": "geometry prototype only; no lux prediction or installed streetlights"
+}

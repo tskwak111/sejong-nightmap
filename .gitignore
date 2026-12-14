@@ -1,0 +1,20 @@
+# Allowlist: only source, simulator and processed data are published.
+/*
+!/.gitignore
+!/README.md
+!/requirements-gis.txt
+!/나이트맵 사용 안내.txt
+!/나이트맵 실행.command
+!/scripts/
+!/simulator/
+!/data/
+/data/*
+!/data/processed/
+!/deploy/
+/deploy/vercel/public/
+/deploy/vercel/.vercel/
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+*.log

@@ -1,0 +1,204 @@
+{
+  "createdAtKst": "2026-12-03T15:29:14.685677+09:00",
+  "datasetId": "bcc2ed7759248bc19a46",
+  "geometryRevision": "c2bfe962f409a91c6a31",
+  "materialRevision": "2cc4ab02b28f290560d4",
+  "sourceBlend": "output/reality_alignment_20261031/batch29-integration/jochiwon_batch29_yard.blend",
+  "runtimeBytes": 156294289,
+  "packedBytes": 50333224,
+  "losslessOriginalRuntimeBytes": true,
+  "photosBlendsTestsLocalServerCredentialsExcluded": true,
+  "files": [
+    {
+      "path": "app.js",
+      "bytes": 77781,
+      "sha256": "5980e8c2cedae762ec1475c0648376e389cbd044cd1b8ad88c67c186ec93aa63"
+    },
+    {
+      "path": "atlas-shadows.js",
+      "bytes": 9185,
+      "sha256": "ce378f29bdf1e7c7f47ae3dc0c213651251558e8804d106cab13cee1f41388a0"
+    },
+    {
+      "path": "calculation-worker.js",
+      "bytes": 1058,
+      "sha256": "47687a4e69a1ea53217f0983cd61384ee1b18af6838b7360f59a41ccd3141cdc"
+    },
+    {
+      "path": "continuous-context.js",
+      "bytes": 4359,
+      "sha256": "93e8957c269e16bd225b0ca46657696c09c57c5d912471cd30d4661d53475f35"
+    },
+    {
+      "path": "data/all-overview.glb",
+      "bytes": 59099900,
+      "sha256": "9238de6a0f9ae456ea4b01072a177da3e57ace80901c8e065d834bd9865eba3d"
+    },
+    {
+      "path": "data/all-overview.metadata.json",
+      "bytes": 5768,
+      "sha256": "37a581eea18d01dc983334308ac5fc5c58d32f8cd2bded0bce7cf544d21384f9"
+    },
+    {
+      "path": "data/all.json",
+      "bytes": 4311914,
+      "sha256": "09912aa79cec733636c1a7e7b7a0ae6b8838df59e2d3fc88fedbd04eedd131c1"
+    },
+    {
+      "path": "data/demo.glb",
+      "bytes": 5986912,
+      "sha256": "8dc7a5879c8220b02514555973a8e5b8b5b8b3acbaee410c650af67ceadb5f51"
+    },
+    {
+      "path": "data/demo.json",
+      "bytes": 136176,
+      "sha256": "9d0e91dd669bf84ea0d4a6bf652e2f534274ad1df9994a760d6d1404c9ef6f08"
+    },
+    {
+      "path": "data/hongik.glb",
+      "bytes": 21120756,
+      "sha256": "f5f6f8f7792007dd814979f01883b3e0f8e419032064d55aa6c6f321d5186d7d"
+    },
+    {
+      "path": "data/hongik.json",
+      "bytes": 286722,
+      "sha256": "db09b05a4c4e1a136bb6b27d2e001ab0cb2ebd2c8aa59d900320d878d77c4b18"
+    },
+    {
+      "path": "data/ku.glb",
+      "bytes": 7282504,
+      "sha256": "9abb081acbe3951e6691af700c8f527f585c285857bc66b16b5c8173cc61c85d"
+    },
+    {
+      "path": "data/ku.json",
+      "bytes": 292387,
+      "sha256": "d75266949c46102332747911b98c3cbb76c5c1a23b5e655b35a5fe64abadfbcd"
+    },
+    {
+      "path": "data/manifest.json",
+      "bytes": 31270,
+      "sha256": "9197017aac320771f1c724b4691118cdf860ec78042c75b3bd11760275f18ed3"
+    },
+    {
+      "path": "data/nongshim.glb",
+      "bytes": 13131180,
+      "sha256": "aa63a3e717f1e05c50d5c89189be2313b7c7872abf497891a1dd724fed1b9caa"
+    },
+    {
+      "path": "data/nongshim.json",
+      "bytes": 296591,
+      "sha256": "8906fbb933afe7f0d1c13908989cb3020cb1afe9049db24b9a478cc1f0081caf"
+    },
+    {
+      "path": "data/overview.json",
+      "bytes": 1957736,
+      "sha256": "8f858fe1a91ddcb2ac866cfb4e6c5fcf8ccd8193d41dc3010958e93bfd0365e9"
+    },
+    {
+      "path": "data/seochang.glb",
+      "bytes": 26858060,
+      "sha256": "d0f83bf1d3b0f014ed460a261d12400af17b9ebb8a08cfdc1b3ef6cb074651a4"
+    },
+    {
+      "path": "data/seochang.json",
+      "bytes": 944719,
+      "sha256": "273328460f462d21dbec97fef29b9e7bb37be5a93893a54564227313ee861be0"
+    },
+    {
+      "path": "data/source-quality.json",
+      "bytes": 253997,
+      "sha256": "aa05a8c918d2add4531cc5c2a8968c656f3741706a3ee72ebd4725ef0e562c4c"
+    },
+    {
+      "path": "data/suki.glb",
+      "bytes": 11528840,
+      "sha256": "04b1cc131dc66f1fe068764c1333a792cf4e651d14d2f1a7d0f6d83d83da4460"
+    },
+    {
+      "path": "data/suki.json",
+      "bytes": 317918,
+      "sha256": "e2d9d5ac1e6d5f47a9940edfc0be3a255881fb9f446cb0634ac0dc340a9908c5"
+    },
+    {
+      "path": "data/surface-recipes.json",
+      "bytes": 102507,
+      "sha256": "25d6928601f7d0e66e18684b7f31b627f61eb1e0f6725c6a8795e0bf738e5528"
+    },
+    {
+      "path": "detail-mesh-batch.js",
+      "bytes": 2484,
+      "sha256": "b77b6450966b44bd18eeaf16350d38116452afb869cd1f3468fc1880f602f64c"
+    },
+    {
+      "path": "index.html",
+      "bytes": 12503,
+      "sha256": "303b4dce1cb6188c9e1c027e5e065dcb880773f62a53e2dfcdb1cca34c2a24ea"
+    },
+    {
+      "path": "lighting.js",
+      "bytes": 8651,
+      "sha256": "2e49d803605ff8a2aab29478c0fe38fe7ad2c017967ca1df9000144bc784088c"
+    },
+    {
+      "path": "observations.js",
+      "bytes": 1253,
+      "sha256": "fe1cfde928cc520291120eec4f9fb3758cce7abf451e163a6a53bb334de1a042"
+    },
+    {
+      "path": "overview-3d.js",
+      "bytes": 8942,
+      "sha256": "942b40330197f2de8f99fa9623d917de80c2ff53048534eb3f1bf965b2272501"
+    },
+    {
+      "path": "procedural-surfaces.js",
+      "bytes": 3962,
+      "sha256": "632a6974d15f40ee6589da13b59e741bfb33918a6088cf6686e42714bdf8cf93"
+    },
+    {
+      "path": "static-overview-batch.js",
+      "bytes": 5580,
+      "sha256": "a45e8d84b0ae8703cb4b2884321cd972a941ae46bddb85718a0cb2a9787103c1"
+    },
+    {
+      "path": "storage-backup.js",
+      "bytes": 1605,
+      "sha256": "3c4ef014be0dd4d47c2894a317401ad2fb8b4444aa7014c8dbf7cf9301f3e382"
+    },
+    {
+      "path": "style.css",
+      "bytes": 14439,
+      "sha256": "128dcfeb45e4433e880ea546b538536792ef46e8b64a19becd5fb745d18dccaa"
+    },
+    {
+      "path": "vendor/three/LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "vendor/three/addons/controls/OrbitControls.js",
+      "bytes": 38703,
+      "sha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c"
+    },
+    {
+      "path": "vendor/three/addons/loaders/GLTFLoader.js",
+      "bytes": 114739,
+      "sha256": "67ac5551fdafa6e349bd80c8f8e5e39c136d6b2fb1ad647db9abb21dc86f9e4a"
+    },
+    {
+      "path": "vendor/three/addons/utils/BufferGeometryUtils.js",
+      "bytes": 35539,
+      "sha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751"
+    },
+    {
+      "path": "vendor/three/three.core.js",
+      "bytes": 1403455,
+      "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20"
+    },
+    {
+      "path": "vendor/three/three.module.js",
+      "bytes": 603113,
+      "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+    }
+  ],
+  "changeScope": "Small follow-up lift to dark 3D surfaces and the full map palette. Same light output, heatmap scale, and analysis assets."
+}

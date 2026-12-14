@@ -1,0 +1,106 @@
+{
+  "importedAt": "2026-10-28T17:06:15.942249+00:00",
+  "files": [
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/manifest.json",
+      "sha256": "e7a75ce780de4f59eac32e5a05995a768bd83f772d79a1c409c7136cdb6d801f",
+      "bytes": 999,
+      "local_file": "data/raw/aside/overnight/objects/e7a75ce780de4f59eac32e5a05995a768bd83f772d79a1c409c7136cdb6d801f.json"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-115/coordinate-map-original.png",
+      "sha256": "1b3ebf6d0317ac16a056457601aa67b5f7b79378e7cf6e6fcd54984fcf48a796",
+      "bytes": 902321,
+      "local_file": "data/raw/aside/overnight/objects/1b3ebf6d0317ac16a056457601aa67b5f7b79378e7cf6e6fcd54984fcf48a796.png"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-115/independent-review.v1.json",
+      "sha256": "15d647858f2352e7e7c5d5b297a1476fb66d41a0c35b67a172b1e4221a526153",
+      "bytes": 779,
+      "local_file": "data/raw/aside/overnight/objects/15d647858f2352e7e7c5d5b297a1476fb66d41a0c35b67a172b1e4221a526153.json"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-115/new-road-lamp-original.png",
+      "sha256": "7bbfd7c525d96e017447dc90c62066381f3ac323db9d647184eb0157e7947d69",
+      "bytes": 5569141,
+      "local_file": "data/raw/aside/overnight/objects/7bbfd7c525d96e017447dc90c62066381f3ac323db9d647184eb0157e7947d69.png"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-115/observation.v1.json",
+      "sha256": "478d482168b55e0fb5f7480216414885833da0a87e49a39fbcf257e9005753c8",
+      "bytes": 2819,
+      "local_file": "data/raw/aside/overnight/objects/478d482168b55e0fb5f7480216414885833da0a87e49a39fbcf257e9005753c8.json"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-115/viewpoint-map-original.png",
+      "sha256": "b1f87bc7836a16d3088ea11b3660ad52bab09eef67c6f2f7554f6673bf684db5",
+      "bytes": 1710050,
+      "local_file": "data/raw/aside/overnight/objects/b1f87bc7836a16d3088ea11b3660ad52bab09eef67c6f2f7554f6673bf684db5.png"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-190/coordinate-map-original.png",
+      "sha256": "78f979de1dfebfd9751cf5635d8bba2cdebc69400c9d2f02594ffaa45201e010",
+      "bytes": 952460,
+      "local_file": "data/raw/aside/overnight/objects/78f979de1dfebfd9751cf5635d8bba2cdebc69400c9d2f02594ffaa45201e010.png"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-190/observation.v1.json",
+      "sha256": "cfecd2869cbc0ac012f5c9e05c072feaf630146af06000d3d49d0b0eae5d9d60",
+      "bytes": 2151,
+      "local_file": "data/raw/aside/overnight/objects/cfecd2869cbc0ac012f5c9e05c072feaf630146af06000d3d49d0b0eae5d9d60.json"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-190/road-context-original.png",
+      "sha256": "6b3b8040fc05b04c28db8c876434b3eecbd9d4de904538862167f80af0e56774",
+      "bytes": 4126184,
+      "local_file": "data/raw/aside/overnight/objects/6b3b8040fc05b04c28db8c876434b3eecbd9d4de904538862167f80af0e56774.png"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-190/viewpoint-map-original.png",
+      "sha256": "a3575ccc6d1988de6c635df29297f053768d0bf965ba0cb64c60e6a5c3d9dffe",
+      "bytes": 1652080,
+      "local_file": "data/raw/aside/overnight/objects/a3575ccc6d1988de6c635df29297f053768d0bf965ba0cb64c60e6a5c3d9dffe.png"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-39/coordinate-map-original.png",
+      "sha256": "8621f813a020d3a287b757ed8a11db1ea692b1b59d866243c876a38eb151772c",
+      "bytes": 994613,
+      "local_file": "data/raw/aside/overnight/objects/8621f813a020d3a287b757ed8a11db1ea692b1b59d866243c876a38eb151772c.png"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-39/observation.v1.json",
+      "sha256": "83a7f68cfae1a7eeb56101d6b4972ac64552fc9f5658d977b71a793c4d8fd6ee",
+      "bytes": 3166,
+      "local_file": "data/raw/aside/overnight/objects/83a7f68cfae1a7eeb56101d6b4972ac64552fc9f5658d977b71a793c4d8fd6ee.json"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-39/pole-ground-original.png",
+      "sha256": "802535c2b14602fda7d24d76a4bf60b4a6afccf6b44a6579d3d7977a8c8d3765",
+      "bytes": 4735501,
+      "local_file": "data/raw/aside/overnight/objects/802535c2b14602fda7d24d76a4bf60b4a6afccf6b44a6579d3d7977a8c8d3765.png"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-39/pole-upper-original.png",
+      "sha256": "b00ceb91b691258eb0720f2dfcbcd9a227a4fa9d78d63e60d759bb3f484bf0db",
+      "bytes": 4080364,
+      "local_file": "data/raw/aside/overnight/objects/b00ceb91b691258eb0720f2dfcbcd9a227a4fa9d78d63e60d759bb3f484bf0db.png"
+    },
+    {
+      "source_relative": "proposals/lamp-photo-followup-20261029/public-security-39/viewpoint-map-original.png",
+      "sha256": "cc5611e2bb33fe1cf532b1d04bb608792f9b9798a83dec6fd86100db12e3cf9a",
+      "bytes": 1801861,
+      "local_file": "data/raw/aside/overnight/objects/cc5611e2bb33fe1cf532b1d04bb608792f9b9798a83dec6fd86100db12e3cf9a.png"
+    }
+  ],
+  "targets": [
+    "public-security-39",
+    "public-security-115",
+    "public-security-190"
+  ],
+  "admittedAbsoluteHeights": 0,
+  "facilityIdentityConfirmed": 0,
+  "geometryChanged": false,
+  "reason": "No matched metric reference in same depth plane and no one-to-one facility identity confirmation.",
+  "interpretationCorrection": "For39and190the6m assumed luminous-head center and8m assumed support-top height describe different model quantities; their difference is not itself a contradiction. Neither is a surveyed measurement.",
+  "sourceRights": "unknown; retained privately as evidence, not copied into web vendor/assets"
+}

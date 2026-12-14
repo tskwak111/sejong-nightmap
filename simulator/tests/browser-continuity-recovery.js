@@ -1,0 +1,15 @@
+async page => {
+ const assert=(v,m)=>{if(!v)throw Error(m)};
+ const ready=p=>p.waitForFunction(()=>window.nightmapDebug&&document.body.dataset.calculating==='false'&&document.querySelector('#loading').hidden,null,{timeout:60000});
+ const fail=await page.context().newPage();
+ await fail.route('**/data/all-overview.glb',r=>r.abort());await fail.goto('http://127.0.0.1:8765/');await ready(fail);await fail.waitForFunction(()=>nightmapDebug.continuousContext?.error);
+ assert(await fail.locator('#contextNote').textContent().then(t=>t.includes('연결하지 못했습니다')),'missing failure note');assert(await fail.locator('#powerNumber').isEnabled(),'background failure blocks light editor');
+ const before=await fail.evaluate(()=>nightmapDebug.stats.mean);await fail.locator('#contextToggle').click();await fail.unroute('**/data/all-overview.glb');await fail.locator('#contextToggle').click();await fail.waitForFunction(()=>nightmapDebug.continuousContext?.visible,null,{timeout:60000});assert((await fail.evaluate(()=>nightmapDebug.stats.mean))===before,'retry changes numerical model');await fail.close();
+ const delayed=await page.context().newPage();let release;const gate=new Promise(r=>release=r);let requested=false;
+ await delayed.route('**/data/all-overview.glb',async route=>{requested=true;await gate;await route.continue();});await delayed.goto('http://127.0.0.1:8765/');await ready(delayed);assert(requested,'background request not intercepted');await delayed.locator('#regions button[data-id="all"]').click();await ready(delayed);release();await delayed.waitForFunction(()=>nightmapDebug.continuousContext?.ready,null,{timeout:60000});assert(!(await delayed.evaluate(()=>nightmapDebug.continuousContext.visible)),'late background reveals itself over map');await delayed.locator('#regions button[data-id="demo"]').click();await ready(delayed);assert(await delayed.evaluate(()=>nightmapDebug.continuousContext.visible),'cached background not restored');await delayed.close();
+ await page.reload();await ready(page);await page.waitForFunction(()=>nightmapDebug.continuousContext?.visible,null,{timeout:60000});
+ const loss=await page.evaluate(()=>new Promise(resolve=>{const c=document.querySelector('#scene canvas'),g=c.getContext('webgl2'),e=g.getExtension('WEBGL_lose_context');if(!e)return resolve(false);c.addEventListener('webglcontextrestored',()=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve(true))),{once:true});e.loseContext();setTimeout(()=>e.restoreContext(),150);}));
+ if(loss){await page.waitForFunction(()=>nightmapDebug.renderer.frame>0&&nightmapDebug.shadowCoverage.baked>0&&nightmapDebug.continuousContext.visible,null,{timeout:30000});}
+ await page.setViewportSize({width:1600,height:1100});if(await page.locator('#heatToggle').getAttribute('aria-pressed')==='true')await page.locator('#heatToggle').click();await page.locator('.viewport').screenshot({path:'/Users/ss020/Dev/한두리/output/continuous_view_20261029/connected-neighborhood.png'});
+ return {failedBackgroundLeavesAnalysisUsable:true,retry:true,lateBackgroundStaysHiddenOnMap:true,contextRestorationRequested:loss};
+}

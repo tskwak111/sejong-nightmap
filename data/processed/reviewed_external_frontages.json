@@ -1,0 +1,340 @@
+[
+  {
+    "id": "DONGYANG-2913-0407",
+    "status": "identified_facade_pending_scope_duplicate_review",
+    "name": "동양빌",
+    "address": "세종 조치원읍 충현로 217",
+    "parcel": "세종 조치원읍 서창리 291-3",
+    "gis": {
+      "a1": "2012226192623452185400000000",
+      "a19": "100202089",
+      "building_name": "주건축물제1동",
+      "floors": 5,
+      "height_m": 18,
+      "source": "/Users/ss020/.aside/u/0/sessions/2026-10-27_Iew8qUpdSxvnuzIq/artifacts/gis-building-source/jochiwon-gis.geojson"
+    },
+    "identity_basis": "지도 장소 주소·지번과 동일 지번 유일 GIS 주동. 2025 거리뷰에서 금색 동양빌 글자 및 파란 217 도로명 번호 표지, 충현로 UI를 직접 확인. map.png 핀의 개별 건물은 충현로 서측.",
+    "frontage_direction_deg": 75.9,
+    "frontage_uncertainty_deg": 20,
+    "frontage_basis": {
+      "method": "view.png에서 금색 이름·217 표지와 유리 출입문이 있는 입면을 확인. map.png에서 대상 건물 동쪽에 충현로가 위치하며 사진 UI도 충현로. 동측 GIS 주도형 3→4 외곽변의 외측 법선으로 진북 기준 시계방향 계산. 지도-사진/GIS 정합은 현장측량 아님.",
+      "edge": [
+        [
+          127.2936403798654,
+          36.60781721352726
+        ],
+        [
+          127.29366460998861,
+          36.607739611720255
+        ]
+      ],
+      "east_m": 2.1652179852876148,
+      "north_m": -8.638633156019182
+    },
+    "photo_observations": [
+      "visual-view.json",
+      "visual-upper.json"
+    ],
+    "floors": [
+      {
+        "floor": 1,
+        "detail": "주차장과 우측 주택 출입문·번호 217, 위쪽 금색 동양빌 문자"
+      },
+      {
+        "floor": "upper",
+        "detail": "회색 외장, 어두운 창틀의 큰 창과 작은 창 반복, 우측 파란 세로 유리 계단실; 전선 가림"
+      }
+    ],
+    "roof": "상부 수평 끝선과 청색 유리 기단 위 돌출 구조물. 옥상면과 후면 미관측.",
+    "floor_note": "GIS는 5층. 2025 사진은 두 시점으로 분리되어 전체 층수는 사진 자체에서 단정하지 않음.",
+    "facade_corners_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "corner_order": [
+      "TL",
+      "TR",
+      "BR",
+      "BL"
+    ],
+    "corner_reason": "view.png 위쪽과 우측 건물 경계가 일부 화면 밖이고 주차장 내부가 어두움.",
+    "source_dimensions_px": [
+      2880,
+      1800
+    ],
+    "ui_road": "충현로",
+    "ui_month": "2025-04",
+    "images": {
+      "address": {
+        "file": "address.png",
+        "time": "2026-10-27T19:08:08.645Z",
+        "url": "https://map.naver.com/p/search/%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280407%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90"
+      },
+      "facade": {
+        "file": "view.png",
+        "time": "2026-10-27T19:08:17.790Z",
+        "url": "https://map.naver.com/p/search/%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280407%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90&p=K5jVkuxmgC0B-0X2H5YzFQ,-101,10,80,Float"
+      },
+      "upper": {
+        "file": "upper.png",
+        "time": "2026-10-27T19:09:46.454Z",
+        "url": "https://map.naver.com/p/search/%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280407%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90&p=K5jVkuxmgC0B-0X2H5YzFQ,-101,10,80,Float"
+      },
+      "map": {
+        "file": "map.png",
+        "time": "2026-10-27T19:08:44.661Z",
+        "url": "https://map.naver.com/p/search/%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280407%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90"
+      }
+    },
+    "scope_note": "돌마루5길·3길 식당구역과 인접한 충현로 서측이며, 요청 3구역 경계 정확한 적용은 조정자가 확인.",
+    "duplicate_note": "조정자 기존건물/유사이름 중복 확인 전 활성 집계 미확정",
+    "local_image": "data/raw/aside/overnight/objects/6b092daf59f522caf8b254e462d245e7a954208b9793b677532303f9de5c9338.png",
+    "local_upper_image": "data/raw/aside/overnight/objects/861ec66d1f97be8de5b0f36124845bb0e76df2e9d5175d048d9367823bfde79e.png",
+    "imagery_month": "2025-04",
+    "source_file": "/Users/ss020/.aside/u/0/sessions/2026-10-28_igZ7YdRKpn5X7eXI/artifacts/dongyang-0407/facade_observations.jsonl",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "name": "동양빌",
+      "address": "세종 조치원읍 충현로 217",
+      "parcel": "세종 조치원읍 서창리 291-3",
+      "A1": "2012226192623452185400000000",
+      "A19": "100202089",
+      "source_directory": "/Users/ss020/.aside/u/0/sessions/2026-10-28_igZ7YdRKpn5X7eXI/artifacts/dongyang-0407/",
+      "source_files": [
+        "facade_observations.jsonl",
+        "mapping_ready.jsonl",
+        "official_candidates.geojson",
+        "address.png",
+        "view.png",
+        "upper.png",
+        "map.png",
+        "visual-view.json",
+        "visual-upper.json",
+        "visual-map.json"
+      ],
+      "images_original": {
+        "address": {
+          "file": "address.png",
+          "time": "2026-10-27T19:08:08.645Z",
+          "url": "https://map.naver.com/p/search/%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280407%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90"
+        },
+        "facade": {
+          "file": "view.png",
+          "time": "2026-10-27T19:08:17.790Z",
+          "url": "https://map.naver.com/p/search/%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280407%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90&p=K5jVkuxmgC0B-0X2H5YzFQ,-101,10,80,Float"
+        },
+        "upper": {
+          "file": "upper.png",
+          "time": "2026-10-27T19:09:46.454Z",
+          "url": "https://map.naver.com/p/search/%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280407%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90&p=K5jVkuxmgC0B-0X2H5YzFQ,-101,10,80,Float"
+        },
+        "map": {
+          "file": "map.png",
+          "time": "2026-10-27T19:08:44.661Z",
+          "url": "https://map.naver.com/p/search/%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280407%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%8F%99%EC%96%91%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90"
+        }
+      },
+      "image_dimensions_px": [
+        2880,
+        1800
+      ],
+      "imagery": "2025-04",
+      "pixel_observations": "view.png 직접 확인: 금색 동양빌, 유리문 옆 파란 217판, 도로 접한 필로티 주차장. 전선과 차량이 가리고 상부 화면 밖. upper.png: 반복 창과 수평 상단, 청색 세로 유리 구조, 전선 가림. 옥상 바닥·후면 미관측.",
+      "map_gis": "map.png 동양빌 핀과 충현로 217, 충현로 서측 개별 윤곽 확인. GIS 단일 Polygon 서창리 291-3 주건축물제1동; 사진-지도 수동 정합.",
+      "official_floors": 5,
+      "observed_total_floors": "사진 별도 시점이라 확정하지 않음",
+      "edge": [
+        [
+          127.2936403798654,
+          36.60781721352726
+        ],
+        [
+          127.29366460998861,
+          36.607739611720255
+        ]
+      ],
+      "edge_bearing_deg": 165.9290493797041,
+      "outward_normal_deg": 75.92904937970411,
+      "source_angle_deg": 75.9,
+      "delta_deg": 0.02904937970410515,
+      "uncertainty_deg": 20,
+      "normal_method": "위도 cos 보정, 3→4 좌측 외향 법선; 도로 동측.",
+      "global_bbox": "모든 좌표 127.278~127.297 / 36.604~36.627 안",
+      "facade_corners_px": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "duplicate_a1": {
+        "MAPPING_READY_INDEX.jsonl": false,
+        "EXISTING_MODELED_BUILDING_IDS.json": false
+      },
+      "scope": "동측 충현로 관측벽으로만 사용. 전체 입면 모서리·옥상면·후면 미확정."
+    },
+    "matching_review_local": "data/raw/aside/overnight/objects/6e6b402a8b4fe286045b308ba1a9541957b8d5a4fe5b9b1d7a27637c63a6815e.json"
+  },
+  {
+    "id": "HANUL-29113-0411",
+    "status": "identified_facade_pending_duplicate_review",
+    "name": "한울주택",
+    "address": "세종 조치원읍 돌마루7길 10",
+    "parcel": "세종 조치원읍 서창리 291-13",
+    "gis": {
+      "a1": "2005226177293452153600000000",
+      "a19": "26459",
+      "floors": 4,
+      "height_m": 11.95,
+      "source": "/Users/ss020/.aside/u/0/sessions/2026-10-27_Iew8qUpdSxvnuzIq/artifacts/gis-building-source/jochiwon-gis.geojson"
+    },
+    "identity_basis": "지도 장소 주소·지번, 동일 지번 GIS 유일 건물, 지도 한울주택 핀 개별 윤곽. 거리뷰 2025 현장 한울주택 간판과 파란 10 도로명 번호, 돌마루7길 UI가 대응.",
+    "frontage_direction_deg": 263.4,
+    "frontage_uncertainty_deg": 20,
+    "direction_basis": {
+      "method": "view.png 실제 이름·10번 표시된 유리 출입면과 map.png 돌마루7길 서측 도로의 관계를 확인. GIS 1→2 서측 외곽변 바깥 법선, 진북 0° 시계방향. 현장 측량 아님.",
+      "edge": [
+        [
+          127.2933182575974,
+          36.60768208499044
+        ],
+        [
+          127.29330563421355,
+          36.60776994923674
+        ]
+      ],
+      "east_m": -1.1280349421478961,
+      "north_m": 9.781047898514714
+    },
+    "photo_observation_files": [
+      "visual-view.json",
+      "visual-upper.json",
+      "visual-map.json"
+    ],
+    "facade": "밝은 회색 외장, 흰 창틀과 2줄 가로 금속 난간, 중앙 세로 유리계단실, 1층 이름간판과 유리 출입문",
+    "roof": "낮은 수평 가장자리와 중앙 더 높은 구조물, 옥상면과 뒤편 불명",
+    "floor_note": "GIS 4층. 사진은 하단과 상단을 별도 시점으로 보므로 정확한 전체 층수 사진 단정 안함.",
+    "facade_corners_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "corner_reason": "건물 상단 및 하단이 각각 프레임 밖·차량에 가려짐",
+    "source_dimensions_px": [
+      2880,
+      1800
+    ],
+    "ui_road": "돌마루7길",
+    "ui_month": "2025-04",
+    "images": {
+      "address": {
+        "file": "address.png",
+        "time": "2026-10-27T19:11:12.558Z",
+        "url": "https://map.naver.com/p/search/%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280410%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90"
+      },
+      "view": {
+        "file": "view.png",
+        "time": "2026-10-27T19:11:24.545Z",
+        "url": "https://map.naver.com/p/search/%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280410%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90&p=CgrTfKGXNOrpTrMXFSwmEQ,90,10,80,Float"
+      },
+      "upper": {
+        "file": "upper.png",
+        "time": "2026-10-27T19:12:44.476Z",
+        "url": "https://map.naver.com/p/search/%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280410%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90&p=CgrTfKGXNOrpTrMXFSwmEQ,90,66.31,80,Float"
+      },
+      "map": {
+        "file": "map.png",
+        "time": "2026-10-27T19:11:54.977Z",
+        "url": "https://map.naver.com/p/search/%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280410%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90"
+      }
+    },
+    "duplicate_note": "조정자 기존건물 중복 검토 전 활성 집계 미확정",
+    "local_image": "data/raw/aside/overnight/objects/f374ee814f161ecb65a0a328e7e0a06e86be5d609522412a4d45d354a3db498a.png",
+    "local_upper_image": "data/raw/aside/overnight/objects/76dd50946bd8794abd98aceeb952b2910b7f1555ba4e4bad176f89a681c7d670.png",
+    "imagery_month": "2025-04",
+    "source_file": "/Users/ss020/.aside/u/0/sessions/2026-10-28_igZ7YdRKpn5X7eXI/artifacts/hanul-0411/facade_observations.jsonl",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "name": "한울주택",
+      "address": "세종 조치원읍 돌마루7길 10",
+      "parcel": "세종 조치원읍 서창리 291-13",
+      "A1": "2005226177293452153600000000",
+      "A19": "26459",
+      "source_directory": "/Users/ss020/.aside/u/0/sessions/2026-10-28_igZ7YdRKpn5X7eXI/artifacts/hanul-0411/",
+      "source_files": [
+        "facade_observations.jsonl",
+        "mapping_ready.jsonl",
+        "official_candidates.geojson",
+        "address.png",
+        "view.png",
+        "upper.png",
+        "map.png",
+        "visual-view.json",
+        "visual-upper.json",
+        "visual-map.json"
+      ],
+      "images_original": {
+        "address": {
+          "file": "address.png",
+          "time": "2026-10-27T19:11:12.558Z",
+          "url": "https://map.naver.com/p/search/%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280410%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90"
+        },
+        "view": {
+          "file": "view.png",
+          "time": "2026-10-27T19:11:24.545Z",
+          "url": "https://map.naver.com/p/search/%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280410%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90&p=CgrTfKGXNOrpTrMXFSwmEQ,90,10,80,Float"
+        },
+        "upper": {
+          "file": "upper.png",
+          "time": "2026-10-27T19:12:44.476Z",
+          "url": "https://map.naver.com/p/search/%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280410%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90&p=CgrTfKGXNOrpTrMXFSwmEQ,90,66.31,80,Float"
+        },
+        "map": {
+          "file": "map.png",
+          "time": "2026-10-27T19:11:54.977Z",
+          "url": "https://map.naver.com/p/search/%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=18.00,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280410%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%95%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%20%EC%A1%B0%EC%B9%98%EC%9B%90"
+        }
+      },
+      "image_dimensions_px": [
+        2880,
+        1800
+      ],
+      "imagery": "2025-04",
+      "pixel_observations": "view.png 직접 확인: 중앙 유리문 위 한울주택 간판, 왼쪽 파란 10판, 돌마루7길 관측면, 흰 창틀과 가로 난간. 위쪽 화면 밖, 아래는 차량과 미니맵 가림. upper.png: 수평 상단과 높은 중앙 구조, 전주·전선. 옥상 바닥·후면 미관측.",
+      "map_gis": "map.png 한울주택 돌마루7길 10, 도로 동측 개별 윤곽과 핀 확인, 동양빌과 구별. GIS 단일 Polygon 서창리 291-13, A25 동명 빈값, 주동명 임의 확정 안함; 사진-지도 수동 정합.",
+      "official_floors": 4,
+      "observed_total_floors": "사진 별도 시점이라 확정하지 않음",
+      "edge": [
+        [
+          127.2933182575974,
+          36.60768208499044
+        ],
+        [
+          127.29330563421355,
+          36.60776994923674
+        ]
+      ],
+      "edge_bearing_deg": 353.4212241514083,
+      "outward_normal_deg": 263.4212241514083,
+      "source_angle_deg": 263.4,
+      "delta_deg": 0.021224151408318903,
+      "uncertainty_deg": 20,
+      "normal_method": "위도 cos 보정, 1→2 좌측 외향 법선; 도로 서측.",
+      "global_bbox": "모든 좌표 127.278~127.297 / 36.604~36.627 안",
+      "facade_corners_px": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "duplicate_a1": {
+        "MAPPING_READY_INDEX.jsonl": false,
+        "EXISTING_MODELED_BUILDING_IDS.json": false
+      },
+      "scope": "서측 돌마루7길 관측벽으로만 사용. 전체 입면 모서리·옥상면·후면 미확정."
+    },
+    "matching_review_local": "data/raw/aside/overnight/objects/c5f838394f1804f01428833c2e2ba864c7c775517893689aff67075538faf4e7.json"
+  }
+]

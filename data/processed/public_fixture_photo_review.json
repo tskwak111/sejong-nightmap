@@ -1,0 +1,2596 @@
+{
+  "version": 1,
+  "scope": "38co-located groups plus4individual inside-mass source reviews and separate nameplate text; not a physical census or coordinate/height survey",
+  "reviews": [
+    {
+      "supportId": "public-security-10",
+      "sourceCoordinate": [
+        127.2949505,
+        36.61229129
+      ],
+      "sourceRows": 4,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuXG9,2A80EN?c=16.00,0,0,0,adh&p=-O1Dq4_MfKK65A4KKIwUQQ,-165,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-10/pano-1.png",
+          "pano": "-O1Dq4_MfKK65A4KKIwUQQ",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuXG9,2A80EN?c=16.00,0,0,0,adh&p=3uRl_-WXMMCkpj3IfzW7MQ,-165,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-10/pano-2.png",
+          "pano": "3uRl_-WXMMCkpj3IfzW7MQ",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-10/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "새내로 동방전기와 골프연습장 주변 콘크리트 전주 좌측 짧은 암에 납작한 등기구 1개. 같은 전주의 확성기와 CCTV는 조명에서 제외.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-125",
+      "sourceCoordinate": [
+        127.286408,
+        36.60683021
+      ],
+      "sourceRows": 4,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuBsk,2A7MrY?c=16.00,0,0,0,adh&p=zb_yc5ImD4El4a7pEHyTog,-111,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-125/pano-1.png",
+          "pano": "zb_yc5ImD4El4a7pEHyTog",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuBsk,2A7MrY?c=16.00,0,0,0,adh&p=zb_yc5ImD4El4a7pEHyTog,-66,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-125/pano-1-rotated.png",
+          "pano": "zb_yc5ImD4El4a7pEHyTog",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuBsk,2A7MrY?c=16.00,0,0,0,adh&p=_LRmFTxkRrJ6VhdZ0Xs9-g,-66,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-125/pano-2.png",
+          "pano": "_LRmFTxkRrJ6VhdZ0Xs9-g",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-125/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "모과나무길 횡단보도 부근 전주와 왼쪽에 작은 수평 부착물. 등머리 여부 원거리라 불확실, 지면은 표지판과 울타리로 가림",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-144",
+      "sourceCoordinate": [
+        127.2837932,
+        36.60697092
+      ],
+      "sourceRows": 5,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuuEA,2A7MOF?c=16.00,0,0,2,adh&p=rWlqEmiMb6GR6tZDmyVeFQ,-151,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-144/pano-1.png",
+          "pano": "rWlqEmiMb6GR6tZDmyVeFQ",
+          "month": "2022-02",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuuEA,2A7MOF?c=16.00,0,0,2,adh&p=aqWqZXj9n1Ag4LzkIQlO3w,-151,10,80,Float&isMini=true",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-144/viewpoint-2-map.png",
+          "pano": "aqWqZXj9n1Ag4LzkIQlO3w",
+          "month": null,
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-144/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "한국고고환경연구소 건물 정면 근처에 세장한 지주와 사각 상단처럼 보이는 물체. 등기구 여부 불확실, 하부 수풀 가림",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-169",
+      "sourceCoordinate": [
+        127.2892576,
+        36.61456162
+      ],
+      "sourceRows": 4,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuIRW,2A86yY?c=16.00,0,0,2,adh&p=XesMjmiUOxkPS2lH-ZBDWQ,62,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-169/pano-1.png",
+          "pano": "XesMjmiUOxkPS2lH-ZBDWQ",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuIRW,2A86yY?c=16.00,0,0,2,adh&p=PCUcRt7h3iDG11SRswlAJg,62,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-169/pano-2.png",
+          "pano": "PCUcRt7h3iDG11SRswlAJg",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-169/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "섭골길 고릴라GYM·CU 건물 앞 보도에 곡선형 암과 긴 타원형 머리를 가진 독립형 가로등. 밑동은 나무 상자에 가려짐.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-195",
+      "sourceCoordinate": [
+        127.2866319,
+        36.62550186
+      ],
+      "sourceRows": 4,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuC2r,2A8z1x?c=16.00,0,0,0,adh&p=IMeW7eeln5EW4Bcx4EZ1gA,-34,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-195/pano-1.png",
+          "pano": "IMeW7eeln5EW4Bcx4EZ1gA",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuC2r,2A8z1x?c=16.00,0,0,0,adh&p=5OhSBLG1rkpyf0H6PihfKw,-34,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-195/pano-2.png",
+          "pano": "5OhSBLG1rkpyf0H6PihfKw",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-195/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "안터길 굽은 도로 오른쪽 콘크리트 전주. 등머리 부착을 구별하지 못하며 기단은 수목·울타리에 일부 가림.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-196",
+      "sourceCoordinate": [
+        127.2891895,
+        36.62456548
+      ],
+      "sourceRows": 7,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuIGX,2A8wAv?c=16.00,0,0,2,adh&p=5WwmGNBZDGBH6W4l7zoXiw,42,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-196/pano-1-initial.png",
+          "pano": "5WwmGNBZDGBH6W4l7zoXiw",
+          "month": null,
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuIGX,2A8wAv?c=16.00,0,0,2,adh&p=HU9L4mzEQcPPA4ft3KzERg,87,10,80,Float&isMini=true",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-196/viewpoint-2-map.png",
+          "pano": "HU9L4mzEQcPPA4ft3KzERg",
+          "month": null,
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-196/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-201",
+      "sourceCoordinate": [
+        127.2881005,
+        36.61977361
+      ],
+      "sourceRows": 6,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuFRj,2A8k7C?c=16.00,0,0,0,adh&p=f6Sd_04Tcn8X8QepNxQSuQ,-60,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-201/pano-1.png",
+          "pano": "f6Sd_04Tcn8X8QepNxQSuQ",
+          "month": null,
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuFRj,2A8k7C?c=16.00,0,0,0,adh&p=Fzz1RW1EDH7UgT2S1qH0yQ,-60,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-201/pano-2.png",
+          "pano": "Fzz1RW1EDH7UgT2S1qH0yQ",
+          "month": null,
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-201/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-68",
+      "sourceCoordinate": [
+        127.2910027,
+        36.61169462
+      ],
+      "sourceRows": 4,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuNpp,2A7Z6y?c=16.00,0,0,2,adh&p=kOMWTjZyCgyBGLOE3xf8dQ,-117,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-68/pano-1.png",
+          "pano": "kOMWTjZyCgyBGLOE3xf8dQ",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuNpp,2A7Z6y?c=16.00,0,0,2,adh&p=sDIaYeAJ14AHdrqJD6z9Nw,-117,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-68/pano-2.png",
+          "pano": "sDIaYeAJ14AHdrqJD6z9Nw",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/first-eight/public-security-68/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "대학 건물 앞 보행 포장면에 있는 단독 금속 지주와 갓형 상단 조명 1개. 전주 아님.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-105",
+      "sourceCoordinate": [
+        127.2889074,
+        36.60745018
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": 2,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuHXs,2A7O3Y?c=15.00,0,0,2,adh&p=RaJzk8rdR1lZo6x__hA8Kw,-25,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-105/pano-1.png",
+          "pano": "RaJzk8rdR1lZo6x__hA8Kw",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuHXs,2A7O3Y?c=15.00,0,0,2,adh&p=vWB-GfIrAGl8JZlF_ChZ6g,-25,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-105/pano-2.png",
+          "pano": "vWB-GfIrAGl8JZlF_ChZ6g",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-105/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "봉산로 세종여고 담장 안쪽, 양쪽 암의 타원형 등머리 두 개를 지탱하는 지주 한 개. 밑동 담장·수목 가림.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-110",
+      "sourceCoordinate": [
+        127.2879076,
+        36.60790871
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuFmc,2A7PfV?c=15.00,0,0,2,adh&p=0M5sv93O7E-EzYvrdyualQ,-10,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-110/retry2-pano.png",
+          "pano": "0M5sv93O7E-EzYvrdyualQ",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuFmc,2A7PfV?c=15.00,0,0,2,adh&p=y6c9oUZSivLiCY1F6vMXHA,-10,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-110/pano-2.png",
+          "pano": "y6c9oUZSivLiCY1F6vMXHA",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-110/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "봉산로 학교 주차장과 수목, 전주는 화면 상부 밖이며 부착 등기구 미식별.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-119",
+      "sourceCoordinate": [
+        127.2875596,
+        36.6054662
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuEs4,2A7ITY?c=15.00,0,0,2,adh&p=ydNQWh8Q9P1f64o3GElR6g,115,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-119/retry2-pano.png",
+          "pano": "ydNQWh8Q9P1f64o3GElR6g",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuEs4,2A7ITY?c=15.00,0,0,2,adh&p=E8FdIh3696rH4TRt7GZ89g,115,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-119/pano-2.png",
+          "pano": "E8FdIh3696rH4TRt7GZ89g",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-119/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "내창천로 교량 인근 보도에 독립 지주와 수평 팔의 등머리·포장면 접점 1개 보임.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-146",
+      "sourceCoordinate": [
+        127.2845438,
+        36.60663522
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuwBE,2A7LWw?c=15.00,0,0,2,adh&p=kkTFD-HuOZGAFQYhqFvbKQ,-164,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-146/pano-1.png",
+          "pano": "kkTFD-HuOZGAFQYhqFvbKQ",
+          "month": "2022년 02월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuwBE,2A7LWw?c=15.00,0,0,2,adh&p=USqn0SgoygqLgfX-HM0KpQ,-164,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-146/pano-2.png",
+          "pano": "USqn0SgoygqLgfX-HM0KpQ",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-146/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "밭과 수목 앞 화면을 가로지르는 근접 전주, 상부 화면 밖 및 기단 가림. 2022년 2월 영상.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-154",
+      "sourceCoordinate": [
+        127.2853928,
+        36.60542422
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuyOA,2A7INc?c=15.00,0,0,2,adh&p=738Le44ZS0XwO_gUe6dCdQ,6,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-154/pano-1.png",
+          "pano": "738Le44ZS0XwO_gUe6dCdQ",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuyOA,2A7INc?c=15.00,0,0,2,adh&p=JV6TDEaZBj2I0jqwlFMfLA,6,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-154/pano-2.png",
+          "pano": "JV6TDEaZBj2I0jqwlFMfLA",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-154/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "내창천로 벽돌 건물 옆 산길 전주와 가공선. 등기구는 넝쿨과 상부 부착물에 가려 식별 불가.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-161",
+      "sourceCoordinate": [
+        127.2923767,
+        36.61641104
+      ],
+      "sourceRows": 3,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuQZ1,2A8bng?c=15.00,0,0,2,adh&p=j9wwqtHrWqEfY_rp1JYDxg,14,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-161/pano-1.png",
+          "pano": "j9wwqtHrWqEfY_rp1JYDxg",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuQZ1,2A8bng?c=15.00,0,0,2,adh&p=3NOWCPJvG-EdiOvq149ryA,14,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-161/pano-2.png",
+          "pano": "3NOWCPJvG-EdiOvq149ryA",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-161/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "신안새동네길 야산과 밭. 지번 핀과 촬영점 분리, 화면에 목표 등기구·지면접점 미식별.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-164",
+      "sourceCoordinate": [
+        127.291138,
+        36.61427043
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuNLe,2A85O0?c=15.00,0,0,2,adh&p=F-aUWYK2tZWMfc9MF-qzxQ,-160,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-164/retry2-pano.png",
+          "pano": "F-aUWYK2tZWMfc9MF-qzxQ",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuNLe,2A85O0?c=15.00,0,0,2,adh&p=R4n6-77tpYLBL2WXV6I7kQ,-160,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-164/pano-2.png",
+          "pano": "R4n6-77tpYLBL2WXV6I7kQ",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-164/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "섭골길 도로변 산림과 식당, 반사경 2개는 등기구가 아님. 목표 공공시설 미식별.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-178",
+      "sourceCoordinate": [
+        127.2899235,
+        36.61506427
+      ],
+      "sourceRows": 3,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuKBl,2A87S3?c=15.00,0,0,2,adh&p=tOENwEOPNkxGqkUa_nwZzw,168,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-178/pano-1.png",
+          "pano": "tOENwEOPNkxGqkUa_nwZzw",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuKBl,2A87S3?c=15.00,0,0,2,adh&p=qFt8sUpGjRFrh6JBZzCTLg,168,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-178/pano-2.png",
+          "pano": "qFt8sUpGjRFrh6JBZzCTLg",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-178/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "신안새동네1길 주택 정면과 인접 건물, 지주·등머리가 전경에서 가려져 미식별. 두 번째 영상에 주택가 콘크리트 전주, 짧은 곡선 암과 원형에 가까운 등머리 1개 및 포장접점 후보가 보임.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-181",
+      "sourceCoordinate": [
+        127.2883181,
+        36.61560162
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuGqp,2A89gI?c=15.00,0,0,2,adh&p=IVQpyzKo3qSKY4iIikuA9Q,51,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-181/retry2-pano.png",
+          "pano": "IVQpyzKo3qSKY4iIikuA9Q",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuGqp,2A89gI?c=15.00,0,0,2,adh&p=n9-XDB9n-YaGFoAE4YMx7A,51,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-181/pano-2.png",
+          "pano": "n9-XDB9n-YaGFoAE4YMx7A",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-181/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "섭골길 횡단보도 맞은편에 별도의 곡선 암 가로등 1개와 다른 신호설비. 같은 공공 보안등인지 불명.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-189",
+      "sourceCoordinate": [
+        127.2918505,
+        36.61766548
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuPC9,2A8eDB?c=15.00,0,0,2,adh&p=Tfvo_WW2P3ki6B5EpsLbtw,-122,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-189/retry2-pano.png",
+          "pano": "Tfvo_WW2P3ki6B5EpsLbtw",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuPC9,2A8eDB?c=15.00,0,0,2,adh&p=LypK0YLPdvw6r88cQ0jbOg,-122,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-189/pano-2.png",
+          "pano": "LypK0YLPdvw6r88cQ0jbOg",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-189/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "구렁말길 도로변 절개지와 수목, 전주·등머리 미식별.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-198",
+      "sourceCoordinate": [
+        127.2866434,
+        36.62423645
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuC4i,2A8vJr?c=15.00,0,0,2,adh&p=yXXn-M4RqujPAC4PQ6K-Cg,10,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-198/pano-1.png",
+          "pano": "yXXn-M4RqujPAC4PQ6K-Cg",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuC4i,2A8vJr?c=15.00,0,0,2,adh&p=0LuVRPPXohqZ-PO_qM99sA,10,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-198/pano-2.png",
+          "pano": "0LuVRPPXohqZ-PO_qM99sA",
+          "month": "2023년 06월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-198/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "산림 가장자리 주차장에 얇은 지주와 수평 상단 후보가 보이나 차에 밑동이 가려지며 공공 보안등 여부 불확실.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-212",
+      "sourceCoordinate": [
+        127.2896548,
+        36.62573585
+      ],
+      "sourceRows": 4,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuJU0,2A8zDh?c=15.00,0,0,2,adh&p=zHFe3cvKA1nk6ZLsx0t68w,-160,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-212/pano-1.png",
+          "pano": "zHFe3cvKA1nk6ZLsx0t68w",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuJU0,2A8zDh?c=15.00,0,0,2,adh&p=v8UlWxNqjdYbcfkh04ZC5g,-160,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-212/pano-2.png",
+          "pano": "v8UlWxNqjdYbcfkh04ZC5g",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-212/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "안터길·산비탈 및 건물 뒤 가공선과 전주 일부. 밑동과 등기구 미식별.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-223",
+      "sourceCoordinate": [
+        127.2904752,
+        36.62163753
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuM2k,2A8oYf?c=15.00,0,0,2,adh&p=u_2MnrS-8xlAMXB_tAaZNg,119,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-223/pano-1.png",
+          "pano": "u_2MnrS-8xlAMXB_tAaZNg",
+          "month": "2023년 06월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuM2k,2A8oYf?c=15.00,0,0,2,adh&p=iH0xh7N5VUvru449_58Bbg,119,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-223/pano-2.png",
+          "pano": "iH0xh7N5VUvru449_58Bbg",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-223/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "홍익대 캠퍼스 버스 주차장과 시설 건물. 촬영점은 원본 핀에서 떨어졌고 공공 등기구 식별 불가.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-224",
+      "sourceCoordinate": [
+        127.2907572,
+        36.61997216
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuMLO,2A8kDE?c=15.00,0,0,2,adh&p=dUm7bysiwBDdtdFSs4JTTA,61,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-224/pano-1.png",
+          "pano": "dUm7bysiwBDdtdFSs4JTTA",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuMLO,2A8kDE?c=15.00,0,0,2,adh&p=rzJE8VhvJo6U2WJZLxKYfg,61,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-224/pano-2.png",
+          "pano": "rzJE8VhvJo6U2WJZLxKYfg",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-224/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "돌간1길 주택가 전주가 화면 우측에 있으나 꼭대기와 밑동이 화면 밖, 공공등 동일성 미확인.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-227",
+      "sourceCoordinate": [
+        127.2889532,
+        36.61776821
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuI4Q,2A8eUa?c=15.00,0,0,2,adh&p=oZvwsG1Hkg-gSyc8HE4J_Q,174,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-227/pano-1.png",
+          "pano": "oZvwsG1Hkg-gSyc8HE4J_Q",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuI4Q,2A8eUa?c=15.00,0,0,2,adh&p=nHZPuympPICFVB1lhii8ow,174,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-227/pano-2.png",
+          "pano": "nHZPuympPICFVB1lhii8ow",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-227/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "구렁말길 담장과 산림, 등머리와 지주 미식별. 두 번째 구렁말길 영상에 콘크리트 전주와 왼쪽 작은 등머리 1개, 포장면 접점이 보이나 전주 상단은 화면 밖.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-246",
+      "sourceCoordinate": [
+        127.289745,
+        36.61904069
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuK8y,2A8idp?c=15.00,0,0,2,adh&p=KnK9-KkH-rWg_4mntuLyug,180,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-246/pano-1.png",
+          "pano": "KnK9-KkH-rWg_4mntuLyug",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuK8y,2A8idp?c=15.00,0,0,2,adh&p=3IJIL_VcjyTpv6xNThLaCw,180,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-246/pano-2.png",
+          "pano": "3IJIL_VcjyTpv6xNThLaCw",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-246/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "돌간2길 주택가 근접 전주 상단·기단 화면 밖, 시설 식별 보류. 두 번째 돌간1길 영상에서 독립 금속 지주와 수평 암 끝 등머리 1개가 보이나 밑동은 사면과 옹벽에 가림.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-251",
+      "sourceCoordinate": [
+        127.2871156,
+        36.61873448
+      ],
+      "sourceRows": 4,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuDis,2A8hq1?c=15.00,0,0,2,adh&p=9upTiLal-srVCRNEpb8oAA,0,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-251/pano-corrected.png",
+          "pano": "9upTiLal-srVCRNEpb8oAA",
+          "month": "2023-06",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuDis,2A8hq1?c=15.00,0,0,2,adh&p=6y27cKHLSMN0xY8TeN_2Gg,0,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-251/pano-2.png",
+          "pano": "6y27cKHLSMN0xY8TeN_2Gg",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-251/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "홍익대 서쪽 건물과 숲, 주차장 인근 콘크리트 전주. 등머리 특정 불가, 하부 자동차로 가려짐. 공공 ID 대응 불확실.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-263",
+      "sourceCoordinate": [
+        127.2873306,
+        36.61744459
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuDR8,2A8e3Y?c=15.00,0,0,2,adh&p=MMtMZoQ0qsmbxGIWkVz95g,-44,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-263/pano-1.png",
+          "pano": "MMtMZoQ0qsmbxGIWkVz95g",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuDR8,2A8e3Y?c=15.00,0,0,2,adh&p=TIJQF-4UjKHkF_15a3B3hQ,-44,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-263/pano-2.png",
+          "pano": "TIJQF-4UjKHkF_15a3B3hQ",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-263/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "섭골길 노인회관 모서리 독립형 가로등 1개, 굽은 암과 타원형 머리, 하단 사람과 차에 부분 가림.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-274",
+      "sourceCoordinate": [
+        127.2854614,
+        36.61869445
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuyZE,2A8hjz?c=15.00,0,0,2,adh&p=EXkFZnwPiXwmoSGdYmMqWg,-74,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-274/pano-1.png",
+          "pano": "EXkFZnwPiXwmoSGdYmMqWg",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuyZE,2A8hjz?c=15.00,0,0,2,adh&p=aNgfixp4SBPH5DTPg1BRHw,-74,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-274/pano-2.png",
+          "pano": "aNgfixp4SBPH5DTPg1BRHw",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-274/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "섭골길 97 인근 주택 A/B동, 등기구와 전주 동시 식별 불가.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-29",
+      "sourceCoordinate": [
+        127.2961481,
+        36.60982723
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zv0Nj,2A7Ufm?c=15.00,0,0,2,adh&p=3icOHbavS_zj_meXNeFx8Q,-108,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-29/pano-1.png",
+          "pano": "3icOHbavS_zj_meXNeFx8Q",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zv0Nj,2A7Ufm?c=15.00,0,0,2,adh&p=_jl4bL4lWDoHdQGZRi8trw,-108,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-29/pano-2.png",
+          "pano": "_jl4bL4lWDoHdQGZRi8trw",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-29/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "새내로 밭과 컨테이너 외벽에 가려 등머리 미식별. 9번과 같은 pano ID의 다른 방향이며 독립 촬영점이 아님. 두 번째 새내로 영상에 검정 독립 지주와 둥근 등머리 1개, 보도 접점 보이나 머리는 상단 프레임 경계에 접함.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-292",
+      "sourceCoordinate": [
+        127.2787948,
+        36.61460701
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuhEo,2A86Gi?c=15.00,0,0,2,adh&p=jh-o9YWv1iJoRqZ6-nqtRg,55,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-292/pano-1.png",
+          "pano": "jh-o9YWv1iJoRqZ6-nqtRg",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuhEo,2A86Gi?c=15.00,0,0,2,adh&p=qKzbTThMQ3PjMD2OfxD6hQ,55,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-292/pano-2.png",
+          "pano": "qKzbTThMQ3PjMD2OfxD6hQ",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-292/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "봉신길 농지·산림과 전주 다수, 등기구 식별 불가.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-308",
+      "sourceCoordinate": [
+        127.2903253,
+        36.61931689
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLE9,2A8iVX?c=15.00,0,0,2,adh&p=rRQtOo6fEPtcOpk2jZ89ug,-68,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-308/pano-1.png",
+          "pano": "rRQtOo6fEPtcOpk2jZ89ug",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLE9,2A8iVX?c=15.00,0,0,2,adh&p=i0JI6yEalIuNPrQr9E4ABQ,-68,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-308/pano-2.png",
+          "pano": "i0JI6yEalIuNPrQr9E4ABQ",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-308/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "돌간1길 벽돌 건물·차선, 지주 및 등머리 화면 밖.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-322",
+      "sourceCoordinate": [
+        127.2928108,
+        36.60526855
+      ],
+      "sourceRows": 3,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuS72,2A7Io6?c=15.00,0,0,2,adh&p=VfKDjF7zyaUMeX5KPsaw7w,159,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-322/pano-1.png",
+          "pano": "VfKDjF7zyaUMeX5KPsaw7w",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuS72,2A7Io6?c=15.00,0,0,2,adh&p=YMjw085yv4UzbjNhqGR7KQ,159,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-322/pano-2.png",
+          "pano": "YMjw085yv4UzbjNhqGR7KQ",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-322/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "행복11길 횡단보도와 대형상가·변압기 전주, 벚나무와 가공선 중 등머리/기단 일치 미확인.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-37",
+      "sourceCoordinate": [
+        127.2936646,
+        36.6081062
+      ],
+      "sourceRows": 3,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuUkK,2A7PLM?c=15.00,0,0,2,adh&p=SAMB1ly2v0sNl-KOFOlH4w,-8,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-37/pano-1.png",
+          "pano": "SAMB1ly2v0sNl-KOFOlH4w",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuUkK,2A7PLM?c=15.00,0,0,2,adh&p=MmFJ4Lvd4_ZOhsFnUwWTqg,-8,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-37/pano-2.png",
+          "pano": "MmFJ4Lvd4_ZOhsFnUwWTqg",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-37/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "돌마루7길 꽃배달 건물과 교회 옆 공터, 전주 가공선은 보이나 등머리 및 밑동 연결 판독 불가. 두 번째 충현로 영상에는 변압기 전주와 우측 짧은 암 끝의 납작한 등머리 후보 1개가 보이며 밑동은 표지와 UI 부근에 일부 가림.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-44",
+      "sourceCoordinate": [
+        127.2934436,
+        36.60693596
+      ],
+      "sourceRows": 3,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuTL6,2A7MJ2?c=15.00,0,0,2,adh&p=gB4qwp42O8_5-Z--XL4vlw,-28,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-44/pano-1.png",
+          "pano": "gB4qwp42O8_5-Z--XL4vlw",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuTL6,2A7MJ2?c=15.00,0,0,2,adh&p=WBZRyUeMk0eS88skspHfUg,-28,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-44/pano-3.png",
+          "pano": "WBZRyUeMk0eS88skspHfUg",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-44/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "돌마루길 챔피언풋살장 투광 설비는 보이나 공공 보안등과 일치 근거 없음. 거리뷰는 지번 핀과 떨어진 골목.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-54",
+      "sourceCoordinate": [
+        127.2916899,
+        36.60610117
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuPcf,2A7Kyo?c=15.00,0,0,2,adh&p=k7FsjKHCq8_0TOc0PqvhzA,161,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-54/retry2-pano.png",
+          "pano": "k7FsjKHCq8_0TOc0PqvhzA",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuPcf,2A7Kyo?c=15.00,0,0,2,adh&p=mRNNjt2dlApdpK0OyS6j1w,161,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-54/pano-2.png",
+          "pano": "mRNNjt2dlApdpK0OyS6j1w",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-54/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "돌마루길 하천변 독립 지주와 둥근 등머리 1개, 지면은 거리뷰 UI와 표지에 가려짐.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-63",
+      "sourceCoordinate": [
+        127.2882748,
+        36.61376522
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuGjq,2A84uw?c=15.00,0,0,2,adh&p=Fl1D-AbsYyL0suWXzsEZMQ,-122,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-63/pano-1.png",
+          "pano": "Fl1D-AbsYyL0suWXzsEZMQ",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuGjq,2A84uw?c=15.00,0,0,2,adh&p=gd11HtFemRbvokkuZEKcRA,-122,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-63/pano-2.png",
+          "pano": "gd11HtFemRbvokkuZEKcRA",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-63/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "숲 가장자리 건물 뒤 가느다란 독립 지주와 타원형 등머리 1개가 보이나 밑동은 수풀에 가려짐.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-70",
+      "sourceCoordinate": [
+        127.2930359,
+        36.61145336
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSHl,2A7YtE?c=15.00,0,0,2,adh&p=T_6lw7rJDcJlMqz_NDxMXQ,2,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-70/pano-1.png",
+          "pano": "T_6lw7rJDcJlMqz_NDxMXQ",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSHl,2A7YtE?c=15.00,0,0,2,adh&p=uhf0InullONHLuYLCB8BvA,2,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-70/pano-2.png",
+          "pano": "uhf0InullONHLuYLCB8BvA",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-70/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "고려대 입구 주차장과 정보부스 전경. 지번 핀과 촬영점이 떨어져 있고 사진에서 공공 보안등 일대일 대응 불가.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-75",
+      "sourceCoordinate": [
+        127.2911861,
+        36.60791532
+      ],
+      "sourceRows": 2,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuNSZ,2A7PgZ?c=15.00,0,0,2,adh&p=pezxBwwOLqwyM_Q0EJRpgg,-21,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-75/pano-1.png",
+          "pano": "pezxBwwOLqwyM_Q0EJRpgg",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuNSZ,2A7PgZ?c=15.00,0,0,2,adh&p=4Lg0VXGNjTM4O62w9WVxpQ,-21,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-75/pano-2.png",
+          "pano": "4Lg0VXGNjTM4O62w9WVxpQ",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-75/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "내창1길 주택가 교차로, 전주와 가공선은 확인되나 등머리 미식별.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-9",
+      "sourceCoordinate": [
+        127.2958415,
+        36.60903342
+      ],
+      "sourceRows": 3,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuZZR,2A7Sbk?c=15.00,0,0,2,adh&p=3icOHbavS_zj_meXNeFx8Q,-158,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-9/pano-1.png",
+          "pano": "3icOHbavS_zj_meXNeFx8Q",
+          "month": "2025년 04월",
+          "identity_with_public_record_verified": false
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuZZR,2A7Sbk?c=17.00,0,0,2,adh&p=yupHk3pXKhkiAp5JcFDz2A,-158,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-9/pano-2.png",
+          "pano": "yupHk3pXKhkiAp5JcFDz2A",
+          "month": "2025-04",
+          "identity_with_public_record_verified": false
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261030/remaining-thirty/public-security-9/observation.json",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "새내로 인근 건물·밭 사이의 콘크리트 전주, 왼쪽 암 끝 납작한 등머리 1개. 땅 접점은 풀에 일부 가려짐. ID 동일성 미확정.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "Observed objects are scene candidates; neither unique facilities nor correspondence with public records established. Wrong-region and POI views excluded in source records."
+    },
+    {
+      "supportId": "public-security-108",
+      "sourceCoordinate": [
+        127.2888603,
+        36.60820486
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuHPR,2A7Q1H?c=19.00,0,0,0,adh&p=KZzKR0HL5qSY9cecKVvzug,-105,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch10/public-security-108/naver-2025-front.png",
+          "pano": "KZzKR0HL5qSY9cecKVvzug",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": ""
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuHPR,2A7Q1H?c=19.00,0,0,0,adh&p=4Lg0VXGNjTM4O62w9WVxpQ,-105,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch10/public-security-108/naver-2025-south-pole.png",
+          "pano": "4Lg0VXGNjTM4O62w9WVxpQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": ""
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1201516012&pan=174.0&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=564653.0&urlY=863927.0",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch10/public-security-108/kakao-2025-pole-wide.png",
+          "pano": "1201516012",
+          "month": "2025-09",
+          "provider": "Kakao",
+          "identity_with_public_record_verified": false,
+          "viewNote": "주변 로드뷰 · 정확한 회전 재현 미확인"
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch10/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch10/receipt.json",
+      "observationCaseSupportId": "public-security-108",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "NAVER2025-04와 Kakao2025-09에서 흰 독립 조명주의 긴 암·타원형 등머리와 일부 밑동을 비교했습니다. 공공 표찰 서창리142는 판독하지 못했습니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "사진 속 후보와 공공 관리번호의 동일성·현재 설치 위치·높이는 미확정입니다. 관측 실패는 시설 부재가 아니며 원본 좌표를 유지했습니다."
+    },
+    {
+      "supportId": "public-security-102",
+      "sourceCoordinate": [
+        127.289735,
+        36.60789806
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuK6W,2A7Ped?c=19.00,0,0,2,adh&p=r5-VZ03cwT075ZJIrhAPlg,-89,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch10/public-security-102/naver-2025-side.png",
+          "pano": "r5-VZ03cwT075ZJIrhAPlg",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": ""
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuK6W,2A7Ped?c=19.00,0,0,2,adh&p=ooLH3guHteuJ8_lbWF0u9A,-89,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch10/public-security-102/naver-2025-north-side.png",
+          "pano": "ooLH3guHteuJ8_lbWF0u9A",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": ""
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1201521077&pan=354.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=564845.0&urlY=863845.0",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch10/public-security-102/kakao-2025-north.png",
+          "pano": "1201521077",
+          "month": "2025-09",
+          "provider": "Kakao",
+          "identity_with_public_record_verified": false,
+          "viewNote": "주변 로드뷰 · 정확한 회전 재현 미확인"
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch10/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch10/receipt.json",
+      "observationCaseSupportId": "public-security-102",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "호암빌 측면·필로티와 주차장을 확인했습니다. 차량·울타리·공사 가림막 때문에 공공 서창리135에 대응하는 지주나 부착등을 식별하지 못했습니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "사진 속 후보와 공공 관리번호의 동일성·현재 설치 위치·높이는 미확정입니다. 관측 실패는 시설 부재가 아니며 원본 좌표를 유지했습니다."
+    },
+    {
+      "supportId": "public-security-121",
+      "sourceCoordinate": [
+        127.2879964,
+        36.60630275
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuFAw,2A7L4U?c=19.00,0,0,0,adh&p=Bt0VCOu5j7ujkL7M5ifSjQ,-42,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch10/public-security-121/naver-2025-alley-pole.png",
+          "pano": "Bt0VCOu5j7ujkL7M5ifSjQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": ""
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuFAw,2A7L4U?c=19.00,0,0,0,adh&p=Xann0DsurcfRNVThxUCXZQ,-87,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch10/public-security-121/naver-2025-north-wall.png",
+          "pano": "Xann0DsurcfRNVThxUCXZQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": ""
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1201520173&pan=71.7&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=564409.0&urlY=863429.0",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch10/public-security-121/kakao-2025-road.png",
+          "pano": "1201520173",
+          "month": "2025-09",
+          "provider": "Kakao",
+          "identity_with_public_record_verified": false,
+          "viewNote": "주변 로드뷰 · 정확한 회전 재현 미확인"
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch10/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch10/receipt.json",
+      "observationCaseSupportId": "public-security-121",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "삼현빌라 골목 끝 전주 상부가 보이지만 밑동은 나무·벽에 가립니다. 등머리와 서창리156 표찰은 확인하지 못했습니다. 건물 주소판19-2는 보안등 번호가 아닙니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "사진 속 후보와 공공 관리번호의 동일성·현재 설치 위치·높이는 미확정입니다. 관측 실패는 시설 부재가 아니며 원본 좌표를 유지했습니다."
+    },
+    {
+      "supportId": "public-security-81",
+      "sourceCoordinate": [
+        127.2904451,
+        36.60928724
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/search/%EC%8B%9C%EC%97%B0%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610310721%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EC%8B%9C%EC%97%B0%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90&p=Y--yj3uNVbSwZpwWxeXd0Q,170,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch14/originals/naver-Y-north-building-pole.png",
+          "pano": "Y--yj3uNVbSwZpwWxeXd0Q",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "북쪽 독립 촬영점에서 건물 전면 전체. 가운데 베이지벽돌 높게 솟은 출입·계단부, 양쪽 회백색 벽돌 날개, 상부 창열·검은 벽돌 기단·양쪽 개방 필로티. 오른쪽 전경의 콘크리트 전주와 거기에 달린 것으로 보이는 길쭉한 등머리 후보는 건물과 별개. 표찰 113 미확인, 전주 꼭대기·밑동 프레임 밖."
+        },
+        {
+          "url": "https://map.naver.com/p/search/%EC%8B%9C%EC%97%B0%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610310721%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EC%8B%9C%EC%97%B0%EB%B9%8C%20%EC%A1%B0%EC%B9%98%EC%9B%90&p=Y--yj3uNVbSwZpwWxeXd0Q,170,40,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch14/originals/naver-Y-pole-upper.png",
+          "pano": "Y--yj3uNVbSwZpwWxeXd0Q",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "Y 촬영점 상향. 콘크리트 전주 최상단 애자와 그 아래 연결된 팔 끝의 검은 등머리 외형을 별도로 확인. 실제 광원 위치·점등 미확인. 밑동은 프레임 밖."
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1201515913&pan=165.8&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=564960.0&urlY=864293.0",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch14/originals/kakao-Y-pole-building.png",
+          "pano": "1201515913",
+          "month": "2025-09",
+          "provider": "Kakao",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-09 독립 provider, 회백색 시연빌 전면과 길의 꺾임, 흰 난간 앞 콘크리트 전주·검정/주황 보호대·바닥 접점 관찰. NAVER Y와 표지/도로/흰 난간/건물 상대배치로 같은 전주 후보이나 공공113 매칭은 미확정. 상단/등머리 화면 밖, 하부 흰 영역은 판독불가."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch14/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch14/receipt.json",
+      "observationCaseSupportId": "public-security-81",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "NAVER2025-04와 Kakao2025-09에서 원마루길 굽이의 콘크리트 전주·별도 암 끝 등머리·포장면 접점을 비교했습니다. 별도 DCU 전주와 CCTV 기둥을 구별했으나 공공 관리위치명 서창리113은 판독하지 못했습니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "공공 원본점은 후보 지붕 윤곽 안이지만, 사진 속 전주와 공공113의 동일성·정확한 벽/처마·필로티 경계가 미확정이라 충돌 원인을 확정하지 않았습니다. 사진에 보이는 전주로 좌표를 이동하거나 새 광원을 중복 추가하지 않았습니다."
+    },
+    {
+      "supportId": "public-security-127",
+      "sourceCoordinate": [
+        127.2858821,
+        36.60756138
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuA5v,2A7OlU?c=19.00,0,0,2,adh&p=pqkVQmc46f59Zw-U5M2KTQ,-164,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-127/originals/naver-pqk-pole-building.png",
+          "pano": "pqkVQmc46f59Zw-U5M2KTQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-04 해송타운 측면과 전경 2개 지주. 왼쪽 큰 콘크리트 전주 하부 청백 표식에 165처럼 보임, 확대 판독 필요. 전주 최상단/등머리와 밑동은 프레임 밖."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuA5v,2A7OlU?c=19.00,0,0,2,adh&p=pqkVQmc46f59Zw-U5M2KTQ,-164,40,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-127/originals/naver-pqk-upper.png",
+          "pano": "pqkVQmc46f59Zw-U5M2KTQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "기존 촬영점 상향. 표찰 달린 콘크리트 전주 상단에 검은 직사각 등기구형 물체, 전선/통신장치 및 전주 꼭대기 화면 밖. 광원·점등/정확 부착관계는 추가 각도 확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuA5v,2A7OlU?c=19.00,0,0,2,adh&p=pqkVQmc46f59Zw-U5M2KTQ,-164,-25,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-127/originals/naver-pqk-base-plate.png",
+          "pano": "pqkVQmc46f59Zw-U5M2KTQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "전경 큰 콘크리트 전주와 오른쪽 별개 회색 지주, 흙/도로 접점 구분. 큰 전주에 청백색 표식과 165 숫자 후보, 상단 관리명 판독은 확대 확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuA5v,2A7OlU?c=19.00,0,0,2,adh&p=ZQGmWjxyvlPxeDc5tby4Ww,-70,8,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-127/originals/naver-ZQ-pole-overview.png",
+          "pano": "ZQGmWjxyvlPxeDc5tby4Ww",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "독립 남동측 시점. 해송타운 옆 큰 콘크리트 전주, 위쪽 가로 전선·애자, 중간에서 오른쪽으로 뻗는 팔 끝 검은 길쭉한 등머리, 아래 도로/진입로 가장자리 접점 보임. 주변 별도 전주·전선과 구분. 표찰은 뒷면이라 미판독."
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1201520418&pan=311.2&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=563960.0&urlY=863775.0",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-127/originals/kakao-127-nearby.png",
+          "pano": "1201520418",
+          "month": "2025-09",
+          "provider": "Kakao",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-09 해당 공공점 근접요청의 pano: 대형·소형 인접 전주와 해송타운 도로변의 배치를 관찰. 동일 지주 후보의 작은 표찰은 이 화면에서 판독 불가. Kakao 카메라 GPS 미확인. p값은 site URL pan, pitch/FOV 미공개."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuA5v,2A7OlU?c=19.00,0,0,2,adh&p=pqkVQmc46f59Zw-U5M2KTQ,-145,-25,40,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-127/originals/naver-pqk-plate-fov40.png",
+          "pano": "pqkVQmc46f59Zw-U5M2KTQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "같은 pqk 촬영점 줌 FOV40. 큰 전주에 번호 165가 또렷하나 지명 조치원읍/서창리는 원본 글자 해상도 한계 있어 완전 판독 재검토. 별도 작은 전주와 혼동하지 않음."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-127/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch18/receipt.json",
+      "observationCaseSupportId": "public-security-127",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "2025-04 NAVER pqk와 ZQ에서 건물 도로쪽 큰 콘크리트 전주, 이웃의 별도 가는 지주/전선, 대전주 밑동과 상부 팔 끝 검은 등머리 후보를 관찰. ZQ에서는 전주 상단 애자·전선과 중간 팔 끝 등머리가 구분된다. 2025-09 Kakao에서도 동일 배치 후보가 보이나 해당 사진만으로 동일성 확정하지 않음. 조치원읍, 보안등, 165",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "공공 원본점이 링 안에 있고 지주는 화면상 도로/진입로 경계에 보이나, 실제 지주 실측좌표·수평영상 정합·원본점 오차가 없어 원인을 선택할 수 없음. 165 앞 지명 미판독; 전체 관리위치명 일치 미확인."
+    },
+    {
+      "supportId": "public-security-143",
+      "sourceCoordinate": [
+        127.28445230000001,
+        36.60732144
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": 1,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuwmT,2A7NJc?c=19.00,0,0,0,adh&p=lk9lBhNPRhOCQpNXL4yXWQ,15,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-143/originals/naver-lk9-building.png",
+          "pano": "lk9lBhNPRhOCQpNXL4yXWQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-04 입력점 역검색 건물 242-1 부근의 남측 입면 후보: 연한 회분홍 석재 패널, 거친 밝은 돌 수직 모서리, 흰 창·필로티·출입/차량 통로. 건물 ID 1:1 확정 불가. 전주 그림자는 실물 위치 아님."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuwmT,2A7NJc?c=19.00,0,0,0,adh&p=lk9lBhNPRhOCQpNXL4yXWQ,-90,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-143/originals/naver-lk9-west-utility-pole.png",
+          "pano": "lk9lBhNPRhOCQpNXL4yXWQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "남측 도로에서 서쪽: 변압기·전선이 많은 콘크리트 한전주와 왼쪽 팔 끝 검은 조명형 머리, 별도 가는 통신 기둥·정원 표지. 181 명판 및 공공 전용주 여부 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuwmT,2A7NJc?c=19.00,0,0,0,adh&p=AsYTXwa_iNvasaqin78mpA,-50,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-143/originals/naver-AsY-building-pole.png",
+          "pano": "AsYTXwa_iNvasaqin78mpA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "동남쪽 별도 촬영점: 242-1 고데마리 후보의 밝은 패널, 창열·돌 모서리·필로티 및 건물 앞 도로와 서측 콘크리트 전주/등머리. 해당 전주는 한전설비가 있어 원본 전용주 181로 단정 불가."
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1201520654&pan=264.4&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=563630.0&urlY=863647.0",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-143/originals/kakao-143-road-west.png",
+          "pano": "1201520654",
+          "month": "2025-09",
+          "provider": "Kakao",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-09 공공점 근접요청. 오른쪽 242-1 건물 측면, 앞쪽 변압기 전주 및 먼 도로변 가는 지주 후보가 함께 보임. 전용주 181 동일성·표찰은 미확인, 서로 다른 지주를 합치지 않음. Kakao camera GPS 미상, pitch/FOV 미공개."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuwmT,2A7NJc?c=19.00,0,0,0,adh&p=aqWqZXj9n1Ag4LzkIQlO3w,30,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-143/originals/naver-aqW-nearby-pole.png",
+          "pano": "aqWqZXj9n1Ag4LzkIQlO3w",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "서측 근접 촬영점. 변압기·전선이 달린 굵은 콘크리트 전주의 포장면 접점과 옆 가는 통신주를 분리. 광고용 종이 외에 서창리181 보안등 관리표찰 판독 불가; 위쪽 조명 전체 일부 프레임 밖, 원본 전용주로 동일시하지 않음."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch18/public-security-143/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch18/receipt.json",
+      "observationCaseSupportId": "public-security-143",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "2025-04 NAVER 세 촬영점과 2025-09 Kakao에서 회색·연분홍빛 벽체, 돌출 밝은 돌 모서리, 창열, 주차공간/필로티 및 남쪽 도로가 관찰. 도로 서측 굵은 콘크리트 전주는 변압기·전선과 별도 가는 통신주를 동반하고 팔 끝 조명형 물체가 보임. 표찰 181 판독 불가. 공공행은 전용주이므로 인접 한전주를 181로 바꾸지 않음. 서창리181 명판 확인 안 됨",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "링과 입력점의 평면 겹침 외에 실제 181 지주 위치를 알지 못함. 좌표 오류/지붕-벽 차이/비가시 기둥 등의 원인을 단정하지 않음. 인접 한전주와 원본 전용주181 동일시 금지."
+    },
+    {
+      "supportId": "public-security-206",
+      "sourceCoordinate": [
+        127.28818609999999,
+        36.61977361
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuG57,2A8k7C?c=19.00,0,0,0,adh&p=oMAjOKCON5SoT0AHc6jNnQ,-154,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-206/originals/naver-oMA-gym-front.png",
+          "pano": "oMAjOKCON5SoT0AHc6jNnQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-04 공공점 주변 캠퍼스 체육관 글자, 적갈색 벽돌, 낮은 출입구, 적색 기둥, 계단/경사로와 삼각 유리·곡면 지붕 관찰. 같은 지번만으로 원본 건물 ID 확정하지 않음. 보안등 없음으로 단정 금지."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuG57,2A8k7C?c=19.00,0,0,0,adh&p=zzvOn-KBFcCxEUxqt4hquA,-100,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-206/originals/naver-zzv-gym-side.png",
+          "pano": "zzvOn-KBFcCxEUxqt4hquA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "별도 촬영점에서 붉은 벽돌 저층 입구와 곡면 상부 지붕 단차, 유리 삼각부·주차장, 오른편 흰색 조명형 기둥의 일부가 보임. 밑동은 차량/거리로 가리고 087 및 한전주 여부 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuG57,2A8k7C?c=19.00,0,0,0,adh&p=zzvOn-KBFcCxEUxqt4hquA,-65,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-206/originals/naver-zzv-campus-lights.png",
+          "pano": "zzvOn-KBFcCxEUxqt4hquA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "같은 zzv 촬영점의 다른 방향: 체육관과 주차장 사이 멀리 흰색 가는 조명형 지주·상단 직사각 구조가 보임. 차량/나무·거리로 바닥·명판·전원/타입 미확인. 공공 원본 한전주 087로 지정하지 않음."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-206/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch19/receipt.json",
+      "observationCaseSupportId": "public-security-206",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "두 NAVER 2025-04 시점에서 캠퍼스 도로·주차장 옆 흰색 조명형 지주가 멀리 보이나 차량/나무·거리로 밑동과 표찰 및 전체 설치 형태 확인 불가. 한전주라고 보이지 않으며 한전주 087로 지정하지 않음. 난간·표지 지주와 별개 취급. 조치원읍신안리087 전체 또는 087 숫자 미판독, 시설 동일성 미확인. 사진에 없는 구간·Kakao 로드뷰 지도복귀는 시설 부재가 아님.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "공공점이 제공 링 안이라는 계산만 확인. 실제 지주 좌표/표찰이 확인되지 않아 충돌원인·오차·실제 이동량은 미확정. 사진에 없음/지도 실패는 실제 부재 근거가 아닙니다."
+    },
+    {
+      "supportId": "public-security-269",
+      "sourceCoordinate": [
+        127.28588099999999,
+        36.618667130000006
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuA5k,2A8hf9?c=19.00,0,0,2,adh&p=PpsAETtj0j17IM95_t3H0w,38,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-269/originals/naver-Pps-front-pole.png",
+          "pano": "PpsAETtj0j17IM95_t3H0w",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-04 붉은색 상가·원룸 전면과 녹색/황토색 세로 띠, 주차통로, 전경 콘크리트 한전주와 전선 확인. 등머리/전체 꼭대기는 화면 밖, 작은 백색 표식과 광고는 200 명판 판독 안 됨."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuA5k,2A8hf9?c=19.00,0,0,2,adh&p=WkrZ13X6-8f-2IF2wp_K7A,155,5,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-269/originals/naver-Wkr-pole-base.png",
+          "pano": "WkrZ13X6-8f-2IF2wp_K7A",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-04 북서측 다른 시점. 앞 콘크리트 전주와 전선·회색 설비함, 도로변 밑동은 킥보드에 일부 가림. 표식은 흐림·벗겨짐으로 신안리200 판독 불가. 뒤의 붉은 벽돌 건물과 앞 김밥 간판의 배치를 기록하되 건물 법적 ID 미확정."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuA5k,2A8hf9?c=19.00,0,0,2,adh&p=WkrZ13X6-8f-2IF2wp_K7A,155,45,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-269/originals/naver-Wkr-pole-upper.png",
+          "pano": "WkrZ13X6-8f-2IF2wp_K7A",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "같은 Wkr 시점 상향. 콘크리트 전주 최상단 가로암·변압기·전선과 통신설비를 식별, 이 화면에서 해당 지주의 명확한 등머리 연결은 불명. 다른 전주에 달린 등과 혼동 금지."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuA5k,2A8hf9?c=19.00,0,0,2,adh&p=PpsAETtj0j17IM95_t3H0w,38,38,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-269/originals/naver-Pps-pole-upper.png",
+          "pano": "PpsAETtj0j17IM95_t3H0w",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "Pps 상향. 전경 굵은 한전주의 변압기·전선·교차암은 보이나 이 전주에 연결된 명확한 등머리는 보이지 않음. 좌측 멀리 별도 기둥의 굽은 팔/등형태는 같은 시설로 합치지 않음."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuA5k,2A8hf9?c=19.00,0,0,2,adh&p=PpsAETtj0j17IM95_t3H0w,30,-12,40,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-269/originals/naver-Pps-pole-fov40.png",
+          "pano": "PpsAETtj0j17IM95_t3H0w",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "Pps 촬영점 FOV40 확대. 전주에 소형 세로 흰 번호표·파란 찢긴 스티커·노란 한전/광고성 표식이 있지만 200 관리명 전체를 판독할 수 없음. 지주 밑동 주변 킥보드 가림."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-269/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch19/receipt.json",
+      "observationCaseSupportId": "public-security-269",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "Pps와 Wkr 두 독립 NAVER 2025-04 시점에서 도로변 굵은 콘크리트 전주의 밑동 근처, 전선·변압기/가로암과 여러 스티커를 관찰했다. 밑동은 킥보드 등에 일부 가려지고, 이 전주에 연결된 명확한 등머리는 두 상향 시야에서 미확인. 멀리 별도 전주의 굽은 팔/등형 장치는 해당 전주나 200으로 합치지 않음. 흰 세로 숫자표와 찢긴 파란 스티커 및 노란 표식은 보이나 종류와 관리지명·200 전체를 판독할 수 없다. 번호 형태만으로 공공시설을 특정하지 않음.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "공공 입력점이 제공 링 안인 평면 관계만 계산. 실제 200 전주의 식별/GPS 불명이라 원인 미확정, 지주를 도로로 옮기거나 건물을 삭제하지 않음. 사진에 없음/지도 실패는 실제 부재 근거가 아닙니다."
+    },
+    {
+      "supportId": "public-security-34",
+      "sourceCoordinate": [
+        127.2931332,
+        36.60715478
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSX2,2A7Nik?c=19.00,0,0,0,adh&p=-Lo2G8YrSgJiZuSVFp7gMw,72,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-34/originals/naver-Lo-church-west.png",
+          "pano": "-Lo2G8YrSgJiZuSVFp7gMw",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-04 교회 후보 서측: 회백색 석재/패널, 상부 큰 녹색 유리면, 하부 좁은 수직 창, 수목·주차 차량으로 부분 가림. 소스 ID의 전용주056이나 등머리는 이 구도에서 확인할 수 없으며 부재 근거 아님."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSX2,2A7Nik?c=19.00,0,0,0,adh&p=9m3Gayul1hci368YVH-GTw,80,8,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-34/originals/naver-9m-church-side.png",
+          "pano": "9m3Gayul1hci368YVH-GTw",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "서측 독립 촬영점: 밝은 석재 곡면과 짙은 하단 유리띠, 지면에 가까운 반투명 아치형 덮개·조경. 덮개의 기능/실내 연결/공식 ID 경계는 미확인. 전용주056 표찰/등은 이 시야에 확인되지 않음."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSX2,2A7Nik?c=19.00,0,0,0,adh&p=rRAozxSq_YYo2nxlprfaeQ,-110,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-34/originals/naver-rRA-church-east.png",
+          "pano": "rRAozxSq_YYo2nxlprfaeQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "동측 촬영점에서 밝은 회색 곡면 석재 패널·어두운 낮은 유리, 청록 반투명 아치형 지붕/차양과 주변 통로를 관찰. 지하 출입부 기능과 별도 구조 법적 소속, 056 전용주 위치는 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSX2,2A7Nik?c=19.00,0,0,0,adh&p=Q22txX-xLD8ijlSCkAo7dA,50,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-34/originals/naver-Q22-church-southwest.png",
+          "pano": "Q22txX-xLD8ijlSCkAo7dA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "남서 방향에서 밝은 석재 패널, 높게 솟은 녹색 유리띠와 세로의 짙은 루버, 교목, 측면 통로/낮은 아치형 덮개 및 주차장을 관찰. 상단·정면 입구 일부 화면 밖, 지주056 미확인. 사진비례 관찰이며 높이실측 아님."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch21/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch21/receipt.json",
+      "observationCaseSupportId": "public-security-34",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍서창리056：서·남서·동측의 서로 다른 NAVER 2025-04 촬영점에서 밝은 석재 패널과 곡면의 큰 외벽, 상부 녹색 유리면, 짙은 세로 루버 및 지면 가까운 반투명 녹색 아치형 덮개를 관찰. 일부 나무·자동차에 가려지고 교회 정문과 상부가 일부 프레임 밖이다. 사진은 외관 비례 참고이며 창열/층수로 높이를 산정하지 않음.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "056 실물 동일성 및 전용주 위치; 실측 시설 좌표 및 높이; 교회 법적 건물 ID와 세부 링-벽 정합; 낮은 아치 덮개의 물리적 연결 및 법적 부속; 사진 텍스처 재사용 권리 사진 가림/지도 실패는 실제 부재 근거가 아닙니다."
+    },
+    {
+      "supportId": "public-security-45",
+      "sourceCoordinate": [
+        127.292997,
+        36.60747556
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSB4,2A7O84?c=19.00,0,0,2,adh&p=l7Z-r_Ah-85_7YadRtmhMw,48,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-45/originals/naver-l7-building-gap.png",
+          "pano": "l7Z-r_Ah-85_7YadRtmhMw",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-04 서측에서 292-1 후보 회갈색/밝은 석재의 4개 주거창열과 1층 시골촌두부 간판, 창문·입구, 옆 낮은 연두색 판넬 구조물과 지붕, 앞 지상 주차공간 관찰. 오른쪽 곡면 교회는 별개. 구조적 연결·법적 ID는 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSB4,2A7O84?c=19.00,0,0,2,adh&p=5wujuXcLjDDlM7Jo_-LkKg,100,8,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-45/originals/naver-5wu-storefront.png",
+          "pano": "5wujuXcLjDDlM7Jo_-LkKg",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "북서측 독립 촬영점. 시골촌두부 상호, 분홍·회백 석재 패널과 가로 띠, 어두운 창, 아래쪽 점포 간판·출입구와 별도 낮은 설비/덮개 관찰. 뒤 교회 벽은 별개로 보이며 실제 ID·연결은 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSB4,2A7O84?c=19.00,0,0,2,adh&p=SAMB1ly2v0sNl-KOFOlH4w,-80,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-45/originals/naver-SAMB-east-side.png",
+          "pano": "SAMB1ly2v0sNl-KOFOlH4w",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "동측 독립 촬영점: 오른쪽 회색·분홍 가로띠 주택형 입면의 창열/실외기와 1층 별도 낮은 판넬/파란 차양, 왼쪽 교회 곡면·두 건물 사이 주차장과 화단. 판넬의 소속·별도 건물/차양 여부와 069 전주·표찰 미확인."
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1201166711&pan=176.3&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=565507.0&urlY=863721.0",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-45/originals/kakao-nearby-south.png",
+          "pano": "1201166711",
+          "month": "2025-09",
+          "provider": "Kakao",
+          "identity_with_public_record_verified": false,
+          "viewNote": "공공45 좌표 근접요청 2025-09. 교회와 도로 건너 가는 회색 지주의 전체 기둥·밑동, 더 뒤 건물 지붕 옆의 검은 등형태가 보임. 확대 시 검은 형태와 전경 지주를 잇는 팔은 확인되지 않으므로 별개 후보로 보류. 056/069 표찰·한전주 여부 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSB4,2A7O84?c=19.00,0,0,2,adh&p=UExcR99C4p5HjS03094gFA,180,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-45/originals/naver-UExc-north-store.png",
+          "pano": "UExcR99C4p5HjS03094gFA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "북쪽 도로의 근접 시점. 화면 중앙을 차지하는 회분홍 석재·얇은 갈색 수평띠, 3칸 반복 어두운 프레임 창열과 1층 유리·시골촌두부 간판을 관찰. 상부 지붕 일부 프레임 밖, 사진비례일 뿐 실측 높이 아님. 069 표찰/등머리는 확인 안 됨."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSB4,2A7O84?c=19.00,0,0,2,adh&p=fzGMK_0i9P2QgTcIy4xMuA,-110,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-45/originals/naver-fz-pole-storefront.png",
+          "pano": "fzGMK_0i9P2QgTcIy4xMuA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "북동쪽에서 모아주택·시골촌두부 건물 곁 콘크리트 가공선 지주, 전선/통신설비와 조명형 팔이 보임. 지주 하단과 팔 끝 일부 화면 밖이며 하얀 표식은 확대해도 판독 불가. 다른 각도 naver-fz-pole-head 및 다른 촬영점 UExc와 교차 확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSB4,2A7O84?c=19.00,0,0,2,adh&p=fzGMK_0i9P2QgTcIy4xMuA,-110,35,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-45/originals/naver-fz-pole-head.png",
+          "pano": "fzGMK_0i9P2QgTcIy4xMuA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "45 후보 건물 모아주택 인근 도로변: 콘크리트 가공선 지주에 금속 팔이 고정되고 짙은 사각 등머리가 팔 끝에 연결된 모습. 유틸리티 표식은 흐려 069 판독 불가, 동일 공공 ID·지면 좌표·높이는 HOLD. 같은 카메라의 위쪽 각도여서 독립 촬영점 아님."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuSB4,2A7O84?c=19.00,0,0,2,adh&p=UExcR99C4p5HjS03094gFA,90,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch21/public-security-45/originals/naver-UExc-pole-full.png",
+          "pano": "UExcR99C4p5HjS03094gFA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "fz와 다른 도로 카메라에서 모아주택 앞 가공선 콘크리트 지주의 노출된 밑동·줄·왼쪽 팔·사각 조명머리를 한 프레임에 관찰. 주변 건물 출입구와 부착물로 fz 촬영 전주와 같은 후보로 시각 대조 가능하나 069 표찰은 판독 불가. 현 시설ID, 정확 좌표/높이 확정 아님."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch21/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch21/receipt.json",
+      "observationCaseSupportId": "public-security-45",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍서창리069：Kakao 2025-09 남향에서 교회 건너 가는 회색 기둥과 더 뒤 지붕 쪽 작은 어두운 등형태를 관찰. 두 물체를 잇는 팔은 확인되지 않아 같은 시설로 취급하지 않으며, 이 가는 기둥도 056/069와 동일시하지 않음.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "069와 가공선 전주 후보의 동일성; 시설 실제 좌표 및 높이; 모아주택·상점과 원본 법적 건물 ID의 확정 및 링 정합; 낮은 판넬·파란 덮개의 물리 접합/법적 소속; 사진 텍스처 재사용 권리 사진 가림/지도 실패는 실제 부재 근거가 아닙니다."
+    },
+    {
+      "supportId": "public-security-33",
+      "sourceCoordinate": [
+        127.2933835,
+        36.60665223
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuTBp,2A7LZg?c=19.00,0,0,0,adh&p=bOSKZgF4ELIdgq9F-cJGbQ,100,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch23/public-security-33/originals/naver-bOS-vision-west.png",
+          "pano": "bOSKZgF4ELIdgq9F-cJGbQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "서북측에서 미션센터 글자 벽체, 맞은편 비전센터 후보의 유리 커튼월, 곡선 지붕과 하부 기둥 통로, 도로 전주 및 전경 부분 표식. 사진상 개별 건물/법적 ID 및 055 동일성 별도 검증 필요."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuTBp,2A7LZg?c=19.00,0,0,0,adh&p=bOSKZgF4ELIdgq9F-cJGbQ,125,30,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch23/public-security-33/originals/naver-bOS-utility-upper.png",
+          "pano": "bOSKZgF4ELIdgq9F-cJGbQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "같은 촬영점 상향 각도. 회색 전주에 변압기/가공선이 연결됨. 좌측 검은 물체는 가공선의 통신설비 형태로 조명 팔·등머리와 연결됨을 확인하지 못함. 상단 일부/밑동은 화면 밖. 같은 촬영점이므로 독립 사진 아님."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuTBp,2A7LZg?c=19.00,0,0,0,adh&p=xkI4W_RWFOU2-mz0b05Apw,145,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch23/public-security-33/originals/naver-xk-vision-front.png",
+          "pano": "xkI4W_RWFOU2-mz0b05Apw",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "서북측 독립 촬영점 전면에서 왼쪽 비전센터·오른쪽 미션센터 글자, 석재 패널형 두 벽체와 녹색 곡면 유리, 중앙 연결부, 원형 기둥 아래 관통통로 및 좌측 경사계단 관찰. 사진의 구조와 법적 원본 건물 ID를 확정 대응하지 않음."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuTBp,2A7LZg?c=19.00,0,0,0,adh&p=bOSKZgF4ELIdgq9F-cJGbQ,135,-5,35,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch23/public-security-33/originals/naver-bOS-pole-label-zoom.png",
+          "pano": "bOSKZgF4ELIdgq9F-cJGbQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "전경 콘크리트 전주의 표식 확대. 아래쪽 일부 숫자 형태는 보이지만 전체 관리 위치명과 숫자를 확신할 만큼 판독하지 못함. 인근 별도 가는 기둥과 같은 것으로 합치지 않음. 055 시설 동일성 HOLD."
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1201166206&pan=310&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=565639.0&urlY=863459.0",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch23/public-security-33/originals/kakao-east-church-vision.png",
+          "pano": "1201166206",
+          "month": "2025-09",
+          "provider": "Kakao",
+          "identity_with_public_record_verified": false,
+          "viewNote": "Kakao 2025-09 동남측 도로에서 조치원성결교회 글자가 있는 원주형 기둥 하부 통로와 좌측 회색 건물, 우측 녹색 유리 외벽을 관찰. 같은 시설·법적 ID 귀속과 연결구역 전체 경계는 미확인."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch23/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch23/receipt.json",
+      "observationCaseSupportId": "public-security-33",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍서창리055 · 원본 설치형태 한전주：사진 속 콘크리트 전주에 가공선과 전력장비가 보이며 가까운 작은 표식 일부는 흐려 전체 위치명·관리번호를 읽을 수 없다. 055 전체 일치 불가. 상향 사진에 보이는 왼쪽 검은 가공선 장치는 등기구로 단정하지 않고, 별도로 인접한 가는 기둥과 연결하거나 동일시하지 않음. 지주에서 같은 팔·등머리로 이어지는 명확한 장면을 확보하지 못함.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "055 전주 및 등기구의 공공 레코드 동일성; 실측 시설 좌표와 지주·등머리 높이; 건물 법적 ID 및 전체 링-벽면 정밀 정합; 양 날개/중앙 통로의 법적 소속과 측면·후면 경계; 사진 텍스처 재사용 권리 사진 가림/지도 실패는 실제 부재 근거가 아닙니다. 사진에는 높은 양끝과 낮은 유리 날개·기둥 아래 통로가 보입니다. 현재18.4m균일 매스는 부분 높이·통로를 아직 재현하지 못했으며 조사 중입니다. 공공점이나 모델 높이를 사진으로 실측한 것은 아닙니다."
+    },
+    {
+      "supportId": "public-security-131",
+      "sourceCoordinate": [
+        127.2889272,
+        36.60633312
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuI0E,2A7L9N?c=19.00,0,0,2,adh&p=dbwtus1FxAEgS4aRT4tlZQ,168,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch23/public-security-131/originals/naver-db-front-detail.png",
+          "pano": "dbwtus1FxAEgS4aRT4tlZQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "북쪽 도로의 근접 사진: 분홍빛 회색 석재형 격자벽, 흰창틀 수평창들, 본가 동태찌개전문점 붉은 간판, 1층 유리문·창. 우측 노란색/갈색 벽돌 건물과 사이 공간은 구별. 벽 부착 공공등 169 표찰은 관찰되지 않음."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuI0E,2A7L9N?c=19.00,0,0,2,adh&p=HPUJ-XIGSop8NxdHGlqKIQ,-145,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch23/public-security-131/originals/naver-HPUJ-entrance.png",
+          "pano": "HPUJ-XIGSop8NxdHGlqKIQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "독립 동북측 촬영점: 본가 동태찌개 간판, 유리문과 큰 창, 좌측 9-2 표지와 별도 입구/복도, 밝은 석재형 격자벽과 상부 창. 좌측 이웃 주황벽 원형창 건물 및 오른쪽 낮은 건물은 별개 후보. 상부와 후면 밖; 건축물 부착형 169는 확인 안 됨."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuI0E,2A7L9N?c=19.00,0,0,2,adh&p=whwF8yhKWBZoz1OCgmfTCA,115,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch23/public-security-131/originals/naver-whw-west-oblique.png",
+          "pano": "whwF8yhKWBZoz1OCgmfTCA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "서북측 다른 촬영점: 본가의 회색 석재형 가로창 정면과 오른쪽 적갈색 벽돌 측면, 1층 간판·입구, 동쪽 7-ELEVEN 별도 전면을 구별. 옥상/후면 및 벽 부착 169 표찰/등머리 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuI0E,2A7L9N?c=19.00,0,0,2,adh&p=kSe0jrMNTwKBF2BGBjhWAQ,-110,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch23/public-security-131/originals/naver-kSe-east-side.png",
+          "pano": "kSe0jrMNTwKBF2BGBjhWAQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "동북 방향의 별도 촬영점: 본가 세로간판과 진양원룸 별도 출입구, 측면 청색 테두리 흰 수평띠·연속 창, 아랫부분 붉은 벽돌과 전면 주차공간. 녹색 둥근 덮개 및 뒤 낮은 건물은 별도로 관찰하며 연결·소속 미확인. 벽부 조명처럼 단정 가능한 169 전체 표찰/등머리는 보이지 않음."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch23/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch23/receipt.json",
+      "observationCaseSupportId": "public-security-131",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍서창리169 · 원본 설치형태 건축물：입력 설치형태는 건축물이나 거리뷰의 노출된 면에서 169 전체 공공관리표찰과 그에 대응하는 등머리를 확인하지 못함. 간판, 검은 전선, 실외기와 소형 벽 부착물을 보안등으로 임의 분류하지 않음.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "169 실물 시설 동일성; 시설 좌표 및 등머리 높이; 사진상 건물과 법적 레코드 2002225778323450587700000000의 정밀 경계 대응; 후면·낮은 구조물의 연결 및 법적 소속; 사진 텍스처 재사용 권리 사진 가림/지도 실패는 실제 부재 근거가 아닙니다."
+    },
+    {
+      "supportId": "public-security-262",
+      "sourceCoordinate": [
+        127.2875907,
+        36.6174044
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuEx5,2A8dXu?c=19.00,0,0,0,adh&p=tjiHbKE1b9T_KcjvzuXyqg,57,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch25/public-security-262/originals/naver-tji-front.png",
+          "pano": "tjiHbKE1b9T_KcjvzuXyqg",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "성진주택 글자, 7-4 표지, 회색 석재 패널 및 문·창, 1층 열린 주차/진입공간과 전면 계단 관찰. 화면에 192 전용주 전체 표찰·등은 확인되지 않음."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuEx5,2A8dXu?c=19.00,0,0,0,adh&p=25hD07evPN2msDROQQl_sg,95,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch25/public-security-262/originals/naver-25h-west.png",
+          "pano": "25hD07evPN2msDROQQl_sg",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "서측 독립 촬영점에서 성진주택 회색 패널 전면, 반복 창열·실외기, 중앙 열린 주차공간·진입 계단 및 도로변 기둥/전선 부착물이 보임. 사진상 지주의 전용주 여부·192 표찰·조명 팔/등 연결은 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuEx5,2A8dXu?c=19.00,0,0,0,adh&p=Lofs6hbnllTsAmFV68chHg,35,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch25/public-security-262/originals/naver-Lofs-south-side.png",
+          "pano": "Lofs6hbnllTsAmFV68chHg",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "남서측 다른 촬영점에서 성진주택의 회색 가로띠 측면, 창·실외기와 밝은 타일 모서리, 하부 개방부를 관찰. 오른쪽 가까운 어두운 건물과 벽면 회색 배관/빨간 가스 표지는 별개로 보고 전용주·등기구로 분류하지 않음."
+        },
+        {
+          "url": "https://map.kakao.com/?panoid=1164681167&pan=327.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=564293.0&urlY=866468.0",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch25/public-security-262/originals/kakao-2023-road.png",
+          "pano": "1164681167",
+          "month": "2023-03",
+          "provider": "Kakao",
+          "identity_with_public_record_verified": false,
+          "viewNote": "Kakao 2023-03 성진주택 측면·계단과 그 뒤 도로의 가는 회색 지주 및 굽은 등형태. 밑동은 난간/구조와 겹쳐 확정 불가, 192 표찰·설치형태 미확인. 가운데 세로 유리 건물은 별개로 기록."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuEx5,2A8dXu?c=19.00,0,0,0,adh&p=joed0drTqA0S0BF16oEs2Q,130,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch25/public-security-262/originals/naver-joed-northwest.png",
+          "pano": "joed0drTqA0S0BF16oEs2Q",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "북서측 촬영점에서 가운데 멀리 성진주택 표기·회색 전면과 열린 하부가 보이고 좌우 가까운 건물은 별개로 구분. 가림으로 성진 측면·지주/192 표찰은 확인되지 않음."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch25/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch25/receipt.json",
+      "observationCaseSupportId": "public-security-262",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍신안리192 · 원본 설치형태 전용주. NAVER2025-04에서 구렁말길7-4 성진주택 후보의 회색 패널·창열·하부 열린 주차공간을, Kakao2023-03에서 도로 지주/굽은 팔 후보를 관찰했습니다. 192 전체 표찰과 동일 지주의 밑동·팔·등머리 연결은 미확인입니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "원본 신안리366-5 링/공식 A16 11.05m·3층은 원본SHP·DBF와 현재 자료가 일치합니다. 사진의 정확한 벽 정합·하부 주차공간 깊이·실제 기준고·시설 위치/높이는 미측량입니다. 현재는 상부 회색 패널·창열·남측 일부·출입부의 부분 외관만 사진 참고했습니다. 현재 매스는 하부 열린 주차공간의 기하를 아직 재현하지 못합니다. 창·간판·프레임·실외기 치수/배치는 사진 비례 가정이며 실제 측량값이 아닙니다. 뒤쪽/지붕은 미확인입니다. 공공점은 지도 검색점이며 실제 시설점으로 재측량한 값이 아닙니다. 사진 가림/지도 실패는 부재 증거가 아닙니다. 사진 텍스처 재사용 권리 미확인으로 원본 사진은 모델에 입히지 않았습니다."
+    },
+    {
+      "supportId": "public-security-303",
+      "sourceCoordinate": [
+        127.2861033,
+        36.61832165
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuAFb,2A8glr?c=19.00,0,0,2,adh&p=Lm1y7kYQC2n65BAt1oxuwQ,-9,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch25/public-security-303/originals/naver-Lm-front.png",
+          "pano": "Lm1y7kYQC2n65BAt1oxuwQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "도로 남쪽 촬영점에서 낮은 짙은 적갈색 벽돌 벽·흰 띠, 계단, 난간 테라스·흰 격자 덮개, 청색 대문과 마당/통로 관찰. 뒤쪽 높은 회색 주거건물은 별도 후보로 구분. 가공선 전주 상부만 보이고 241 표찰·밑동/등 연결 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuAFb,2A8glr?c=19.00,0,0,2,adh&p=35BkMhGlZXozJmbZUVVTsQ,-35,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch25/public-security-303/originals/naver-35Bk-terrace.png",
+          "pano": "35BkMhGlZXozJmbZUVVTsQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "다른 남동측 촬영점: 어두운 벽돌 벽, 흰 창틀/철창, 2층 테라스 금속 난간과 낮은 처마, 계단·수풀에 가린 마당, 좌측 낮은 벽돌 부분과 뒤 회색 고층 건물. 각 부분 법적 소속·정확 접합 및 241 공공 표찰 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuAFb,2A8glr?c=19.00,0,0,2,adh&p=1O8nYEICuctEEY4FX34pIA,35,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch25/public-security-303/originals/naver-1O8-name-pole.png",
+          "pano": "1O8nYEICuctEEY4FX34pIA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "서남쪽 독립 촬영점에서 명문관원룸 간판, 낮은 검붉은 벽돌과 밝은 외벽·주거창, 지붕 낮은 덮개와 난간/계단, 정원 울타리, 뒤의 다른 회색 건물 관찰. 왼쪽 가공선·변압기 지주는 밑동이 수풀에 가리고 등기구/241 표찰 미확인."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch25/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch25/receipt.json",
+      "observationCaseSupportId": "public-security-303",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍신안리241 · 원본 설치형태 한전주. NAVER2025-04에서 섭골길92-3 명문관원룸 표기·낮은 벽돌부·테라스·뒤의 높은 회색 건물을 관찰했습니다. 도로 변압기 지주 상부는 보이지만 전체241표찰과 같은 지주의 밑동·팔·등 연결은 미확인입니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "원본 신안리340 링/공식 A16 7.7m·2층은 원본SHP·DBF와 현재 자료가 일치합니다. 사진의 낮은 벽돌부/뒤 높은 회색 건물·마당·테라스가 각 원본 정점에 어떻게 대응하는지 미확인입니다. 현재7.7m균일 매스를 사진 전체와 일치한다고 볼 수 없어 높이 분리·외관 전체 적용을 보류합니다. 옆 건물 높이를 옮기지 않았습니다. Kakao는 일반지도로 복귀해 촬영 장면을 확인하지 못했습니다. 공공점은 지도 검색점이며 실제 시설점으로 재측량한 값이 아닙니다. 사진 가림/지도 실패는 부재 증거가 아닙니다. 사진 텍스처 재사용 권리 미확인으로 원본 사진은 모델에 입히지 않았습니다."
+    },
+    {
+      "supportId": "public-security-87",
+      "sourceCoordinate": [
+        127.2916422,
+        36.60816711
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuP4y,2A7PVB?c=19.00,0,0,2,adh&p=BKYNezbDNRcKKq56QbrnaA,175,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch26/public-security-87/originals/naver-BKY-front.png",
+          "pano": "BKYNezbDNRcKKq56QbrnaA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "EU공인중개사·EU빌 표기, 회색 석재형 외장·흰창틀과 금속난간·가로 띠·1층 유리 점포 출입구 및 오른쪽 유리 계단실 관찰. 120 전체 표찰/전주 없음 또는 가림 여부 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuP4y,2A7PVB?c=19.00,0,0,2,adh&p=RksgqAXhYVuLFh3vTTLGJw,-150,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch26/public-security-87/originals/naver-Rksg-pilotis-poles.png",
+          "pano": "RksgqAXhYVuLFh3vTTLGJw",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "독립 동북측: EU빌 회색 패널·반복 창·난간·EU부동산 1층 점포와 기둥 아래 열린 주차 공간. 교차로 쪽 가공선 지주와 멀리 다른 지주, ANEW 건물은 별개 관찰. 120 전체 표찰 및 같은 지주의 팔·등머리·밑동 연결 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuP4y,2A7PVB?c=19.00,0,0,2,adh&p=sBAdFxiyrdsoe-d3M0rBUQ,105,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch26/public-security-87/originals/naver-sBAd-west-pole.png",
+          "pano": "sBAdFxiyrdsoe-d3M0rBUQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "서쪽 촬영점에서 EU빌 유리 계단면·회색 측벽과 도로 모퉁이 가공선 콘크리트 지주, 밑동과 상부 검은 길쭉한 기구·지지대가 보임. 화면 상단 일부 잘리고 동일 지주 등기구 연결 및 서창리120 전체 표찰을 별도 확인해야 함. 사진은 시설 좌표 아님."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuP4y,2A7PVB?c=19.00,0,0,2,adh&p=sBAdFxiyrdsoe-d3M0rBUQ,110,35,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch26/public-security-87/originals/naver-sBAd-pole-upper.png",
+          "pano": "sBAdFxiyrdsoe-d3M0rBUQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "같은 sBAd 촬영점 상향: 가공선 콘크리트 전주에서 좌측으로 돌출된 금속 팔과 짙은 길쭉한 등형태가 접속되어 보임. 120 전체 관리표찰은 아직 읽지 못함. 같은 촬영점의 상향 사진이므로 독립 촬영점 아님."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuP4y,2A7PVB?c=19.00,0,0,2,adh&p=kXKiIkmqqJXKl_hxL0zKYg,105,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch26/public-security-87/originals/naver-kXKi-corner-pole.png",
+          "pano": "kXKiIkmqqJXKl_hxL0zKYg",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "kXKi 별도 촬영점: EU빌 전면 좌측 모퉁이 가공선 전주와 노란·검은 보호대, 밑동 부근 및 좌향 돌출물 후보가 보임. sBAd의 EU빌 모퉁이 주변 부착물과 배치가 유사하지만 완전 관리번호 120 읽히지 않아 동일 시설 ID 확정 불가."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch26/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch26/receipt.json",
+      "observationCaseSupportId": "public-security-87",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍서창리120 · 원본 설치형태 한전주. NAVER2025-04의 여러 촬영점에서 EU빌 후보의 상가·회색 패널·창열·유리 계단실과 도로 모퉁이 전주 후보를 관찰했습니다. 전체120표찰을 판독하지 못해 기존 공공점과의 실물 동일성은 미확인입니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "공식 건물12.95m·4층/전체16점 링을 유지합니다. 북측 상가·상부와 계단실의 일부 외관만 사진 비례로 참고했고 창/난간/상호의 치수·정확한 벽 정합은 미측량입니다. 동쪽 하부의 열린 주차공간 기하·기둥 위치/깊이·바닥 기준고·뒤쪽/지붕은 아직 재현하거나 확인하지 못했습니다. 남쪽 EU빌2차와 동일 건물로 합치지 않았습니다. 공공점은 실물 위치를 새로 측량한 값이 아닙니다. 기둥 전체와 등머리 중심 높이는 각각 미확인입니다. 촬영 카메라GPS/altitude는 시설 좌표·높이가 아닙니다. 사진 원본을 텍스처로 쓰지 않았고 이용 권리는 미확인입니다."
+    },
+    {
+      "supportId": "public-security-86",
+      "sourceCoordinate": [
+        127.2921382,
+        36.60821407
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuQmy,2A7Q3b?c=19.00,0,0,0,adh&p=otv5bC97BLCcBXXUhR-rHQ,177,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch26/public-security-86/originals/naver-otv-front.png",
+          "pano": "otv5bC97BLCcBXXUhR-rHQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "도로 정면에서 대원빌리지 글자·파란 유리면과 붉은 벽돌·기와 지붕, 앞 낮은 벽돌면·흰 띠·창·녹색 작은 차양, 우측 별도 흰 판넬 구조 및 어두운 건물 관찰. 법적 ID·연결/낮은 부분 소속 및 서창리119 전주 표찰은 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuQmy,2A7Q3b?c=19.00,0,0,0,adh&p=FpvVQw6tyF35uu9ThXcjtA,-150,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch26/public-security-86/originals/naver-Fpv-east-pole.png",
+          "pano": "FpvVQw6tyF35uu9ThXcjtA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "동북측 독립 촬영점: 대원빌리지 황색 글자와 파란 반사유리·밝은 벽, 인접 낮은 벽돌 방/초록 덮개 및 뒤 송산타운 별도 건물. 오른쪽 도로변 가공선 지주에서 우향 팔·어두운 등형태와 아래쪽이 보이나 119 전체 표찰/동일성은 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuQmy,2A7Q3b?c=19.00,0,0,0,adh&p=Alubl6NJkHIBF7PNcLoQaQ,-120,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch26/public-security-86/originals/naver-Alubl-east.png",
+          "pano": "Alubl6NJkHIBF7PNcLoQaQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "동측 독립 촬영점: 대원빌리지 파란 유리 계단면, 붉은 벽돌 측면·기와 지붕, 흰 벽 글자 및 낮은 차양 후보. Fpv에서 보인 가공선 지주와 팔·검은 등형태가 같은 도로변 배치로 대조되나 119 전체 표찰과 물리적 ID는 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuQmy,2A7Q3b?c=19.00,0,0,0,adh&p=WfOwOMMnewu8YtoXbBlKNA,145,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch26/public-security-86/originals/naver-WfOw-west.png",
+          "pano": "WfOwOMMnewu8YtoXbBlKNA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "서북측 별도 촬영점: 대원빌리지 금색 글자, 파란 유리·붉은 벽돌·검은 기와 지붕과 앞의 낮은 흰 판넬/지붕, 소나무, 우측 다른 높은 건물 입면. 좌측 가공선 지주·팔 일부는 프레임/UI 가림, 관리표찰119 미확인. 낮은 구조의 연결·소속은 HOLD."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuQmy,2A7Q3b?c=19.00,0,0,0,adh&p=FpvVQw6tyF35uu9ThXcjtA,-115,-5,35,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch26/public-security-86/originals/naver-Fpv-pole-base-zoom.png",
+          "pano": "FpvVQw6tyF35uu9ThXcjtA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "같은 Fpv 촬영점 확대: 낮은 벽돌 전면과 녹색 반투명 둥근 차양, 가공선 지주 밑동 및 작은 흰색 표식. 관리번호·위치명 119는 읽을 수 없고 같은 촬영점이므로 독립 수에 더하지 않음."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch26/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch26/receipt.json",
+      "observationCaseSupportId": "public-security-86",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍서창리119 · 원본 설치형태 한전주. NAVER2025-04에서 대원빌리지 표기·청색 유리·붉은 벽돌·기와·낮은 차양과 도로 전주 후보를 관찰했습니다. 전체119표찰 및 같은 지주의 밑동·팔·등머리/원본 대응은 미확인입니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "공식 건물10.0m·3층/전체18점 링을 유지합니다. 원본 링은 도로 쪽 북측 지붕에 대략 대응하지만 지도에 대원빌라로 표기된 남쪽 별도 지붕과의 관계, 낮은 구조·높은 유리부의 정확한 소속/경계는 미확인입니다. 전체 청색 유리·벽돌·기와를 현재10m균일 매스에 강제로 입히거나 옆 건물 높이를 옮기지 않았습니다. 공공점은 실물 위치를 새로 측량한 값이 아닙니다. 기둥 전체와 등머리 중심 높이는 각각 미확인입니다. 촬영 카메라GPS/altitude는 시설 좌표·높이가 아닙니다. 사진 원본을 텍스처로 쓰지 않았고 이용 권리는 미확인입니다."
+    },
+    {
+      "supportId": "public-security-88",
+      "sourceCoordinate": [
+        127.290254,
+        36.60793699
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLsE,2A7Pku?c=19.00,0,0,2,adh&p=-eVX-8JEOVndDxqxkWK4VQ,-127,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch27/public-security-88/originals/naver-eVX-near-front.png",
+          "pano": "-eVX-8JEOVndDxqxkWK4VQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "금강빌라 1동·26 표지, 적갈색 벽돌과 돌출 창의 흰 띠·짙은 창틀 및 입구 관찰. 전경 황토색 차양·건물은 따로 보이며 밑동/연결 소속 미확정. 121 표찰·해당 등은 확인 못함."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLsE,2A7Pku?c=19.00,0,0,2,adh&p=lDGbon4HDacq5mAWbuNwDA,-85,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch27/public-security-88/originals/naver-lDG-street-context.png",
+          "pano": "lDGbon4HDacq5mAWbuNwDA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "다른 동측 촬영점: 88 후보의 적갈색 벽체가 골목 멀리 보이고 전경의 황토색 외벽·유리 입구 건물은 별도 후보. 전경 부착물과 121 시설을 자동 연결하지 않음."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLsE,2A7Pku?c=19.00,0,0,2,adh&p=1J2971fm77iqGXm2kDv5wA,-145,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch27/public-security-88/originals/naver-1J-courtyard-pole.png",
+          "pano": "1J2971fm77iqGXm2kDv5wA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "북동측 별도 촬영점: 금강빌라1동 적갈색 벽돌, 중앙 흰 패널과 짙은 유리창, 금강빌·1동 출입부와 작은 노란 창·옥상 프레임, 포장 마당. 전경 가공선 콘크리트 전주·왼쪽 팔의 사각 등형태와 SOS 별도 설비가 보임. 지주 하단 일부가 SOS/보호대에 가리고 121 전체 관리표찰은 판독 전."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLsE,2A7Pku?c=19.00,0,0,2,adh&p=1J2971fm77iqGXm2kDv5wA,-145,-5,35,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch27/public-security-88/originals/naver-1J-pole-label.png",
+          "pano": "1J2971fm77iqGXm2kDv5wA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "같은 1J 촬영점 확대: 비상벨과 나란한 전주의 여러 부착 표식이 보이나 전체 조치원읍서창리121 관리표찰 가독성은 확대 판독 후 판단. 별도의 KT 기둥과 같은 기둥으로 합치지 않음."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLsE,2A7Pku?c=19.00,0,0,2,adh&p=-eVX-8JEOVndDxqxkWK4VQ,-90,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch27/public-security-88/originals/naver-eVX-pole-context.png",
+          "pano": "-eVX-8JEOVndDxqxkWK4VQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "eVX 촬영점 다른 방향에서 금강빌라1동 출입부·적벽돌과 지붕 프레임, 포장 마당 및 오른쪽 가공선 지주·하부가 보임. 등머리/121 표찰은 이 구도에서 확정 불가. 같은 eVX 촬영점의 회전이므로 독립 촬영점으로 중복 세지 않음."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch27/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch27/receipt.json",
+      "observationCaseSupportId": "public-security-88",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍서창리121 · 원본 설치형태 한전주. NAVER2025-04에서 내창2길26 금강빌라1동 후보의 벽돌·흰 패널·짙은 창틀과 작은 노란 창, 마당 전주 후보와 사각 등형태를 대조했습니다. 표식 가림으로 전체121표찰/실물 동일성은 미확인입니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "공식 건물9.9m·3층/17점 링·기준고를 유지했습니다. 실제 사진 출입면은 북동쪽으로 보이며 자동 선택된 남서쪽 front_edge에 사진을 억지로 붙이지 않았습니다. 북동측 출입부/노란 창·짧은 창 측면과 가림 위 북서 벽돌면 일부만 사진 참고했습니다. 창·흰 띠·창살·상호 치수/배치·정확한 도형-사진 대응은 미측량 가정입니다. 출입 계단·마당 기준고와 지붕 위 캐노피/프레임 전체·뒤쪽은 미확인/미재현입니다. 전주 밑동은 SOS설비/보호대에 가려 독립 높이·좌표를 새로 채택하지 않았습니다. 사진 가림/지도 실패는 실제 부재 증거가 아니며, 건물 A16과 시설의 기둥 전체/등머리 중심 높이는 서로 다른 항목입니다. 카메라GPS/altitude를 시설 위치/높이로 사용하지 않았습니다. 사진 텍스처는 사용하지 않았고 재사용 권리는 미확인입니다."
+    },
+    {
+      "supportId": "public-security-101",
+      "sourceCoordinate": [
+        127.2903175,
+        36.6078159
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLCT,2A7P0X?c=19.00,0,0,0,adh&p=lz9_7Sro2kKmTQvBPApE5w,-6,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch27/public-security-101/originals/naver-lz9-south-context.png",
+          "pano": "lz9_7Sro2kKmTQvBPApE5w",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "남쪽 골목 독립 촬영점: 가운데 회색 외벽·금색 창틀 건물과 왼쪽 더나은HOVE 건물, 오른쪽 낮은 밝은 덮개 및 적벽돌 건물·가공선주 여러 개를 구분. 건축물형 134 표찰·등기구는 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLCT,2A7P0X?c=19.00,0,0,0,adh&p=lDGbon4HDacq5mAWbuNwDA,-135,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch27/public-security-101/originals/naver-lDG-east-wall.png",
+          "pano": "lDGbon4HDacq5mAWbuNwDA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "동북측 근접 화면의 황토색 벽·격자창과 작은 부착물은 지도상 대상 링보다 동쪽에 있는 전경 건물 후보로 보인다. 원본 168-21 벽이나 134 시설과 동일시하지 않음. 링 건물은 가려짐."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLCT,2A7P0X?c=19.00,0,0,0,adh&p=0vdjbwopRqan4MtvVesewQ,-100,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch27/public-security-101/originals/naver-0vd-east-gap.png",
+          "pano": "0vdjbwopRqan4MtvVesewQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "동쪽 독립 촬영점: 전경 황토색 건물과 더나은하우스 사이 뒤쪽 회색 외벽/금색 창틀 일부. 원본 168-21에 대응하는 정확한 입면을 가림으로 확정할 수 없으며, 전경의 작은 돌출물을 134 등으로 분류하지 않음."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLCT,2A7P0X?c=19.00,0,0,0,adh&p=6SRLjeVkKpgXxOBpouitAw,30,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch27/public-security-101/originals/naver-6SRL-southwest-occlusion.png",
+          "pano": "6SRLjeVkKpgXxOBpouitAw",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "남서쪽 독립 촬영점에서 더나은HOUSE 밝은 회색 외장·노란/짙은 창 프레임이 전경을 가리고, 뒤에 적벽돌 건물과 가공선 전주가 보임. 전경을 168-21 또는 건축물형 134의 설치면으로 동일시하지 않음. 대상 링의 남서쪽 가림 상황 기록."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuLCT,2A7P0X?c=19.00,0,0,0,adh&p=-eVX-8JEOVndDxqxkWK4VQ,-165,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch27/public-security-101/originals/naver-eVX-neighbor-occlusion.png",
+          "pano": "-eVX-8JEOVndDxqxkWK4VQ",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "eVX 촬영점에서 황토색 서창오피스홈 계단·기둥 하부가 전경을 차지해 168-21 링 후보의 뒷면/부착점이 막힌다. 전경 천장 원형 조명은 별도 건물 부분으로 134에 귀속하지 않음. 가림은 부재 증거 아님."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch27/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch27/receipt.json",
+      "observationCaseSupportId": "public-security-101",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍서창리134 · 원본 설치형태 건축물. 지도·위성에서 내창2길24의 남쪽 별도 파란 지붕을 구분했으나 NAVER2025-04거리뷰에서는 전경 건물에 가려 해당 입면·실제 부착등을 확정하지 못했습니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "공식 건물10.8m·3층/13점 링을 유지합니다. 금강빌라1과 별도 원본이며 같은 파란 지붕이라는 이유로 합치지 않았습니다. 사진의 황토색 전경 건물이나 그 벽·천장 조명을 이 원본/134시설로 잘못 연결하지 않았고, 새 가로등 지주를 추가하지 않았습니다. 134전체표찰·실제 부착 벽·등머리·해당 건물 입구/외벽은 미확인입니다. Kakao는 일반지도로 복귀해 촬영 장면/월을 확인하지 못했습니다. 사진 가림/지도 실패는 실제 부재 증거가 아니며, 건물 A16과 시설의 기둥 전체/등머리 중심 높이는 서로 다른 항목입니다. 카메라GPS/altitude를 시설 위치/높이로 사용하지 않았습니다. 사진 텍스처는 사용하지 않았고 재사용 권리는 미확인입니다."
+    },
+    {
+      "supportId": "public-security-91",
+      "sourceCoordinate": [
+        127.2908564,
+        36.60760363
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuNmE,2A7OG0?c=19.00,0,0,2,adh&p=t1eoH9mNeJVUrqwm2zmC0g,-90,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261101/batch37/originals/naver-station1.png",
+          "pano": "t1eoH9mNeJVUrqwm2zmC0g",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-04 road junction shows paved lane, multi-storey grey/brick facades, storefronts and a parked vehicle. A short cylinder on the near wall is visually ambiguous; no identified light or readable 124 plate. Camera and source ring are not registered."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuNmE,2A7OG0?c=19.00,0,0,2,adh&p=Ozx_YZOJCILhC9GvambObw,-15,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261101/batch37/originals/naver-station2.png",
+          "pano": "Ozx_YZOJCILhC9GvambObw",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "Independent southern camera looking north toward junction: paved road, lane opening between red-brick and grey-clad buildings, sidewalk/forecourt, eaves, windows and parked vehicle. Small dark wall-mounted object is ambiguous; no readable plate 124 and no identified security light. Exact source polygon, head and physical passage are unregistered."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261101/batch37/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261101/batch37/receipt.json",
+      "observationCaseSupportId": "public-security-91",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍서창리124 · 원본 설치형태 건축물. 두 NAVER 2025-04 독립 거리뷰에서 포장 교차로·골목과 회색/적벽돌 외벽을 확인했으나 124 표찰이나 보안등 등기구를 식별하지 못했습니다. 원본169-2 작은 도형의 위치는 영상 대조 후 조건부 보류했고 보안등의 공식 좌표와 모델 등머리 위치는 유지했습니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "공식 시설124와 사진의 작은 벽 부착물은 동일성 미확인입니다. 차량에 가린 바닥·실제 벽·통행권한·촬영일 이후 현재 상태는 미확인입니다. 기존4.2m는 누락된 건물높이를 채운 표시가정이며 조명높이 실측값이 아닙니다. 도형 보류로 모델 차폐만 바뀌며 실제 조명 개선이나 실제 점등상태를 뜻하지 않습니다. 카메라GPS/altitude는 시설좌표·등머리높이가 아닙니다."
+    },
+    {
+      "supportId": "public-security-318",
+      "sourceCoordinate": [
+        127.291476,
+        36.60506974
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuOYu,2A7I4A?c=19.00,0,0,2,adh&p=mCT9IWPsYX3j_sRIgDWX1w,-145,0,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261101/batch38/originals/naver-station1.png",
+          "pano": "mCT9IWPsYX3j_sRIgDWX1w",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "북동측 공공도로: 벚나무 뒤 백담빌 주변 외벽 및 1층 열린 주차 공간이 일부 보임. 전경 회색 전주는 상부가 가지에 가리고 하부는 스쿠터와 겹침. 오른쪽 별도 녹색 지주에 긴 팔과 도로 조명 헤드가 보이나 회색 전주의 부착등이나 024로 동일시 불가. 표찰 024 판독 안 됨."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuOYu,2A7I4A?c=19.00,0,0,2,adh&p=4t-jFUpxbiwVuGp1I5wbKg,140,25,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261101/batch38/originals/naver-station2-upper.png",
+          "pano": "4t-jFUpxbiwVuGp1I5wbKg",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "서쪽 공공 촬영점에서 건물/가지 뒤 회색 콘크리트 전주 후보와 별도 녹색 가로등 지주의 등머리를 볼 수 있으나 회색 지주 상부는 꽃가지에 가리고 밑동은 프레임 하단에서 일부 잘림. 녹색 지주의 등머리를 회색 전주 부착등이나 024로 동일시 불가. 노란 표시는 광고로 보이며 024 표찰 판독 안 됨."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuOYu,2A7I4A?c=19.00,0,0,2,adh&p=4t-jFUpxbiwVuGp1I5wbKg,140,0,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261101/batch38/originals/naver-station2-lower.png",
+          "pano": "4t-jFUpxbiwVuGp1I5wbKg",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "두 번째 촬영점의 별도 회전: 콘크리트 지주 밑동과 노란 광고지, 앞 나무 및 개방형 1층 주차장 보임. 지주 상부/등머리는 화면 밖 또는 가지에 가림. 같은 촬영점의 upper 사진과 합쳐 보아도 024 표찰 및 등머리 연결은 확인되지 않음."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261101/batch38/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261101/batch38/receipt.json",
+      "observationCaseSupportId": "public-security-318",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍침산리024 · 원본 설치형태 한전주. NAVER 2025-04의 독립 촬영점2곳(원본사진3장)에서 회색 콘크리트 전주 후보와 별도 녹색 가로등의 긴 팔·등머리를 구별했습니다. 024 표찰과 회색 지주에 보안등이 부착된 관계는 나뭇가지에 가려 확인하지 못했습니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "별도 녹색 가로등을 024 한전주 보안등으로 연결하거나 중복 광원을 추가하지 않았습니다. 18개 독립 영상패치로 대조한 위성의 지붕과 원본 도형은 대체로 대응하지만 실제 벽·밑동·법적 ID의 정밀 대응은 미확인입니다. 건물 A16 15.4m·4층은 보존하고 전주/조명 높이로 쓰지 않았습니다. 기존 지주 전체 8m·등머리 중심 약6m는 모델 가정이며 사진 실측이 아닙니다. 관측된 1층 주차 개방부의 깊이·기둥 경계는 미측량이고 수치 차폐 매스는 유지했습니다. 카메라GPS·altitude40m는 시설높이가 아니며 꽃가지 가림/표찰 미판독은 실제 부재의 근거가 아닙니다. 위성촬영일은 미확인이고 현재 점등상태·광량·재사용 권리는 확인하지 않았습니다."
+    },
+    {
+      "supportId": "public-security-173",
+      "sourceCoordinate": [
+        127.2894808,
+        36.61487808
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuJMb,2A87yz?c=19.00,0,0,2,adh&p=j9WZCLoxitdpfjlZnTK0tA,15,25,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261101/batch39/originals/naver-station1-upper.png",
+          "pano": "j9WZCLoxitdpfjlZnTK0tA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-04 독립 촬영점의 원본. 콘크리트 전주·팔·도로등과 벽돌 외벽의 별도 돌출 조명 후보를 구별하며 017 표찰·공공 시설 동일성은 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuJMb,2A87yz?c=19.00,0,0,2,adh&p=j9WZCLoxitdpfjlZnTK0tA,40,0,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261101/batch39/originals/naver-station1-lower.png",
+          "pano": "j9WZCLoxitdpfjlZnTK0tA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-04 독립 촬영점의 원본. 콘크리트 전주·팔·도로등과 벽돌 외벽의 별도 돌출 조명 후보를 구별하며 017 표찰·공공 시설 동일성은 미확인."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuJMb,2A87yz?c=19.00,0,0,2,adh&p=k1NUxxcdKd_sDsJD4YbACg,20,15,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261101/batch39/originals/naver-station2.png",
+          "pano": "k1NUxxcdKd_sDsJD4YbACg",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "2025-04 독립 촬영점의 원본. 콘크리트 전주·팔·도로등과 벽돌 외벽의 별도 돌출 조명 후보를 구별하며 017 표찰·공공 시설 동일성은 미확인."
+        }
+      ],
+      "observationRecord": "output/reality_alignment_20261101/batch39-source-check/root-review.json",
+      "sourceReceipt": "output/reality_alignment_20261101/batch39-source-check/root-admission-receipt.json",
+      "observationCaseSupportId": "public-security-173",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍신안리017 · 원본 설치형태 한전주. NAVER 2025-04 독립 촬영점2곳의 원본사진3장에서 콘크리트 전주·팔·등머리와 벽돌 건물 벽의 별도 돌출 기구를 관찰했습니다. 벽 기구를 원본017 한전주 보안등으로 연결하지 않았습니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "017 표찰·물리 ID·정밀 위치·높이는 미확인입니다. 원본 건물10.9m·3층/도형을 보존했으며 조명 높이로 쓰지 않았습니다. 지주 전체8m·등머리 중심 약6m는 기존 모델 가정입니다. 카메라GPS/altitude40m는 시설 실측이 아닙니다. 위성촬영일·현재점등·광량·미관측 면은 미확인이고 조명이나 건물을 이동/삭제하지 않았습니다. 원본9파일의 촬영기록·공개metadata를 로컬에서 대조했으며 수집 에이전트의 최종 보고서는 미완료 상태입니다."
+    },
+    {
+      "supportId": "public-security-209",
+      "sourceCoordinate": [
+        127.2891953,
+        36.62317203
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuJ2J,2A8t4v?c=19.00,0,0,2,adh&p=3P0jdwNCY1V0V85Oi_SvFA,8,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261101/batch40/originals/naver-station1.png",
+          "pano": "3P0jdwNCY1V0V85Oi_SvFA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "앞쪽22낮은집과 뒤쪽22-1상부후보를 구별했습니다. 090표찰·실제조명 대응은 미확인입니다."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuJ2J,2A8t4v?c=19.00,0,0,2,adh&p=ZhDoTvax5CoSq5DdodyUKw,15,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261101/batch40/originals/naver-station2.png",
+          "pano": "ZhDoTvax5CoSq5DdodyUKw",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "앞쪽22낮은집과 뒤쪽22-1상부후보를 구별했습니다. 090표찰·실제조명 대응은 미확인입니다."
+        }
+      ],
+      "observationRecord": "output/reality_alignment_20261101/batch40-integration/root-review.json",
+      "sourceReceipt": "output/reality_alignment_20261101/batch40-integration/root-admission-receipt.json",
+      "observationCaseSupportId": "public-security-209",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍신안리090 · 원본 설치형태 한전주. NAVER 2025-04 독립촬영점2곳과 위성2장을 대조했습니다. 뒤쪽 벽돌 건물의 상부·흰띠·발코니 참고 외관만 표시하고 앞쪽22낮은집을22-1에 연결하지 않았습니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "090표찰·물리시설ID·정밀위치·전주전체/등머리높이는 미확인입니다. 원본 건물10.55m·3층/도형은 유지하며 조명높이로 쓰지 않습니다. 지주전체8m·등머리중심 약6m는 기존 가정입니다. 상부외관의 창크기/띠간격/발코니깊이/재질은 사진참고 가정이고 아래층·후면·지붕형태는 보류입니다. 카메라GPS/altitude40m는 시설실측이 아닙니다. 위성촬영일·현재점등·광량은 미확인입니다. 공공조명을 이동/삭제/추가하지 않았습니다."
+    },
+    {
+      "supportId": "public-security-165",
+      "sourceCoordinate": [
+        127.29165,
+        36.61484647
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuP7T,2A87iU?c=19.00,0,0,2,adh&p=cWge4xUa8u2Y1LyZxJ6YKA,103,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch01/D-public-security-165/pano2.png",
+          "pano": "cWge4xUa8u2Y1LyZxJ6YKA",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "원본005한전주와 입구구형등은 동일시설로 확인되지 않았습니다."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuP7T,2A87iU?c=19.00,0,0,2,adh&p=MjEaLNhafl-Awd69MvTQ8A,103,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch01/D-public-security-165/pano3.png",
+          "pano": "MjEaLNhafl-Awd69MvTQ8A",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "원본005한전주와 입구구형등은 동일시설로 확인되지 않았습니다."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch01/findings.json",
+      "sourceReceipt": "output/reality_alignment_20261101/batch41-source-check/root-admission-receipt.json",
+      "sourceComparison": "output/reality_alignment_20261101/batch41-source-check/source-comparison.json",
+      "observationCaseSupportId": "public-security-165",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍신안리005 · 원본 설치형태 한전주. NAVER2025-04 서로다른촬영점2곳에서 아파트입구 구형등2개와 별도콘크리트전주를 구별했습니다. 구형등을 원본005에 연결하지 않았습니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "원본좌표·005표찰·실제시설ID·전주전체/등머리높이는 미확인입니다. 건물공식40.1m·14층/도형은 유지하며 등머리높이로 쓰지 않습니다. 지주8m·등머리약6m는 기존가정입니다. 옛검색점은 모델등머리 초점으로 공공원본좌표와 약1.15m 다릅니다. 사진속입구등의 높이·좌표를 측정값으로 채택하거나 새조명으로 추가하지 않았습니다. 위성화면은 전체핀과10m축척표시만 대조한 단일영상참고이며 독립영상패치정합/측량이 아닙니다. 지붕기복·정밀벽경계·위성촬영일·현재점등·광량·미관측면은 미확인입니다. 공식좌표를 이동하거나 광원을 삭제하지 않았습니다."
+    },
+    {
+      "supportId": "public-security-285",
+      "sourceCoordinate": [
+        127.2864543,
+        36.6160109
+      ],
+      "sourceRows": 1,
+      "observedSceneHeadLowerBound": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuByu,2A8am2?c=19.00,0,0,2,adh&p=4Cw9_RFa03PCaFE0jnTD5g,146,10,80,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch01/E-public-security-285/pano1.png",
+          "pano": "4Cw9_RFa03PCaFE0jnTD5g",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "원본218과 사진의신안219 표찰을 구별했습니다. 시설측량/동일성은 미확인입니다."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuByu,2A8am2?c=19.00,0,0,2,adh&p=LUWPrIXNyvDSufqLjdl__g,146,10,64.69,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch01/E-public-security-285/pano2-label-zoom.png",
+          "pano": "LUWPrIXNyvDSufqLjdl__g",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "원본218과 사진의신안219 표찰을 구별했습니다. 시설측량/동일성은 미확인입니다."
+        },
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuByu,2A8am2?c=19.00,0,0,2,adh&p=LUWPrIXNyvDSufqLjdl__g,146,40,64.69,Float",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch01/E-public-security-285/pano2-upper.png",
+          "pano": "LUWPrIXNyvDSufqLjdl__g",
+          "month": "2025-04",
+          "provider": "NAVER",
+          "identity_with_public_record_verified": false,
+          "viewNote": "원본218과 사진의신안219 표찰을 구별했습니다. 시설측량/동일성은 미확인입니다."
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch01/findings.json",
+      "sourceReceipt": "output/reality_alignment_20261101/batch41-source-check/root-admission-receipt.json",
+      "sourceComparison": "output/reality_alignment_20261101/batch41-source-check/source-comparison.json",
+      "observationCaseSupportId": "public-security-285",
+      "physicalIdentityConfirmed": false,
+      "status": "photo_survey_attempted_public_identity_unresolved",
+      "description": "조치원읍신안리218 · 원본 설치형태 한전주. NAVER2025-04 사진3장/촬영점2곳을 대조했습니다. 가까운전주의 표찰신안219와 상부등머리를 보았으나 원본218과의 시설동일성을 확인하지 않았습니다.",
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "limits": "원본218과 사진219의 번호가 다르지만 실제동일/별도시설을 확정하지 않습니다. 건물공식12.7m·4층/도형은 유지하며 조명높이가 아닙니다. 지주8m·등머리약6m는 기존가정입니다. 옛검색점은 모델등머리 초점으로 공공원본좌표와 약1.15m 다릅니다. 219사진을218의 높이/좌표근거로 사용하지 않았습니다. 기존public-security-286의219표찰문자검토와도 별개이며 새실물ID확정이 아닙니다. 위성화면은 전체핀과10m축척표시만 대조한 단일영상참고이며 독립영상패치정합/측량이 아닙니다. 지붕기복·정밀벽경계·위성촬영일·현재점등·광량·미관측면은 미확인입니다. 공식좌표를 이동하거나 광원을 삭제하지 않았습니다."
+    }
+  ],
+  "nameplates": [
+    {
+      "supportId": "public-security-286",
+      "sourceCoordinate": [
+        127.2861242,
+        36.61592631
+      ],
+      "matchedSourceLabel": "조치원읍신안리219",
+      "observedLines": [
+        "조치원읍",
+        "보안등",
+        "신안리219"
+      ],
+      "status": "photo_nameplate_text_matches_source_geometry_held",
+      "physicalIdentityConfirmed": false,
+      "facilityCoordinates": null,
+      "measuredHeightM": null,
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/entry/coordinates/3zuByu,2A8am2?c=19.00,0,0,2,adh&p=LUWPrIXNyvDSufqLjdl__g,121.59,-25.37,45,Float",
+          "pano": "LUWPrIXNyvDSufqLjdl__g",
+          "month": "2025-04",
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch02/sinan219/pano-label-max.png",
+          "sha256": "cf6ee45a22c42e6904d1e28f74692422ebf6a1bbb95da874c0a88d1691cebc46"
+        }
+      ],
+      "observationRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch02/findings.json",
+      "limits": "2025-04 plate text matches one2026-08-31 source label; no position/height/current-state validation; preserve public286 position and distinguish nearby218/public285."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "official_id": "2009226027363450472100000000",
+    "edge": [
+      5,
+      0
+    ],
+    "z_min": 3.45,
+    "z_max": 12.35,
+    "outset_m": 0.55,
+    "image_file": "data/raw/aside/collection/03-streetview/hero-homepistel/01-front-near-streetview.png",
+    "source": "NAVER Map street view",
+    "imagery_month": "2025-04",
+    "identity_basis": "Dolmaru4gil5/parcel296-8, official footprint + NAVER name/address/sign; see original manifest",
+    "verified_visible_wall": true,
+    "pixel_corners": [
+      [
+        970,
+        1500
+      ],
+      [
+        2670,
+        1290
+      ],
+      [
+        1910,
+        175
+      ],
+      [
+        1110,
+        740
+      ]
+    ],
+    "uv_corners": [
+      [
+        0.3368055555555556,
+        0.16666666666666663
+      ],
+      [
+        0.9270833333333334,
+        0.2833333333333333
+      ],
+      [
+        0.6631944444444444,
+        0.9027777777777778
+      ],
+      [
+        0.3854166666666667,
+        0.5888888888888889
+      ]
+    ],
+    "homography": [
+      0.03426631897146115,
+      0.26261157148142544,
+      0.3368055555555556,
+      -0.05326043085616261,
+      0.7491995022114594,
+      0.16666666666666663,
+      -0.5997426971393977,
+      0.5552444377175724,
+      1.0
+    ],
+    "status": "manually inspected reference projection trial; perspective/panorama distortion and baked wires remain; not survey texture; unseen faces not inferred"
+  }
+]

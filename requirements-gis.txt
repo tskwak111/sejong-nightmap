@@ -1,0 +1,9 @@
+numpy==2.5.4
+shapely==2.2.0
+pyproj==3.8.0
+rasterio==1.5.2
+scipy==1.18.1
+# Photo correspondence, perspective rectification and source-ink contours.
+opencv-python-headless==5.0.0.93
+# Official FarmMap SHP and DBF reader.
+pyshp==3.0.3

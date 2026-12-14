@@ -1,0 +1,4154 @@
+{
+  "origin_lon_lat": [
+    127.2918,
+    36.60655
+  ],
+  "sample_bbox": [
+    127.2904,
+    36.6057,
+    127.2932,
+    36.6074
+  ],
+  "units": "metres",
+  "terrain": "flat; not measured",
+  "buildings": [
+    {
+      "osm_id": "777290421",
+      "name": "스타캐슬",
+      "height_m": 14.4,
+      "height_raw": "14.4",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "5",
+      "longitude": 127.29155065,
+      "latitude": 36.6061703,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290421",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "3",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루4길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "5",
+        "height": "14.4",
+        "name": "스타캐슬",
+        "name:en": "Star Castle",
+        "name:ko": "스타캐슬"
+      },
+      "points": [
+        [
+          -30.65193878666227,
+          -37.77422875512665
+        ],
+        [
+          -18.886809798932283,
+          -33.46861589064679
+        ],
+        [
+          -13.849751913550811,
+          -46.61860327109695
+        ],
+        [
+          -25.847514332142936,
+          -50.680087643889635
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290422",
+      "name": "세종빌1",
+      "height_m": 12.35,
+      "height_raw": "12.35",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.2912888,
+      "latitude": 36.606249000000005,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290422",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "10-1",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "12.35",
+        "name": "세종빌1",
+        "name:en": "Sejongville 1",
+        "name:ko": "세종빌1"
+      },
+      "points": [
+        [
+          -52.39274355899896,
+          -27.520470059308863
+        ],
+        [
+          -39.858186266881084,
+          -22.593456917785332
+        ],
+        [
+          -33.07654495088547,
+          -39.69400555877777
+        ],
+        [
+          -48.79621467102917,
+          -45.86387806019137
+        ],
+        [
+          -54.55790507007589,
+          -31.33783417124389
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290423",
+      "name": "세종빌2",
+      "height_m": 10.15,
+      "height_raw": "10.15",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "3",
+      "longitude": 127.29135930000001,
+      "latitude": 36.606096475,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290423",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "1",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루4길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "3",
+        "height": "10.15",
+        "name": "세종빌2",
+        "name:en": "Sejongville 2",
+        "name:ko": "세종빌2"
+      },
+      "points": [
+        [
+          -48.286255633951384,
+          -48.07218942393001
+        ],
+        [
+          -33.658104859290304,
+          -43.25614917625977
+        ],
+        [
+          -30.571469740387375,
+          -52.588760866617044
+        ],
+        [
+          -45.199634608439084,
+          -57.39370927146463
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290424",
+      "name": "영웅홈피스텔",
+      "height_m": 12.55,
+      "height_raw": "12.55",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.2917304,
+      "latitude": 36.60621835,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290424",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "5",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루4길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "12.55",
+        "name": "영웅홈피스텔",
+        "name:en": "Hero Homepagetel",
+        "name:ko": "영웅홈피스텔"
+      },
+      "points": [
+        [
+          -14.681786507638265,
+          -32.48098862607049
+        ],
+        [
+          -2.4067023611384473,
+          -28.142062944582424
+        ],
+        [
+          2.2277687483930944,
+          -41.12558547367026
+        ],
+        [
+          -10.047331595188588,
+          -45.46451768874534
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290425",
+      "name": "",
+      "height_m": 10.3,
+      "height_raw": "10.3",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "3",
+      "longitude": 127.291869125,
+      "latitude": 36.6062653,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290425",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "7",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루4길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "3",
+        "height": "10.3"
+      },
+      "points": [
+        [
+          -0.2505117644210406,
+          -27.975607859155666
+        ],
+        [
+          8.803695837692578,
+          -24.713077151617682
+        ],
+        [
+          12.624014225975966,
+          -35.21086072717307
+        ],
+        [
+          3.5608501552040526,
+          -38.47339541096194
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290426",
+      "name": "성현빌",
+      "height_m": 12.0,
+      "height_raw": "12",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.29183367499999,
+      "latitude": 36.606020975,
+      "osm_timestamp": "2026-10-24T14:52:33Z",
+      "source_url": "https://www.openstreetmap.org/way/777290426",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "6",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루4길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "12",
+        "name": "성현빌",
+        "name:ko": "성현빌"
+      },
+      "points": [
+        [
+          9.546312976717727,
+          -50.80218850349781
+        ],
+        [
+          12.874565722276488,
+          -61.599591822847984
+        ],
+        [
+          -3.5161273665207027,
+          -66.61545706868597
+        ],
+        [
+          -6.853308335783394,
+          -55.80695045156266
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290427",
+      "name": "",
+      "height_m": 12.4,
+      "height_raw": "12.4",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.291658825,
+      "latitude": 36.605965625,
+      "osm_timestamp": "2026-10-24T14:52:33Z",
+      "source_url": "https://www.openstreetmap.org/way/777290427",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "2-1",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루4길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "12.4"
+      },
+      "points": [
+        [
+          -8.911090179398544,
+          -55.77365748180452
+        ],
+        [
+          -4.106623532396167,
+          -69.74481847705647
+        ],
+        [
+          -16.34598003873176,
+          -73.91728611917983
+        ],
+        [
+          -21.159376033299857,
+          -59.957215378744394
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290428",
+      "name": "",
+      "height_m": 14.7,
+      "height_raw": "14.7",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "5",
+      "longitude": 127.29145945,
+      "latitude": 36.60592045,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290428",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "2",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루4길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "5",
+        "height": "14.7"
+      },
+      "points": [
+        [
+          -26.912227405523975,
+          -61.94356718420939
+        ],
+        [
+          -22.76985177709572,
+          -73.91727150399566
+        ],
+        [
+          -34.025062950634776,
+          -77.77899974346684
+        ],
+        [
+          -38.16742476546999,
+          -65.8052900700105
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290429",
+      "name": "피렌체",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.2911904,
+      "latitude": 36.6059,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290429",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "3",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "name": "피렌체",
+        "name:ko": "피렌체"
+      },
+      "points": [
+        [
+          -50.42465193420421,
+          -64.17396390490947
+        ],
+        [
+          -62.62823453843917,
+          -68.22429859815816
+        ],
+        [
+          -58.655896030792626,
+          -80.08704858687052
+        ],
+        [
+          -46.45229846065523,
+          -76.03670832624502
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290430",
+      "name": "서초빌딩",
+      "height_m": 11.1,
+      "height_raw": "11.1",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.29149405,
+      "latitude": 36.606320525,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290430",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "10-4",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "11.1",
+        "name": "서초빌딩",
+        "name:ko": "서초빌딩"
+      },
+      "points": [
+        [
+          -35.894733542112434,
+          -22.304951653554344
+        ],
+        [
+          -23.002320218345652,
+          -17.533273775486663
+        ],
+        [
+          -18.85101174515858,
+          -28.619214810030442
+        ],
+        [
+          -31.7434394342567,
+          -33.40199586208347
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290431",
+      "name": "미니빌딩",
+      "height_m": 11.1,
+      "height_raw": "11.1",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.29166169999999,
+      "latitude": 36.6063683,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290431",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "10-6",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "11.1",
+        "name": "미니빌딩",
+        "name:ko": "미니빌딩"
+      },
+      "points": [
+        [
+          -20.228797623700864,
+          -16.32370469116284
+        ],
+        [
+          -8.928938682461144,
+          -12.206726428357992
+        ],
+        [
+          -4.518156533865736,
+          -24.002870683911432
+        ],
+        [
+          -15.818028871009027,
+          -28.119854671923655
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290432",
+      "name": "",
+      "height_m": 11.1,
+      "height_raw": "11.1",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.2918112,
+      "latitude": 36.60641915,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290432",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "10-8",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "11.1"
+      },
+      "points": [
+        [
+          -6.11068567143316,
+          -11.052637966575201
+        ],
+        [
+          -2.2635510844429385,
+          -21.705786785552355
+        ],
+        [
+          8.114782397530506,
+          -17.988278870685306
+        ],
+        [
+          4.267636612696827,
+          -7.335134635265195
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290433",
+      "name": "영웅하우스",
+      "height_m": 13.15,
+      "height_raw": "13.15",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.29196747142858,
+      "latitude": 36.6064704,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290433",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "7",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루2길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "13.15",
+        "name": "영웅하우스",
+        "name:en": "Hero House",
+        "name:ko": "영웅하우스"
+      },
+      "points": [
+        [
+          11.469827018861698,
+          -3.1737424460785877
+        ],
+        [
+          13.37550833499633,
+          -8.333857826867675
+        ],
+        [
+          11.68455861301218,
+          -8.94419684275218
+        ],
+        [
+          9.939930969912835,
+          -12.406471824913707
+        ],
+        [
+          11.711410362341056,
+          -17.21148275950274
+        ],
+        [
+          25.65056801090589,
+          -12.095722514653076
+        ],
+        [
+          21.051865805635853,
+          0.3329366274389875
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290434",
+      "name": "세영오피스텔",
+      "height_m": 20.88,
+      "height_raw": "20.88",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "5",
+      "longitude": 127.29128115,
+      "latitude": 36.60646,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290434",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "2",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루5길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "5",
+        "height": "20.88",
+        "name": "세영오피스텔",
+        "name:ko": "세영오피스텔"
+      },
+      "points": [
+        [
+          -36.62828027882509,
+          -0.15528036176797377
+        ],
+        [
+          -32.53962361887484,
+          -10.719667707530842
+        ],
+        [
+          -56.21299741628019,
+          -19.819108532264096
+        ],
+        [
+          -60.301629312403435,
+          -9.25471007316005
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290435",
+      "name": "세영빌딩",
+      "height_m": 23.26,
+      "height_raw": "23.26",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "6",
+      "longitude": 127.2914672,
+      "latitude": 36.60657495,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290435",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "2-1",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루5길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "6",
+        "height": "23.26",
+        "name": "세영빌딩",
+        "name:en": "Seyoung Building",
+        "name:ko": "세영빌딩"
+      },
+      "points": [
+        [
+          -26.688331642104973,
+          10.098337300323056
+        ],
+        [
+          -22.384943353452933,
+          -0.23300844862735312
+        ],
+        [
+          -32.86168598365439,
+          -4.560815822001869
+        ],
+        [
+          -37.165063847655105,
+          5.770535104382233
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290436",
+      "name": "홈인레지던스",
+      "height_m": 15.7,
+      "height_raw": "15.7",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "5",
+      "longitude": 127.29192867500001,
+      "latitude": 36.60666115,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290436",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "9",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루2길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "5",
+        "height": "15.7",
+        "name": "홈인레지던스",
+        "name:en": "Home In Residence",
+        "name:ko": "홈인레지던스"
+      },
+      "points": [
+        [
+          17.571512884073783,
+          20.00796036802628
+        ],
+        [
+          21.033948517663553,
+          9.998448347504729
+        ],
+        [
+          5.448610209792471,
+          4.660753648068223
+        ],
+        [
+          1.9951373778127621,
+          14.670271866315204
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290437",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.2916312,
+      "latitude": 36.6065567,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290437",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "10-5",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential"
+      },
+      "points": [
+        [
+          -20.89976207946352,
+          3.539977458706301
+        ],
+        [
+          -17.517883466387076,
+          -5.204488423623403
+        ],
+        [
+          -9.304694648966354,
+          -2.0529452041251597
+        ],
+        [
+          -12.686580376648978,
+          6.691517487623158
+        ]
+      ]
+    },
+    {
+      "osm_id": "777290438",
+      "name": "크로바하우스",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29175144999999,
+      "latitude": 36.60659655,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777290438",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "10-7",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "name": "크로바하우스",
+        "name:en": "Clover House",
+        "name:ko": "크로바하우스"
+      },
+      "points": [
+        [
+          -10.736173938463208,
+          7.712441449799462
+        ],
+        [
+          -1.2614999127371735,
+          11.29677504483815
+        ],
+        [
+          2.0488210754767917,
+          2.6188989391340805
+        ],
+        [
+          -7.425861135863789,
+          -0.965438256744632
+        ]
+      ]
+    },
+    {
+      "osm_id": "777470409",
+      "name": "조치원성결교회",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.293142575,
+      "latitude": 36.6071225,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777470409",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "19",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루4길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "조치원성결교회",
+        "name:en": "Jochiwon Holiness Church",
+        "name:ko": "조치원성결교회",
+        "religion": "christian"
+      },
+      "points": [
+        [
+          102.81597055531749,
+          73.64049906959937
+        ],
+        [
+          108.22863829609426,
+          82.51818923778596
+        ],
+        [
+          122.24811580978222,
+          86.3357554165832
+        ],
+        [
+          133.40472728794265,
+          83.79470149586018
+        ],
+        [
+          137.30601080871838,
+          51.97957938604873
+        ],
+        [
+          128.10877403326862,
+          49.41602365659752
+        ],
+        [
+          121.80141911264758,
+          41.18193637544672
+        ],
+        [
+          107.02136625321197,
+          39.38402096203473
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731450",
+      "name": "강원빌",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29150987142857,
+      "latitude": 36.605726385714284,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777731450",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "2",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "name": "강원빌",
+        "name:ko": "강원빌"
+      },
+      "points": [
+        [
+          -27.968028942258297,
+          -83.21656480761499
+        ],
+        [
+          -19.656347096355773,
+          -80.61988352229024
+        ],
+        [
+          -14.986089250296658,
+          -95.42332676820813
+        ],
+        [
+          -28.50489781193657,
+          -99.65125974387898
+        ],
+        [
+          -31.797356820793787,
+          -97.27648448554442
+        ],
+        [
+          -33.157272190873606,
+          -92.97083297142497
+        ],
+        [
+          -25.632908481367586,
+          -90.6182890184136
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731451",
+      "name": "",
+      "height_m": 4.7,
+      "height_raw": "4.7",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "1",
+      "longitude": 127.291725,
+      "latitude": 36.605797475,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777731451",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "21",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "commercial",
+        "building:levels": "1",
+        "height": "4.7"
+      },
+      "points": [
+        [
+          -16.220728680401308,
+          -76.66934907167544
+        ],
+        [
+          -4.035049521062479,
+          -72.14177637499672
+        ],
+        [
+          2.8003839783331337,
+          -90.34090110791988
+        ],
+        [
+          -9.385317390040804,
+          -94.87958039608534
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731452",
+      "name": "",
+      "height_m": 5.2,
+      "height_raw": "5.2",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "1",
+      "longitude": 127.2920332375,
+      "latitude": 36.606100312500004,
+      "osm_timestamp": "2025-06-28T19:53:45Z",
+      "source_url": "https://www.openstreetmap.org/way/777731452",
+      "tags": {
+        "addr:housenumber": "3",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루4길",
+        "building": "commercial",
+        "building:levels": "1",
+        "height": "5.2"
+      },
+      "points": [
+        [
+          14.574445546653369,
+          -45.031727129144286
+        ],
+        [
+          23.404997594830835,
+          -43.12301887592802
+        ],
+        [
+          26.545354102462742,
+          -45.40899743734501
+        ],
+        [
+          26.921127932895086,
+          -47.14013256818957
+        ],
+        [
+          29.30103219022928,
+          -58.04850277853385
+        ],
+        [
+          16.489105268885304,
+          -60.82279373750649
+        ],
+        [
+          14.118163483896481,
+          -49.98100217625555
+        ],
+        [
+          15.585449853073419,
+          -49.6591858430786
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731453",
+      "name": "코너그레이",
+      "height_m": 12.95,
+      "height_raw": "12.95",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.29200846666667,
+      "latitude": 36.606294616666666,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777731453",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "5",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루2길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "12.95",
+        "name": "코너그레이",
+        "name:ko": "코너그레이"
+      },
+      "points": [
+        [
+          10.369391556702434,
+          -22.870968767330567
+        ],
+        [
+          23.109684897639184,
+          -18.509811955520327
+        ],
+        [
+          27.4310431820655,
+          -29.506953941356723
+        ],
+        [
+          23.279714656291073,
+          -33.21337347804077
+        ],
+        [
+          14.968092254559373,
+          -36.1762983792333
+        ],
+        [
+          12.749262132660308,
+          -29.762219894113056
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731454",
+      "name": "쿡노래연습장",
+      "height_m": 5.7,
+      "height_raw": "5.7",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "1",
+      "longitude": 127.292462825,
+      "latitude": 36.6065263,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777731454",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "3",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루6길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "commercial",
+        "building:levels": "1",
+        "height": "5.7",
+        "name": "쿡노래연습장",
+        "name:ko": "쿡노래연습장"
+      },
+      "points": [
+        [
+          52.36571441641923,
+          3.440238292599042
+        ],
+        [
+          64.52442611719641,
+          4.949516821632638
+        ],
+        [
+          66.2423196793586,
+          -8.699814936828634
+        ],
+        [
+          54.074642144011264,
+          -10.209095921050393
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731455",
+      "name": "쌍용자동차 조치원서비스센터",
+      "height_m": 6.1,
+      "height_raw": "6.1",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "1",
+      "longitude": 127.2918613,
+      "latitude": 36.606823425,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777731455",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "10",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루5길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "yes",
+        "building:levels": "1",
+        "height": "6.1",
+        "name": "쌍용자동차 조치원서비스센터",
+        "name:en": "Ssangyong Motor Jochiwon Service Center",
+        "name:ko": "쌍용자동차 조치원서비스센터",
+        "shop": "car_repair"
+      },
+      "points": [
+        [
+          -8.338404959290049,
+          31.903961305744293
+        ],
+        [
+          15.638968300279263,
+          39.816153128206395
+        ],
+        [
+          19.307172163656677,
+          28.774616807059942
+        ],
+        [
+          -4.67022851344486,
+          20.873511914925846
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731456",
+      "name": "드림하우스",
+      "height_m": 11.65,
+      "height_raw": "11.65",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.29250825000001,
+      "latitude": 36.60627505,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777731456",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "12",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루4길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "11.65",
+        "name": "드림하우스",
+        "name:en": "Dream House",
+        "name:ko": "드림하우스"
+      },
+      "points": [
+        [
+          67.13708912791809,
+          -19.785739072811594
+        ],
+        [
+          74.55411871626512,
+          -31.204519672384816
+        ],
+        [
+          61.62597714561163,
+          -39.53848991388114
+        ],
+        [
+          58.19034677124744,
+          -34.24523163220517
+        ],
+        [
+          61.33962534164084,
+          -32.214453651770945
+        ],
+        [
+          57.349287887725325,
+          -26.077824795818003
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731457",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29268683999999,
+      "latitude": 36.60662544,
+      "osm_timestamp": "2026-10-24T14:52:33Z",
+      "source_url": "https://www.openstreetmap.org/way/777731457",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "4",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루6길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential"
+      },
+      "points": [
+        [
+          71.9591459136174,
+          14.87031933159087
+        ],
+        [
+          86.39032430402409,
+          16.53500653865736
+        ],
+        [
+          87.53561547318965,
+          6.66975975124635
+        ],
+        [
+          77.50629276340186,
+          0.643977051299804
+        ],
+        [
+          73.32810700621125,
+          3.140771779767505
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731458",
+      "name": "하늘아래우리집",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.292678275,
+      "latitude": 36.60678465,
+      "osm_timestamp": "2026-10-24T14:52:33Z",
+      "source_url": "https://www.openstreetmap.org/way/777731458",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "6",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루6길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "name": "하늘아래우리집",
+        "name:ko": "하늘아래우리집"
+      },
+      "points": [
+        [
+          69.18549166835872,
+          32.880774216472894
+        ],
+        [
+          86.32751448011575,
+          34.678647955305266
+        ],
+        [
+          87.97388107911482,
+          19.198309473109013
+        ],
+        [
+          70.82288093915857,
+          17.400432419835937
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731459",
+      "name": "홈인A",
+      "height_m": 12.03,
+      "height_raw": "12.03",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.292655125,
+      "latitude": 36.606939525,
+      "osm_timestamp": "2026-10-24T14:52:33Z",
+      "source_url": "https://www.openstreetmap.org/way/777731459",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "8",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루6길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "12.03",
+        "name": "홈인A",
+        "name:ko": "홈인A"
+      },
+      "points": [
+        [
+          67.36918003717842,
+          47.4511588927868
+        ],
+        [
+          84.59169552799334,
+          49.20464172540676
+        ],
+        [
+          85.64751581134678,
+          39.006482449392244
+        ],
+        [
+          68.4160334111861,
+          37.24190042883262
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731460",
+      "name": "홈인B",
+      "height_m": 12.1,
+      "height_raw": "12.1",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.29263315,
+      "latitude": 36.6070567,
+      "osm_timestamp": "2026-10-24T14:52:33Z",
+      "source_url": "https://www.openstreetmap.org/way/777731460",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "8-1",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루6길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "12.1",
+        "name": "홈인B",
+        "name:ko": "홈인B"
+      },
+      "points": [
+        [
+          65.7944486746154,
+          60.490156068467776
+        ],
+        [
+          82.3817213178415,
+          61.97730096368841
+        ],
+        [
+          83.28544056659078,
+          51.96778924047918
+        ],
+        [
+          66.69814876287647,
+          50.48064262336445
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731461",
+      "name": "파란채",
+      "height_m": 11.9,
+      "height_raw": "11.9",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.29260155,
+      "latitude": 36.607187475,
+      "osm_timestamp": "2026-10-24T14:52:33Z",
+      "source_url": "https://www.openstreetmap.org/way/777731461",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "10-1",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루6길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "11.9",
+        "name": "파란채",
+        "name:ko": "파란채"
+      },
+      "points": [
+        [
+          63.37871227912632,
+          75.69306831826106
+        ],
+        [
+          78.53447376128932,
+          77.61297954585193
+        ],
+        [
+          80.04658268046674,
+          65.79465702211665
+        ],
+        [
+          64.89080078205473,
+          63.86364613372234
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731462",
+      "name": "예쁜어린이집",
+      "height_m": 13.45,
+      "height_raw": "13.45",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.29260224,
+      "latitude": 36.607317519999995,
+      "osm_timestamp": "2026-10-24T14:52:33Z",
+      "source_url": "https://www.openstreetmap.org/way/777731462",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "10",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루6길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "kindergarten",
+        "building:levels": "4",
+        "height": "13.45",
+        "name": "예쁜어린이집",
+        "name:ko": "예쁜어린이집"
+      },
+      "points": [
+        [
+          61.3476856064587,
+          92.01678435146218
+        ],
+        [
+          77.15653005648872,
+          93.8701157039244
+        ],
+        [
+          78.49864211783623,
+          82.50676931172038
+        ],
+        [
+          78.83864405481445,
+          79.66593281732375
+        ],
+        [
+          63.02977392654261,
+          77.80150138332067
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731492",
+      "name": "럭스빌",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.2928094,
+      "latitude": 36.607081025,
+      "osm_timestamp": "2026-10-24T14:52:33Z",
+      "source_url": "https://www.openstreetmap.org/way/777731492",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "11",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루3길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "name": "럭스빌",
+        "name:ko": "럭스빌"
+      },
+      "points": [
+        [
+          83.94739230560862,
+          63.12031013841914
+        ],
+        [
+          95.67657339297672,
+          64.31891185853569
+        ],
+        [
+          96.6697706383469,
+          54.74218664529418
+        ],
+        [
+          84.94057673416683,
+          53.53248655752283
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731493",
+      "name": "",
+      "height_m": 14.0,
+      "height_raw": "14",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "5",
+      "longitude": 127.29283075000001,
+      "latitude": 36.60696075,
+      "osm_timestamp": "2026-10-24T14:52:33Z",
+      "source_url": "https://www.openstreetmap.org/way/777731493",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "9",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루3길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "5",
+        "height": "14"
+      },
+      "points": [
+        [
+          86.15738200644705,
+          49.00491075021438
+        ],
+        [
+          97.10820964530518,
+          50.525320479022156
+        ],
+        [
+          98.28033179335532,
+          42.15817384020915
+        ],
+        [
+          87.32949370030659,
+          40.63776263754542
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731494",
+      "name": "",
+      "height_m": 14.0,
+      "height_raw": "14",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "5",
+      "longitude": 127.29285885,
+      "latitude": 36.60683385,
+      "osm_timestamp": "2026-10-24T14:52:33Z",
+      "source_url": "https://www.openstreetmap.org/way/777731494",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "7",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루3길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "5",
+        "height": "14"
+      },
+      "points": [
+        [
+          88.95786930315506,
+          34.63428665645164
+        ],
+        [
+          99.7208368390842,
+          35.76630172533086
+        ],
+        [
+          100.50824023478451,
+          28.364592629727174
+        ],
+        [
+          89.7452635348169,
+          27.232576588153833
+        ]
+      ]
+    },
+    {
+      "osm_id": "777731497",
+      "name": "은행나무집",
+      "height_m": 13.5,
+      "height_raw": "13.5",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "4",
+      "longitude": 127.2923626,
+      "latitude": 36.60596838,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/777731497",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "2",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루2길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "building:levels": "4",
+        "height": "13.5",
+        "name": "은행나무집",
+        "name:en": "Ginkgo Tree House",
+        "name:ko": "은행나무집"
+      },
+      "points": [
+        [
+          41.77300116384231,
+          -61.78814943326104
+        ],
+        [
+          55.45274570526828,
+          -55.42947539708878
+        ],
+        [
+          60.221502531723544,
+          -65.59432034426362
+        ],
+        [
+          49.0200285443314,
+          -70.79889727316407
+        ],
+        [
+          45.20864305731327,
+          -69.10107300493424
+        ]
+      ]
+    },
+    {
+      "osm_id": "1152878666",
+      "name": "유림빌라",
+      "height_m": 8.3,
+      "height_raw": "8.3",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29074379999999,
+      "latitude": 36.605737833333336,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/1152878666",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "1-5",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "height": "8.3",
+        "name": "유림빌라",
+        "name:ko": "유림빌라"
+      },
+      "points": [
+        [
+          -100.76022624595869,
+          -97.55337844772285
+        ],
+        [
+          -100.55437034680024,
+          -90.99503804448744
+        ],
+        [
+          -96.6714108921703,
+          -91.11714988191389
+        ],
+        [
+          -96.36710670416458,
+          -81.3850607136063
+        ],
+        [
+          -86.0602761218068,
+          -81.7069838578443
+        ],
+        [
+          -86.57041373794836,
+          -97.99741412476546
+        ]
+      ]
+    },
+    {
+      "osm_id": "1152878667",
+      "name": "브레드마마",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29206155,
+      "latitude": 36.605895825,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/1152878667",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "25",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "retail",
+        "indoor_seating": "yes",
+        "name": "브레드마마",
+        "name:en": "Bread Mama",
+        "name:ko": "브레드마마",
+        "opening_hours": "Mo-Su 08:00-23:00",
+        "outdoor_seating": "no",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+82 44 862 6666",
+        "shop": "bakery",
+        "wheelchair": "yes"
+      },
+      "points": [
+        [
+          14.207664131184329,
+          -69.30092663014082
+        ],
+        [
+          18.34115291693096,
+          -80.91950615851837
+        ],
+        [
+          32.593551664439985,
+          -75.88141366360901
+        ],
+        [
+          28.46004607499836,
+          -64.27393792804656
+        ]
+      ]
+    },
+    {
+      "osm_id": "1152878668",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29297375,
+      "latitude": 36.606333025,
+      "osm_timestamp": "2023-03-09T11:04:00Z",
+      "source_url": "https://www.openstreetmap.org/way/1152878668",
+      "tags": {
+        "building": "yes"
+      },
+      "points": [
+        [
+          102.35185229250634,
+          -19.78539191982919
+        ],
+        [
+          103.89976697365029,
+          -28.99590653634942
+        ],
+        [
+          107.67532967518561,
+          -28.363329485683725
+        ],
+        [
+          106.12741119777911,
+          -19.163912568480104
+        ]
+      ]
+    },
+    {
+      "osm_id": "1152878669",
+      "name": "킹덤빌딩",
+      "height_m": 12.1,
+      "height_raw": "12.1",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29311866,
+      "latitude": 36.60639846,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/1152878669",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "2",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루3길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "height": "12.1",
+        "name": "킹덤빌딩",
+        "name:en": "Kingdom Building",
+        "name:ko": "킹덤빌딩"
+      },
+      "points": [
+        [
+          112.21117390269741,
+          -12.405745207269057
+        ],
+        [
+          112.9181020942263,
+          -22.182217667278678
+        ],
+        [
+          119.02881442184821,
+          -23.53597263854857
+        ],
+        [
+          126.58882107627248,
+          -18.331358506238885
+        ],
+        [
+          119.14490284109473,
+          -7.622832759062659
+        ]
+      ]
+    },
+    {
+      "osm_id": "1342413701",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.292223225,
+      "latitude": 36.6070574,
+      "osm_timestamp": "2024-12-13T12:25:39Z",
+      "source_url": "https://www.openstreetmap.org/way/1342413701",
+      "tags": {
+        "building": "yes"
+      },
+      "points": [
+        [
+          42.33598629382905,
+          73.96180231127386
+        ],
+        [
+          29.747951621087488,
+          64.6402447450603
+        ],
+        [
+          32.87045336186507,
+          42.36851842500465
+        ],
+        [
+          46.505329090399115,
+          44.25507631823774
+        ]
+      ]
+    },
+    {
+      "osm_id": "1342413710",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.2910086,
+      "latitude": 36.606353925,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/1342413710",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "9",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential"
+      },
+      "points": [
+        [
+          -76.55811179420522,
+          -19.7745633050487
+        ],
+        [
+          -75.69926428633232,
+          -25.35637597738823
+        ],
+        [
+          -65.05250524518388,
+          -23.736297061147393
+        ],
+        [
+          -65.91135959040915,
+          -18.16558246703031
+        ]
+      ]
+    },
+    {
+      "osm_id": "1342413711",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.2908766,
+      "latitude": 36.6063189,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/1342413711",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "9",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential"
+      },
+      "points": [
+        [
+          -87.60747451043362,
+          -21.250362524258733
+        ],
+        [
+          -86.15818657900209,
+          -31.270993368267714
+        ],
+        [
+          -77.62287846817256,
+          -30.039304588154835
+        ],
+        [
+          -79.07217614370802,
+          -20.01867516402723
+        ]
+      ]
+    },
+    {
+      "osm_id": "1342413712",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29085002,
+      "latitude": 36.60620468,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/1342413712",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "7",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential"
+      },
+      "points": [
+        [
+          -80.96007475938036,
+          -32.258679371397704
+        ],
+        [
+          -91.21318114419616,
+          -33.44595866705889
+        ],
+        [
+          -90.05019503164738,
+          -43.46658693966798
+        ],
+        [
+          -82.66007653229256,
+          -42.62328707773898
+        ],
+        [
+          -80.08335343974161,
+          -39.80466644549794
+        ]
+      ]
+    },
+    {
+      "osm_id": "1342413713",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.291023975,
+      "latitude": 36.6062693,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/1342413713",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "7",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential"
+      },
+      "points": [
+        [
+          -75.8871819480533,
+          -29.195945969077115
+        ],
+        [
+          -74.95676024695773,
+          -35.01079670173395
+        ],
+        [
+          -62.967959118374026,
+          -33.10220410204769
+        ],
+        [
+          -63.907335570063275,
+          -27.287354583225213
+        ]
+      ]
+    },
+    {
+      "osm_id": "1342413714",
+      "name": "",
+      "height_m": 7.98,
+      "height_raw": "7.98",
+      "height_status": "osm_record_unverified",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.291042925,
+      "latitude": 36.60611505,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/1342413714",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "5",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "height": "7.98"
+      },
+      "points": [
+        [
+          -61.84966846617716,
+          -42.290551165644395
+        ],
+        [
+          -75.32366594083453,
+          -44.665207571597946
+        ],
+        [
+          -73.62384339405912,
+          -54.24195704151419
+        ],
+        [
+          -60.1408845040249,
+          -51.86729806783382
+        ]
+      ]
+    },
+    {
+      "osm_id": "1342413715",
+      "name": "서정원룸",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29071125,
+      "latitude": 36.60604175,
+      "osm_timestamp": "2025-11-07T02:09:29Z",
+      "source_url": "https://www.openstreetmap.org/way/1342413715",
+      "tags": {
+        "addr:city": "세종특별자치시",
+        "addr:housenumber": "1-8",
+        "addr:postcode": "30018",
+        "addr:street": "돌마루1길",
+        "addr:subdistrict": "서창리",
+        "addr:town": "조치원읍",
+        "building": "residential",
+        "name": "서정원룸",
+        "name:en": "Seongjeong Won Room",
+        "name:ko": "서정원룸"
+      },
+      "points": [
+        [
+          -105.16153791774647,
+          -50.66838624284837
+        ],
+        [
+          -103.69440799746219,
+          -63.69631421424238
+        ],
+        [
+          -89.65672764623099,
+          -62.131791234547805
+        ],
+        [
+          -91.12387857547147,
+          -49.10386562920456
+        ]
+      ]
+    },
+    {
+      "osm_id": "1420199295",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29053585,
+      "latitude": 36.605748375000005,
+      "osm_timestamp": "2025-08-05T14:53:20Z",
+      "source_url": "https://www.openstreetmap.org/way/1420199295",
+      "tags": {
+        "building": "yes"
+      },
+      "points": [
+        [
+          -107.30938057623968,
+          -98.19692673753028
+        ],
+        [
+          -103.38150893558974,
+          -83.81522812245376
+        ],
+        [
+          -118.83276126911431,
+          -79.77571060153213
+        ],
+        [
+          -122.8859120180075,
+          -94.0353331620365
+        ]
+      ]
+    },
+    {
+      "osm_id": "1558520542",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.290658,
+      "latitude": 36.6073364,
+      "osm_timestamp": "2026-09-13T12:09:58Z",
+      "source_url": "https://www.openstreetmap.org/way/1558520542",
+      "tags": {
+        "building": "yes"
+      },
+      "points": [
+        [
+          -111.4225219925182,
+          90.25285981162273
+        ],
+        [
+          -94.66526978611408,
+          93.42640948898975
+        ],
+        [
+          -92.9207577608673,
+          84.28243786755489
+        ],
+        [
+          -109.67802714553176,
+          81.10888483324338
+        ]
+      ]
+    },
+    {
+      "osm_id": "1558520545",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.290435325,
+      "latitude": 36.60738825,
+      "osm_timestamp": "2026-09-13T12:09:58Z",
+      "source_url": "https://www.openstreetmap.org/way/1558520545",
+      "tags": {
+        "building": "yes"
+      },
+      "points": [
+        [
+          -124.79774965117507,
+          99.01969723318837
+        ],
+        [
+          -115.54691406367473,
+          93.85944897439929
+        ],
+        [
+          -119.38515271850065,
+          87.02373102581646
+        ],
+        [
+          -128.64494008258393,
+          92.1839834946984
+        ]
+      ]
+    },
+    {
+      "osm_id": "1558520550",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29065443333333,
+      "latitude": 36.607185066666666,
+      "osm_timestamp": "2026-09-13T12:09:58Z",
+      "source_url": "https://www.openstreetmap.org/way/1558520550",
+      "tags": {
+        "building": "yes"
+      },
+      "points": [
+        [
+          -120.10108639776735,
+          73.04148358921779
+        ],
+        [
+          -95.34541233344956,
+          76.14834165382351
+        ],
+        [
+          -94.96073596198183,
+          73.11884831489587
+        ],
+        [
+          -93.430840765058,
+          73.30748105382372
+        ],
+        [
+          -92.41099851473146,
+          65.26212363513311
+        ],
+        [
+          -118.69660057201064,
+          61.96662865965308
+        ]
+      ]
+    },
+    {
+      "osm_id": "1558520551",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29069709999999,
+      "latitude": 36.607064325,
+      "osm_timestamp": "2026-09-13T12:09:58Z",
+      "source_url": "https://www.openstreetmap.org/way/1558520551",
+      "tags": {
+        "building": "yes"
+      },
+      "points": [
+        [
+          -110.37613837570063,
+          60.401836655916966
+        ],
+        [
+          -87.93764808392814,
+          62.77634211924662
+        ],
+        [
+          -86.97148989745826,
+          53.754447450193894
+        ],
+        [
+          -109.41000361374529,
+          51.36884246840803
+        ]
+      ]
+    },
+    {
+      "osm_id": "1559296553",
+      "name": "",
+      "height_m": null,
+      "height_raw": "",
+      "height_status": "missing",
+      "height_source": "",
+      "levels": "",
+      "longitude": 127.29047023333334,
+      "latitude": 36.60684155,
+      "osm_timestamp": "2026-09-16T12:08:05Z",
+      "source_url": "https://www.openstreetmap.org/way/1559296553",
+      "tags": {
+        "building": "yes"
+      },
+      "points": [
+        [
+          -128.24310683586373,
+          40.616081581160046
+        ],
+        [
+          -112.89936746943528,
+          41.84763659518811
+        ],
+        [
+          -111.70069067793752,
+          27.132960579989913
+        ],
+        [
+          -116.75563339517132,
+          26.722437684435683
+        ],
+        [
+          -116.97032106825301,
+          29.319145346984193
+        ],
+        [
+          -127.25914088465596,
+          28.48701434192423
+        ]
+      ]
+    }
+  ],
+  "road_segments": [
+    [
+      [
+        38.66851239903234,
+        -79.56560146087143
+      ],
+      [
+        37.46958964531811,
+        -70.88773159390286
+      ]
+    ],
+    [
+      [
+        37.46958964531811,
+        -70.88773159390286
+      ],
+      [
+        35.483320080010905,
+        -56.53928376043524
+      ]
+    ],
+    [
+      [
+        35.483320080010905,
+        -56.53928376043524
+      ],
+      [
+        32.432351287426954,
+        -34.47840498559549
+      ]
+    ],
+    [
+      [
+        32.432351287426954,
+        -34.47840498559549
+      ],
+      [
+        26.8135881139497,
+        9.732135748918033
+      ]
+    ],
+    [
+      [
+        26.8135881139497,
+        9.732135748918033
+      ],
+      [
+        20.684887522421732,
+        66.28257851766065
+      ]
+    ],
+    [
+      [
+        20.684887522421732,
+        66.28257851766065
+      ],
+      [
+        19.7186193860324,
+        74.59425136323955
+      ]
+    ],
+    [
+      [
+        19.7186193860324,
+        74.59425136323955
+      ],
+      [
+        17.965043804522168,
+        81.36343560879988
+      ]
+    ],
+    [
+      [
+        17.965043804522168,
+        81.36343560879988
+      ],
+      [
+        16.47987118545594,
+        88.9870920899243
+      ]
+    ],
+    [
+      [
+        -34.73373652137961,
+        -94.32466401166646
+      ],
+      [
+        -44.84178814205296,
+        -62.89783670311809
+      ]
+    ],
+    [
+      [
+        -44.84178814205296,
+        -62.89783670311809
+      ],
+      [
+        -59.299672619396716,
+        -22.038493392208736
+      ]
+    ],
+    [
+      [
+        -59.299672619396716,
+        -22.038493392208736
+      ],
+      [
+        -65.4370747678117,
+        -4.715987969515357
+      ]
+    ],
+    [
+      [
+        -44.84178814205296,
+        -62.89783670311809
+      ],
+      [
+        -0.9394211342236058,
+        -46.4077708523757
+      ]
+    ],
+    [
+      [
+        -0.9394211342236058,
+        -46.4077708523757
+      ],
+      [
+        26.375336735442126,
+        -36.642346113572906
+      ]
+    ],
+    [
+      [
+        26.375336735442126,
+        -36.642346113572906
+      ],
+      [
+        32.432351287426954,
+        -34.47840498559549
+      ]
+    ],
+    [
+      [
+        32.432351287426954,
+        -34.47840498559549
+      ],
+      [
+        38.4088358545945,
+        -31.13817499347487
+      ]
+    ],
+    [
+      [
+        38.4088358545945,
+        -31.13817499347487
+      ],
+      [
+        56.49930411248651,
+        -21.006488651433845
+      ]
+    ],
+    [
+      [
+        56.49930411248651,
+        -21.006488651433845
+      ],
+      [
+        71.44044135402109,
+        -10.408715650945615
+      ]
+    ],
+    [
+      [
+        71.44044135402109,
+        -10.408715650945615
+      ],
+      [
+        106.60117480764178,
+        14.61544746027074
+      ]
+    ],
+    [
+      [
+        106.60117480764178,
+        14.61544746027074
+      ],
+      [
+        116.56781562709884,
+        21.939615742556377
+      ]
+    ],
+    [
+      [
+        116.56781562709884,
+        21.939615742556377
+      ],
+      [
+        125.25506227598092,
+        28.325863281967937
+      ]
+    ],
+    [
+      [
+        -59.299672619396716,
+        -22.038493392208736
+      ],
+      [
+        23.44064431793484,
+        8.489258697793607
+      ]
+    ],
+    [
+      [
+        23.44064431793484,
+        8.489258697793607
+      ],
+      [
+        26.8135881139497,
+        9.732135748918033
+      ]
+    ],
+    [
+      [
+        106.60117480764178,
+        14.61544746027074
+      ],
+      [
+        98.30667515220745,
+        85.61414134729227
+      ]
+    ],
+    [
+      [
+        98.30667515220745,
+        85.61414134729227
+      ],
+      [
+        97.14388450183387,
+        94.32529656596698
+      ]
+    ],
+    [
+      [
+        49.07587562513581,
+        94.32488775488795
+      ],
+      [
+        34.391260470783614,
+        78.54484009132602
+      ]
+    ],
+    [
+      [
+        34.391260470783614,
+        78.54484009132602
+      ],
+      [
+        20.684887522421732,
+        66.28257851766065
+      ]
+    ],
+    [
+      [
+        20.684887522421732,
+        66.28257851766065
+      ],
+      [
+        16.444136414255286,
+        61.732787296347006
+      ]
+    ],
+    [
+      [
+        16.444136414255286,
+        61.732787296347006
+      ],
+      [
+        -27.690342238256573,
+        20.041278092671345
+      ]
+    ],
+    [
+      [
+        -27.690342238256573,
+        20.041278092671345
+      ],
+      [
+        -39.42857726205608,
+        12.40656822865419
+      ]
+    ],
+    [
+      [
+        -39.42857726205608,
+        12.40656822865419
+      ],
+      [
+        -61.88516728530165,
+        -2.196988852539903
+      ]
+    ],
+    [
+      [
+        -61.88516728530165,
+        -2.196988852539903
+      ],
+      [
+        -65.4370747678117,
+        -4.715987969515357
+      ]
+    ],
+    [
+      [
+        71.44044135402109,
+        -10.408715650945615
+      ],
+      [
+        68.04043593912428,
+        16.102057596779638
+      ]
+    ],
+    [
+      [
+        68.04043593912428,
+        16.102057596779638
+      ],
+      [
+        56.920728511976634,
+        94.32493612072481
+      ]
+    ],
+    [
+      [
+        -86.08431368077063,
+        94.32517869936095
+      ],
+      [
+        -86.1749179967009,
+        84.67076363806845
+      ]
+    ],
+    [
+      [
+        -86.1749179967009,
+        84.67076363806845
+      ],
+      [
+        -85.41456997598289,
+        72.17550064856148
+      ]
+    ],
+    [
+      [
+        -85.41456997598289,
+        72.17550064856148
+      ],
+      [
+        -82.43549868790546,
+        51.87900481408486
+      ]
+    ],
+    [
+      [
+        -82.43549868790546,
+        51.87900481408486
+      ],
+      [
+        -78.01592093728644,
+        38.16303559806926
+      ]
+    ],
+    [
+      [
+        -78.01592093728644,
+        38.16303559806926
+      ],
+      [
+        -75.26932372778606,
+        30.827874991172592
+      ]
+    ],
+    [
+      [
+        -75.26932372778606,
+        30.827874991172592
+      ],
+      [
+        -74.39255986696888,
+        28.364326955299855
+      ]
+    ],
+    [
+      [
+        -74.39255986696888,
+        28.364326955299855
+      ],
+      [
+        -72.1290749482027,
+        22.050098294691267
+      ]
+    ],
+    [
+      [
+        -82.43549868790546,
+        51.87900481408486
+      ],
+      [
+        -125.25478227726191,
+        47.542026011886506
+      ]
+    ],
+    [
+      [
+        -125.2558152172086,
+        -23.349029053780335
+      ],
+      [
+        -71.77127710592907,
+        13.183569416429835
+      ]
+    ],
+    [
+      [
+        -71.77127710592907,
+        13.183569416429835
+      ],
+      [
+        -66.09897143315166,
+        17.178454225909206
+      ]
+    ],
+    [
+      [
+        -66.09897143315166,
+        17.178454225909206
+      ],
+      [
+        -35.06242934685767,
+        38.451275840517695
+      ]
+    ],
+    [
+      [
+        -35.06242934685767,
+        38.451275840517695
+      ],
+      [
+        -8.55309750275115,
+        62.38750055744957
+      ]
+    ],
+    [
+      [
+        -8.55309750275115,
+        62.38750055744957
+      ],
+      [
+        16.47987118545594,
+        88.9870920899243
+      ]
+    ],
+    [
+      [
+        16.47987118545594,
+        88.9870920899243
+      ],
+      [
+        20.677129002554356,
+        94.32477253658769
+      ]
+    ],
+    [
+      [
+        -125.25638844321831,
+        -62.69022838416751
+      ],
+      [
+        -109.32202888314934,
+        -66.02662021185321
+      ]
+    ],
+    [
+      [
+        -109.32202888314934,
+        -66.02662021185321
+      ],
+      [
+        -94.7923177946405,
+        -69.25602762622299
+      ]
+    ],
+    [
+      [
+        -94.7923177946405,
+        -69.25602762622299
+      ],
+      [
+        -77.8380209827115,
+        -76.21403386553472
+      ]
+    ],
+    [
+      [
+        -77.8380209827115,
+        -76.21403386553472
+      ],
+      [
+        -52.08162983876273,
+        -94.32457641365282
+      ]
+    ],
+    [
+      [
+        1.6917613185544624,
+        -94.32473401561595
+      ],
+      [
+        9.05427785881534,
+        -91.50608461245497
+      ]
+    ],
+    [
+      [
+        9.05427785881534,
+        -91.50608461245497
+      ],
+      [
+        32.37885130131655,
+        -82.57292176327671
+      ]
+    ],
+    [
+      [
+        32.37885130131655,
+        -82.57292176327671
+      ],
+      [
+        38.66851239903234,
+        -79.56560146087143
+      ]
+    ],
+    [
+      [
+        38.66851239903234,
+        -79.56560146087143
+      ],
+      [
+        45.20868174896328,
+        -76.45840198622598
+      ]
+    ],
+    [
+      [
+        45.20868174896328,
+        -76.45840198622598
+      ],
+      [
+        70.5193608670194,
+        -64.41795714674737
+      ]
+    ],
+    [
+      [
+        70.5193608670194,
+        -64.41795714674737
+      ],
+      [
+        81.506088267841,
+        -59.202257164419855
+      ]
+    ],
+    [
+      [
+        81.506088267841,
+        -59.202257164419855
+      ],
+      [
+        112.81090788854232,
+        -34.97709220203319
+      ]
+    ],
+    [
+      [
+        112.81090788854232,
+        -34.97709220203319
+      ],
+      [
+        125.25583934488075,
+        -25.004828964602606
+      ]
+    ],
+    [
+      [
+        125.256575518853,
+        -75.52939821540544
+      ],
+      [
+        120.25532128055829,
+        -79.95324325112178
+      ]
+    ],
+    [
+      [
+        120.25532128055829,
+        -79.95324325112178
+      ],
+      [
+        103.7752743821391,
+        -92.22676974034997
+      ]
+    ],
+    [
+      [
+        103.7752743821391,
+        -92.22676974034997
+      ],
+      [
+        99.75822089083789,
+        -94.32415535587486
+      ]
+    ],
+    [
+      [
+        8.715000098553904,
+        94.32475208597597
+      ],
+      [
+        -6.602692924083314,
+        78.07869858683223
+      ]
+    ],
+    [
+      [
+        -6.602692924083314,
+        78.07869858683223
+      ],
+      [
+        -29.944813609375814,
+        55.0413150396191
+      ]
+    ],
+    [
+      [
+        -29.944813609375814,
+        55.0413150396191
+      ],
+      [
+        -72.1290749482027,
+        22.050098294691267
+      ]
+    ],
+    [
+      [
+        -72.1290749482027,
+        22.050098294691267
+      ],
+      [
+        -125.25567719223649,
+        -13.876283285095843
+      ]
+    ],
+    [
+      [
+        120.25532128055829,
+        -79.95324325112178
+      ],
+      [
+        121.1859022683538,
+        -87.26617093442735
+      ]
+    ],
+    [
+      [
+        121.1859022683538,
+        -87.26617093442735
+      ],
+      [
+        122.1642724459582,
+        -94.32386614272201
+      ]
+    ],
+    [
+      [
+        -52.90245030506059,
+        15.314062076938956
+      ],
+      [
+        -21.36491815332388,
+        35.06663705115733
+      ]
+    ],
+    [
+      [
+        -21.36491815332388,
+        35.06663705115733
+      ],
+      [
+        13.679580945190805,
+        66.7930278706261
+      ]
+    ],
+    [
+      [
+        13.679580945190805,
+        66.7930278706261
+      ],
+      [
+        15.066324083500692,
+        68.57965193607852
+      ]
+    ],
+    [
+      [
+        15.066324083500692,
+        68.57965193607852
+      ],
+      [
+        19.7186193860324,
+        74.59425136323955
+      ]
+    ],
+    [
+      [
+        19.7186193860324,
+        74.59425136323955
+      ],
+      [
+        25.36399548454634,
+        80.73092356403127
+      ]
+    ],
+    [
+      [
+        25.36399548454634,
+        80.73092356403127
+      ],
+      [
+        36.77928358556798,
+        94.32482634879085
+      ]
+    ],
+    [
+      [
+        98.30667515220745,
+        85.61414134729227
+      ],
+      [
+        125.25416750452149,
+        89.7337621290596
+      ]
+    ],
+    [
+      [
+        -125.25600701434861,
+        -36.512272929180185
+      ],
+      [
+        -117.15005775444226,
+        -29.45071431793727
+      ]
+    ],
+    [
+      [
+        -117.15005775444226,
+        -29.45071431793727
+      ],
+      [
+        -111.62978771894527,
+        -24.56809550286473
+      ]
+    ],
+    [
+      [
+        -111.62978771894527,
+        -24.56809550286473
+      ],
+      [
+        -104.81218220986722,
+        -15.590685672019774
+      ]
+    ],
+    [
+      [
+        -104.81218220986722,
+        -15.590685672019774
+      ],
+      [
+        -78.84830777074993,
+        1.498460438859322
+      ]
+    ],
+    [
+      [
+        -78.84830777074993,
+        1.498460438859322
+      ],
+      [
+        -69.74934533827528,
+        7.468583086453571
+      ]
+    ],
+    [
+      [
+        -69.74934533827528,
+        7.468583086453571
+      ],
+      [
+        -47.310656032207284,
+        22.93768817697216
+      ]
+    ],
+    [
+      [
+        -47.310656032207284,
+        22.93768817697216
+      ],
+      [
+        -36.0555569326711,
+        30.095217171545805
+      ]
+    ],
+    [
+      [
+        -36.0555569326711,
+        30.095217171545805
+      ],
+      [
+        -30.14171187543608,
+        35.222021749500115
+      ]
+    ],
+    [
+      [
+        -30.14171187543608,
+        35.222021749500115
+      ],
+      [
+        -18.555607454567614,
+        44.69885171306219
+      ]
+    ],
+    [
+      [
+        -18.555607454567614,
+        44.69885171306219
+      ],
+      [
+        -9.277793593493834,
+        54.08692337478284
+      ]
+    ],
+    [
+      [
+        -9.277793593493834,
+        54.08692337478284
+      ],
+      [
+        9.54617532556563,
+        73.15162020261185
+      ]
+    ],
+    [
+      [
+        -52.90245030506059,
+        15.314062076938956
+      ],
+      [
+        -47.310656032207284,
+        22.93768817697216
+      ]
+    ],
+    [
+      [
+        -52.90245030506059,
+        15.314062076938956
+      ],
+      [
+        -60.75778207579722,
+        9.920958129052194
+      ]
+    ],
+    [
+      [
+        -60.75778207579722,
+        9.920958129052194
+      ],
+      [
+        -75.44853053451354,
+        -0.05515404271558579
+      ]
+    ],
+    [
+      [
+        -75.44853053451354,
+        -0.05515404271558579
+      ],
+      [
+        -77.801541001924,
+        0.2888748101505073
+      ]
+    ],
+    [
+      [
+        -77.801541001924,
+        0.2888748101505073
+      ],
+      [
+        -78.84830777074993,
+        1.498460438859322
+      ]
+    ],
+    [
+      [
+        -60.75778207579722,
+        9.920958129052194
+      ],
+      [
+        -77.88177785333232,
+        31.693466513976986
+      ]
+    ],
+    [
+      [
+        -77.88177785333232,
+        31.693466513976986
+      ],
+      [
+        -69.22124333204385,
+        37.286294991472225
+      ]
+    ],
+    [
+      [
+        -77.88177785333232,
+        31.693466513976986
+      ],
+      [
+        -90.83683093597037,
+        21.661879617814833
+      ]
+    ],
+    [
+      [
+        -64.72100872876602,
+        37.79672326414971
+      ],
+      [
+        -67.46768883202775,
+        35.43307721365524
+      ]
+    ],
+    [
+      [
+        -67.46768883202775,
+        35.43307721365524
+      ],
+      [
+        -75.26932372778606,
+        30.827874991172592
+      ]
+    ],
+    [
+      [
+        -75.26932372778606,
+        30.827874991172592
+      ],
+      [
+        -93.38671174884279,
+        17.64478255943971
+      ]
+    ],
+    [
+      [
+        -93.38671174884279,
+        17.64478255943971
+      ],
+      [
+        -115.85231849463278,
+        3.640605973332646
+      ]
+    ],
+    [
+      [
+        -115.85231849463278,
+        3.640605973332646
+      ],
+      [
+        -125.2554846129994,
+        -0.659423142965214
+      ]
+    ],
+    [
+      [
+        -1.1674483477021198,
+        94.32474774773196
+      ],
+      [
+        -10.208220545367741,
+        84.77021102928906
+      ]
+    ],
+    [
+      [
+        -10.208220545367741,
+        84.77021102928906
+      ],
+      [
+        -19.790192091843615,
+        75.12690894918566
+      ]
+    ],
+    [
+      [
+        -19.790192091843615,
+        75.12690894918566
+      ],
+      [
+        -36.189617621437655,
+        63.61934274265918
+      ]
+    ],
+    [
+      [
+        -36.189617621437655,
+        63.61934274265918
+      ],
+      [
+        -42.69393492165695,
+        58.07085790412991
+      ]
+    ],
+    [
+      [
+        -42.69393492165695,
+        58.07085790412991
+      ],
+      [
+        -51.882305718398804,
+        49.93678600691344
+      ]
+    ],
+    [
+      [
+        -51.882305718398804,
+        49.93678600691344
+      ],
+      [
+        -64.72100872876602,
+        37.79672326414971
+      ]
+    ],
+    [
+      [
+        -69.22124333204385,
+        37.286294991472225
+      ],
+      [
+        -66.34036534438273,
+        39.17276720369868
+      ]
+    ],
+    [
+      [
+        -66.34036534438273,
+        39.17276720369868
+      ],
+      [
+        -64.72100872876602,
+        37.79672326414971
+      ]
+    ],
+    [
+      [
+        -65.4370747678117,
+        -4.715987969515357
+      ],
+      [
+        -69.74934533827528,
+        7.468583086453571
+      ]
+    ],
+    [
+      [
+        -69.74934533827528,
+        7.468583086453571
+      ],
+      [
+        -71.77127710592907,
+        13.183569416429835
+      ]
+    ],
+    [
+      [
+        9.54617532556563,
+        73.15162020261185
+      ],
+      [
+        17.965043804522168,
+        81.36343560879988
+      ]
+    ],
+    [
+      [
+        17.965043804522168,
+        81.36343560879988
+      ],
+      [
+        24.871901136559423,
+        88.98711227465854
+      ]
+    ],
+    [
+      [
+        24.871901136559423,
+        88.98711227465854
+      ],
+      [
+        28.94741633689244,
+        94.3247964078032
+      ]
+    ],
+    [
+      [
+        -125.25552013682328,
+        -3.097432436528848
+      ],
+      [
+        -111.1820819111812,
+        3.5406710464283266
+      ]
+    ],
+    [
+      [
+        -111.1820819111812,
+        3.5406710464283266
+      ],
+      [
+        -74.39255986696888,
+        28.364326955299855
+      ]
+    ],
+    [
+      [
+        -74.39255986696888,
+        28.364326955299855
+      ],
+      [
+        -64.02317796410455,
+        35.36646869589323
+      ]
+    ],
+    [
+      [
+        -64.02317796410455,
+        35.36646869589323
+      ],
+      [
+        -49.046177202991636,
+        50.491620815762616
+      ]
+    ],
+    [
+      [
+        -49.046177202991636,
+        50.491620815762616
+      ],
+      [
+        -34.49868385119753,
+        62.964611056097596
+      ]
+    ],
+    [
+      [
+        -34.49868385119753,
+        62.964611056097596
+      ],
+      [
+        -17.71454924230884,
+        74.56095591091342
+      ]
+    ],
+    [
+      [
+        -17.71454924230884,
+        74.56095591091342
+      ],
+      [
+        -8.732010977308008,
+        83.67160345634144
+      ]
+    ],
+    [
+      [
+        -8.732010977308008,
+        83.67160345634144
+      ],
+      [
+        1.8165078364659202,
+        94.32474786028308
+      ]
+    ],
+    [
+      [
+        125.25591832549118,
+        -30.42535104123449
+      ],
+      [
+        117.77643032302649,
+        -36.24208676825816
+      ]
+    ],
+    [
+      [
+        117.77643032302649,
+        -36.24208676825816
+      ],
+      [
+        107.80078539431089,
+        -44.29865974055372
+      ]
+    ],
+    [
+      [
+        107.80078539431089,
+        -44.29865974055372
+      ],
+      [
+        98.2814051174232,
+        -51.72268526719789
+      ]
+    ],
+    [
+      [
+        98.2814051174232,
+        -51.72268526719789
+      ],
+      [
+        88.32361703214035,
+        -59.712653080054245
+      ]
+    ],
+    [
+      [
+        88.32361703214035,
+        -59.712653080054245
+      ],
+      [
+        71.84353209317477,
+        -68.24642057609353
+      ]
+    ],
+    [
+      [
+        71.84353209317477,
+        -68.24642057609353
+      ],
+      [
+        46.246548147323836,
+        -81.3077972704498
+      ]
+    ],
+    [
+      [
+        46.246548147323836,
+        -81.3077972704498
+      ],
+      [
+        44.77926856400955,
+        -83.7491509698651
+      ]
+    ],
+    [
+      [
+        44.77926856400955,
+        -83.7491509698651
+      ],
+      [
+        45.32505492314363,
+        -88.49867562057477
+      ]
+    ],
+    [
+      [
+        35.85191122954808,
+        -94.32465942097636
+      ],
+      [
+        38.89224676006307,
+        -93.22604055322101
+      ]
+    ],
+    [
+      [
+        38.89224676006307,
+        -93.22604055322101
+      ],
+      [
+        57.30495118447676,
+        -85.71325036072002
+      ]
+    ],
+    [
+      [
+        57.30495118447676,
+        -85.71325036072002
+      ],
+      [
+        81.0588754195277,
+        -73.1179335416372
+      ]
+    ],
+    [
+      [
+        81.0588754195277,
+        -73.1179335416372
+      ],
+      [
+        122.64359307938159,
+        -41.3133603630137
+      ]
+    ],
+    [
+      [
+        122.64359307938159,
+        -41.3133603630137
+      ],
+      [
+        125.25604496866325,
+        -39.116995189118384
+      ]
+    ],
+    [
+      [
+        70.22239986847548,
+        -94.32444736663506
+      ],
+      [
+        73.46313068211555,
+        -92.98168004384497
+      ]
+    ],
+    [
+      [
+        73.46313068211555,
+        -92.98168004384497
+      ],
+      [
+        97.682279327342,
+        -79.42087209258321
+      ]
+    ],
+    [
+      [
+        97.682279327342,
+        -79.42087209258321
+      ],
+      [
+        125.25628231895875,
+        -55.40662578253277
+      ]
+    ],
+    [
+      [
+        106.60117480764178,
+        14.61544746027074
+      ],
+      [
+        112.81090788854232,
+        -34.97709220203319
+      ]
+    ],
+    [
+      [
+        -125.25534852948093,
+        8.680058347205748
+      ],
+      [
+        -119.86932167448207,
+        12.041111606640357
+      ]
+    ],
+    [
+      [
+        -119.86932167448207,
+        12.041111606640357
+      ],
+      [
+        -78.01592093728644,
+        38.16303559806926
+      ]
+    ],
+    [
+      [
+        125.25639930189062,
+        -63.435352692440716
+      ],
+      [
+        116.53329070473177,
+        -71.17554609634391
+      ]
+    ],
+    [
+      [
+        116.53329070473177,
+        -71.17554609634391
+      ],
+      [
+        100.90323019238971,
+        -85.04702755753421
+      ]
+    ],
+    [
+      [
+        100.90323019238971,
+        -85.04702755753421
+      ],
+      [
+        94.56887171040245,
+        -89.81882113060095
+      ]
+    ],
+    [
+      [
+        94.56887171040245,
+        -89.81882113060095
+      ],
+      [
+        84.39360313743771,
+        -94.32431992481409
+      ]
+    ],
+    [
+      [
+        38.66851239903234,
+        -79.56560146087143
+      ],
+      [
+        39.59008183223764,
+        -87.92165854813925
+      ]
+    ],
+    [
+      [
+        39.59008183223764,
+        -87.92165854813925
+      ],
+      [
+        40.66503484439448,
+        -94.32463800035768
+      ]
+    ],
+    [
+      [
+        17.850936570563867,
+        -94.32471564784093
+      ],
+      [
+        26.930211666390875,
+        -90.82912856245366
+      ]
+    ],
+    [
+      [
+        26.930211666390875,
+        -90.82912856245366
+      ],
+      [
+        32.57570862271575,
+        -89.2755252666619
+      ]
+    ],
+    [
+      [
+        -90.83683093597037,
+        21.661879617814833
+      ],
+      [
+        -94.54978041478431,
+        19.054117912352833
+      ]
+    ],
+    [
+      [
+        -94.54978041478431,
+        19.054117912352833
+      ],
+      [
+        -93.38671174884279,
+        17.64478255943971
+      ]
+    ],
+    [
+      [
+        124.68351204340507,
+        -43.676997902521734
+      ],
+      [
+        122.64359307938159,
+        -41.3133603630137
+      ]
+    ],
+    [
+      [
+        125.25612100350368,
+        -44.3353592161091
+      ],
+      [
+        124.68351204340507,
+        -43.676997902521734
+      ]
+    ],
+    [
+      [
+        35.9351918964078,
+        -94.3246590730251
+      ],
+      [
+        35.49241018070775,
+        -91.22859044054636
+      ]
+    ],
+    [
+      [
+        35.49241018070775,
+        -91.22859044054636
+      ],
+      [
+        32.57570862271575,
+        -89.2755252666619
+      ]
+    ],
+    [
+      [
+        45.32505492314363,
+        -88.49867562057477
+      ],
+      [
+        46.18541323375894,
+        -94.32461011378845
+      ]
+    ],
+    [
+      [
+        -48.61143076339025,
+        -94.32459673738114
+      ],
+      [
+        -46.40764226445681,
+        -90.54052278230675
+      ]
+    ],
+    [
+      [
+        34.32028914315332,
+        -72.3858434083786
+      ],
+      [
+        37.46958964531811,
+        -70.88773159390286
+      ]
+    ],
+    [
+      [
+        37.46958964531811,
+        -70.88773159390286
+      ],
+      [
+        42.71245684001165,
+        -68.40197305685787
+      ]
+    ],
+    [
+      [
+        43.911350357723094,
+        -70.38833488144346
+      ],
+      [
+        45.20868174896328,
+        -76.45840198622598
+      ]
+    ],
+    [
+      [
+        45.20868174896328,
+        -76.45840198622598
+      ],
+      [
+        46.246548147323836,
+        -81.3077972704498
+      ]
+    ],
+    [
+      [
+        32.23568204583145,
+        -77.56816312680218
+      ],
+      [
+        32.37885130131655,
+        -82.57292176327671
+      ]
+    ],
+    [
+      [
+        32.37885130131655,
+        -82.57292176327671
+      ],
+      [
+        32.57570862271575,
+        -89.2755252666619
+      ]
+    ],
+    [
+      [
+        27.949963750619887,
+        -30.505684775784985
+      ],
+      [
+        28.289932891228943,
+        -27.09889611014669
+      ]
+    ],
+    [
+      [
+        28.289932891228943,
+        -27.09889611014669
+      ],
+      [
+        24.12061691525858,
+        3.1515898975154606
+      ]
+    ],
+    [
+      [
+        17.777228119134048,
+        49.5704458596289
+      ],
+      [
+        22.56384448007619,
+        13.205493475209801
+      ]
+    ],
+    [
+      [
+        24.85408330687785,
+        62.83141340724337
+      ],
+      [
+        34.534801885248896,
+        -19.430826975522145
+      ]
+    ],
+    [
+      [
+        34.534801885248896,
+        -19.430826975522145
+      ],
+      [
+        37.54990776233636,
+        -24.20253636305256
+      ]
+    ],
+    [
+      [
+        24.12061691525858,
+        3.1515898975154606
+      ],
+      [
+        23.44064431793484,
+        8.489258697793607
+      ]
+    ],
+    [
+      [
+        23.44064431793484,
+        8.489258697793607
+      ],
+      [
+        22.56384448007619,
+        13.205493475209801
+      ]
+    ],
+    [
+      [
+        38.92777186664483,
+        -35.24407293961165
+      ],
+      [
+        36.36003766695351,
+        -38.45112519723507
+      ]
+    ],
+    [
+      [
+        36.36003766695351,
+        -38.45112519723507
+      ],
+      [
+        42.71245684001165,
+        -68.40197305685787
+      ]
+    ],
+    [
+      [
+        42.71245684001165,
+        -68.40197305685787
+      ],
+      [
+        43.911350357723094,
+        -70.38833488144346
+      ]
+    ],
+    [
+      [
+        26.124838711737194,
+        -41.247613369246324
+      ],
+      [
+        30.088310326735204,
+        -44.532320586748185
+      ]
+    ],
+    [
+      [
+        30.088310326735204,
+        -44.532320586748185
+      ],
+      [
+        34.32028914315332,
+        -72.3858434083786
+      ]
+    ],
+    [
+      [
+        34.32028914315332,
+        -72.3858434083786
+      ],
+      [
+        32.23568204583145,
+        -77.56816312680218
+      ]
+    ],
+    [
+      [
+        38.92777186664483,
+        -35.24407293961165
+      ],
+      [
+        38.4088358545945,
+        -31.13817499347487
+      ]
+    ],
+    [
+      [
+        38.4088358545945,
+        -31.13817499347487
+      ],
+      [
+        37.54990776233636,
+        -24.20253636305256
+      ]
+    ],
+    [
+      [
+        26.124838711737194,
+        -41.247613369246324
+      ],
+      [
+        26.375336735442126,
+        -36.642346113572906
+      ]
+    ],
+    [
+      [
+        26.375336735442126,
+        -36.642346113572906
+      ],
+      [
+        27.949963750619887,
+        -30.505684775784985
+      ]
+    ],
+    [
+      [
+        125.2563535360305,
+        -60.29436601445414
+      ],
+      [
+        114.99440138161037,
+        -69.41113950224106
+      ]
+    ],
+    [
+      [
+        114.99440138161037,
+        -69.41113950224106
+      ],
+      [
+        116.53329070473177,
+        -71.17554609634391
+      ]
+    ]
+  ],
+  "streetlights": [],
+  "streetlights_status": "missing in downloaded sources; do not infer physical absence"
+}

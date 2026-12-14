@@ -1,0 +1,14 @@
+async page => {
+ const assert=(ok,m)=>{if(!ok)throw Error(m);};
+ const ready=()=>page.waitForFunction(()=>window.nightmapDebug&&document.body.dataset.calculating==='false'&&document.querySelector('#loading').hidden,null,{timeout:60000});const state=()=>page.evaluate(()=>structuredClone(nightmapDebug));
+ await page.reload();await ready();await page.locator('#regions button[data-id="all"]').click();await ready();const map=await state(),expectedSources=await page.evaluate(async()=>{const data=await(await fetch('data/all.json')).json();return data.lights.filter(l=>!l.virtual).length;});
+ await page.locator('#overview3DView').click();await ready();let model=await state();assert(model.wholeOverview?.registeredLights===expectedSources,'whole3D source count wrong');assert(model.wholeOverview.roadSamples===map.stats.samples,'whole3D loses analytical samples');assert(Math.abs(model.stats.mean-map.stats.mean)<1e-12,'view switch changed numerical result');assert(await page.locator('#overviewScene3D').isVisible(),'whole3D canvas hidden');
+ await page.screenshot({path:'/Users/ss020/Dev/한두리/output/lighting_controls_20261029/whole-overview-3d.png'});
+ await page.locator('#lightSelect').selectOption('public-security-39/modeled-head-1');let before=await state();await page.locator('#singleFailure').click();await ready();let off=await state();assert(off.stats.mean<before.stats.mean,'global3D selection does not control source');
+ await page.locator('#overview3DView').click();await ready();let back=await state();assert(Math.abs(back.stats.mean-off.stats.mean)<1e-12,'return to2D changes scenario');assert(await page.locator('#analysisMap').isVisible(),'2D map not restored');
+ await page.locator('#overview3DView').click();await ready();await page.locator('#walkView').click();await page.waitForTimeout(500);await page.locator('#resetCamera').click();
+ if(!await page.locator('#moreControls').evaluate(e=>e.open))await page.locator('#moreControls>summary').click();if(!await page.locator('#scenarioDetails').evaluate(e=>e.open))await page.locator('#scenarioDetails>summary').click();
+ const downloadEvent=page.waitForEvent('download');await page.locator('#exportFigure').click();const file=await downloadEvent;await file.saveAs('/Users/ss020/Dev/한두리/output/lighting_controls_20261029/whole-overview-comparison.png');
+ await page.locator('#resetState').click();await ready();await page.locator('#regions button[data-id="demo"]').click();await ready();assert((await state()).shadowCoverage.mode==='all-source-atlas','detailed renderer not restored');
+ return {sources:model.wholeOverview.registeredLights,samples:model.wholeOverview.roadSamples,drawCalls:model.wholeOverview.render.calls,triangles:model.wholeOverview.render.triangles,unchangedMean:map.stats.mean,sourceControlAnd2DRoundtrip:true};
+}

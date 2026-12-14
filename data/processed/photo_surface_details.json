@@ -1,0 +1,155 @@
+{
+  "source_details": [
+    {
+      "id": "HAN-SIGN-SUPPORT-1",
+      "type": "trapezoid_sign_support",
+      "official_id_candidate": "2003226185913452493500000000",
+      "edge": [
+        6,
+        7
+      ],
+      "source": "data/raw/aside/overnight/objects/a9623f5576ee926452666cafd115cd2bdfaa0809d0be466456546a4b813126f3.png",
+      "source_month": "2025-04",
+      "source_polygon_display_px": [
+        [
+          633,
+          592
+        ],
+        [
+          668,
+          590
+        ],
+        [
+          661,
+          642
+        ],
+        [
+          640,
+          644
+        ]
+      ],
+      "source_display_size": [
+        1996,
+        1248
+      ],
+      "wall_polygon_u_z_m": [
+        [
+          1.5371931303473145,
+          3.6942265009056925
+        ],
+        [
+          1.989300957885718,
+          3.684221616611569
+        ],
+        [
+          1.9901823536688779,
+          3.220264279425581
+        ],
+        [
+          1.727909671905312,
+          3.2101872914187535
+        ]
+      ],
+      "front_outset_m": 0.23,
+      "back_outset_m": 0.17,
+      "depth_field_measured": false,
+      "basis": "Two stone-like bracket shapes directly visible below sign. Pixel polygon transferred through existing conditional candidate-wall homography; hidden fixing/depth/material reflectance unknown."
+    },
+    {
+      "id": "HAN-SIGN-SUPPORT-2",
+      "type": "trapezoid_sign_support",
+      "official_id_candidate": "2003226185913452493500000000",
+      "edge": [
+        6,
+        7
+      ],
+      "source": "data/raw/aside/overnight/objects/a9623f5576ee926452666cafd115cd2bdfaa0809d0be466456546a4b813126f3.png",
+      "source_month": "2025-04",
+      "source_polygon_display_px": [
+        [
+          1089,
+          562
+        ],
+        [
+          1158,
+          555
+        ],
+        [
+          1146,
+          619
+        ],
+        [
+          1105,
+          621
+        ]
+      ],
+      "source_display_size": [
+        1996,
+        1248
+      ],
+      "wall_polygon_u_z_m": [
+        [
+          5.820291968903247,
+          3.6256445203030028
+        ],
+        [
+          6.258015431409347,
+          3.6343191781050024
+        ],
+        [
+          6.183634975138707,
+          3.236745425476708
+        ],
+        [
+          5.928876747458128,
+          3.235390274294253
+        ]
+      ],
+      "front_outset_m": 0.23,
+      "back_outset_m": 0.17,
+      "depth_field_measured": false,
+      "basis": "Two stone-like bracket shapes directly visible below sign. Pixel polygon transferred through existing conditional candidate-wall homography; hidden fixing/depth/material reflectance unknown."
+    }
+  ],
+  "material_reference": {
+    "official_id_candidate": "2003226185913452493500000000",
+    "source": "data/raw/aside/overnight/objects/a9623f5576ee926452666cafd115cd2bdfaa0809d0be466456546a4b813126f3.png",
+    "source_month": "2025-04",
+    "stone_colors": [
+      [
+        0.34,
+        0.25,
+        0.25,
+        1
+      ],
+      [
+        0.31,
+        0.23,
+        0.23,
+        1
+      ],
+      [
+        0.14,
+        0.11,
+        0.11,
+        1
+      ]
+    ],
+    "stone_grain_scale": 320,
+    "glass_color": [
+      0.025,
+      0.055,
+      0.065,
+      1
+    ],
+    "frame_color": [
+      0.3,
+      0.29,
+      0.255,
+      1
+    ],
+    "basis": "Direct visual inspection: speckled pink-gray stone, dark reflective glass, light metallic perimeter frames. Shader parameters are appearance estimates, not calibrated reflectance or measured grain size."
+  },
+  "canonical_identity_promoted": false,
+  "field_survey": false
+}

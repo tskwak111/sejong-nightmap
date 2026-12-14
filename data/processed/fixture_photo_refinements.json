@@ -1,0 +1,515 @@
+{
+  "version": 1,
+  "origin_xy": [
+    225719.4979011773,
+    446270.95180735376
+  ],
+  "crs": "EPSG:5186 local metres",
+  "scope": "Conditional observed fixture geometry; raw public facility coordinates and unknown source identities untouched",
+  "refinements": [
+    {
+      "id": "streetview-KR-BREAD-STREETLIGHT-001",
+      "decision": "conditional_multiview_photo_geometry",
+      "original_modeled_xy": [
+        418.2887896482425,
+        -973.7583666020073
+      ],
+      "base_xy": [
+        413.29341198113286,
+        -974.5082287911757
+      ],
+      "support_height_m": 6.7,
+      "position_basis": "conditional_multiview_photo_georeference",
+      "absolute_coordinate_accuracy_verified": false,
+      "uncertainty_m": 20,
+      "uncertainty_note": "Retains prior unvalidated working20m uncertainty; small image-ray residual is not a validated geographic error bound.",
+      "height_basis": "conditional_multiview_photo_estimate_not_field_survey",
+      "height_field_verified": false,
+      "photo_observed_head_count": 2,
+      "current_physical_head_count_verified": false,
+      "imagery_date": "2025-04-09",
+      "source_receipt": "data/raw/map_verification/reality_alignment_20261030/bread/receipt.json",
+      "fit_record": "output/reality_alignment_20261029/bread-photo-fit.json",
+      "observed_identity_basis": "Same black pole, circular upper head, lower slim arm/head, river railing, bridge and nearby utility poles explicitly compared in three distinct panoramic camera locations; map overlay off retains both heads.",
+      "heads": [
+        {
+          "index": 1,
+          "xy": [
+            412.548936818765,
+            -972.8321703063579
+          ],
+          "center_height_m": 6.8,
+          "arm_attach_height_m": 6.3,
+          "shape": "round_disc",
+          "size_m": [
+            0.56,
+            0.56,
+            0.12
+          ],
+          "radiant_power_w": 75,
+          "power_basis": "user-authorized illustrative radiant output, not electrical W/lumens",
+          "display_label": "브레드마마 맞은편 · 상부 원형등"
+        },
+        {
+          "index": 2,
+          "xy": [
+            413.70321155828384,
+            -975.8699239573941
+          ],
+          "center_height_m": 4.7,
+          "arm_attach_height_m": 4.3,
+          "shape": "slim_oval",
+          "size_m": [
+            0.5,
+            0.19,
+            0.08
+          ],
+          "radiant_power_w": 25,
+          "power_basis": "user-authorized illustrative radiant output, not electrical W/lumens",
+          "display_label": "브레드마마 맞은편 · 하부 평판등"
+        }
+      ],
+      "height_cross_view_ranges_m": {
+        "support_top": [
+          6.4,
+          6.83
+        ],
+        "upper_head": [
+          6.51,
+          6.98
+        ],
+        "lower_head": [
+          4.31,
+          4.77
+        ]
+      },
+      "height_ranges_are_confidence_intervals": false,
+      "pole_style": {
+        "base_diameter_m": 0.2,
+        "top_diameter_m": 0.09,
+        "color_linear_rgb": [
+          0.022,
+          0.029,
+          0.028
+        ],
+        "dimensions_are_conditional": true
+      },
+      "pixels_and_camera_gps": [
+        {
+          "id": "a",
+          "pano": "1F4-uU5Ebnjn7TaCGFa-sg",
+          "lon": 127.2918665,
+          "lat": 36.6056935,
+          "yaw": 85,
+          "pitch": 0,
+          "base": [
+            807,
+            571
+          ],
+          "top": [
+            809,
+            378
+          ],
+          "main": [
+            754,
+            371
+          ],
+          "lower": [
+            846,
+            442
+          ],
+          "camera_local_xy_m": [
+            393.5931032759254,
+            -976.0861440101871
+          ]
+        },
+        {
+          "id": "b",
+          "pano": "4edOCGg0rbQInuJlWwifiw",
+          "lon": 127.2919835,
+          "lat": 36.6057315,
+          "yaw": 100,
+          "pitch": 0,
+          "base": [
+            864,
+            625
+          ],
+          "top": [
+            868,
+            215
+          ],
+          "main": [
+            764,
+            183
+          ],
+          "lower": [
+            939,
+            350
+          ],
+          "camera_local_xy_m": [
+            404.0482231771748,
+            -971.8374538740609
+          ]
+        },
+        {
+          "id": "c",
+          "pano": "Cd445mqr8ItDMcgK235gLw",
+          "lon": 127.2921005,
+          "lat": 36.6057705,
+          "yaw": 195,
+          "pitch": 0,
+          "base": [
+            748,
+            704
+          ],
+          "top": [
+            752,
+            132
+          ],
+          "main": [
+            856,
+            23
+          ],
+          "lower": [
+            700,
+            333
+          ],
+          "camera_local_xy_m": [
+            414.502995468647,
+            -967.4777802466997
+          ]
+        }
+      ],
+      "internal_ray_residual_m": [
+        0.02703866986988357,
+        0.026346335086187334,
+        0.009504358476367119
+      ],
+      "pairwise_internal_position_spread_m": 0.15031618266655147,
+      "weighted_height_fit_m": {
+        "top": 6.711639796492661,
+        "main": 6.826057289647116,
+        "lower": 4.651204222807166
+      }
+    },
+    {
+      "id": "streetview-SEO-POLE-M01",
+      "decision": "conditional_multiview_photo_geometry",
+      "original_modeled_xy": [
+        253.34376024984522,
+        -841.3141933958395
+      ],
+      "base_xy": [
+        275.42264550359386,
+        -838.1051898233658
+      ],
+      "support_height_m": 11.6,
+      "position_basis": "conditional_multiview_photo_georeference",
+      "absolute_coordinate_accuracy_verified": false,
+      "uncertainty_m": 20,
+      "uncertainty_note": "Retained unvalidated20m working uncertainty; old candidate was displaced22.3m. Image residual is not geographic accuracy.",
+      "height_basis": "conditional_multiview_photo_estimate_single_visible_base_not_field_survey",
+      "height_field_verified": false,
+      "photo_observed_head_count": 1,
+      "current_physical_head_count_verified": false,
+      "imagery_date": "2025-04-09",
+      "source_receipt": "data/raw/map_verification/reality_alignment_20261030/seo-fit/receipt.json",
+      "fit_record": "output/reality_alignment_20261030/seo-photo-fit.json",
+      "observed_identity_basis": "Same concrete utility pole, attached slim head, three upper insulator levels, diagonal warning wrap, ParanA greenhouse corner and Seochang restaurant across the road; four camera positions compared.",
+      "heads": [
+        {
+          "index": 1,
+          "xy": [
+            275.11803117783654,
+            -836.7989507987143
+          ],
+          "center_height_m": 7.1,
+          "arm_attach_height_m": 6.699999999999999,
+          "shape": "slim_oval",
+          "size_m": [
+            0.52,
+            0.22,
+            0.08
+          ],
+          "radiant_power_w": 75,
+          "power_basis": "user-authorized illustrative radiant power; not electrical watts/lumens",
+          "display_label": "서창해물칼국수 맞은편 · 전주 부착등"
+        }
+      ],
+      "height_cross_view_ranges_m": {
+        "support_top": [
+          11.174092469719305,
+          12.831342657766264
+        ],
+        "head": [
+          6.684731235542485,
+          8.152218563724666
+        ]
+      },
+      "height_ranges_are_confidence_intervals": false,
+      "height_estimation_note": "밑동이 보이는 한 시점을 기준으로 평탄한 지면·같은 카메라 높이를 가정했습니다. 시점별 등머리 계산값은 약6.7~8.2m로 차이가 있으며, 독립 검증이나 실측 오차 범위가 아닙니다.",
+      "pole_style": {
+        "material": "concrete",
+        "base_diameter_m": 0.3,
+        "top_diameter_m": 0.17,
+        "color_linear_rgb": [
+          0.39,
+          0.385,
+          0.36
+        ],
+        "head_color_linear_rgb": [
+          0.055,
+          0.063,
+          0.06
+        ],
+        "arm_color_linear_rgb": [
+          0.12,
+          0.14,
+          0.14
+        ],
+        "dimensions_are_conditional": true
+      },
+      "utility_hardware": {
+        "arm_direction_xy": [
+          -0.22710603429536436,
+          0.9738700371130805
+        ],
+        "crossarm_reach_m": 1.0,
+        "insulator_level_heights_m": [
+          8.6,
+          9.0,
+          9.5
+        ],
+        "hazard_wrap_height_m": [
+          0.12,
+          1.4
+        ],
+        "dimensions_basis": "Conditional photographic motif, not surveyed equipment size or power topology"
+      },
+      "suppress_assumed_wire_connections": true,
+      "possible_source_associations": [
+        {
+          "supportId": "public-security-94",
+          "distanceM": 9.23,
+          "identityConfirmed": false,
+          "reason": "Nearby public record may refer to the observed support; neither merge nor field identity asserted."
+        }
+      ],
+      "pixels_and_camera_gps": [
+        {
+          "id": "a",
+          "pano": "suOElKkdtoruYfJD2GX70Q",
+          "lon": 127.2904259,
+          "lat": 36.6069627,
+          "yaw": 100,
+          "pitch": 0,
+          "axis": [
+            810,
+            267
+          ],
+          "top": [
+            807,
+            44
+          ],
+          "head": [
+            749,
+            256
+          ],
+          "photodate": "2025-04-09 15:01:56",
+          "camera_local_xy_m": [
+            264.27758381757303,
+            -835.6326899850974
+          ]
+        },
+        {
+          "id": "c",
+          "pano": "2pRokCZ0ecHURPWsINIEtQ",
+          "lon": 127.2904495,
+          "lat": 36.6070407,
+          "yaw": 165,
+          "pitch": 10,
+          "axis": [
+            524,
+            398
+          ],
+          "top": [
+            535,
+            194
+          ],
+          "head": [
+            494,
+            356
+          ],
+          "photodate": "2025-04-09 14:59:33",
+          "camera_local_xy_m": [
+            266.36286398008815,
+            -826.9705922235735
+          ]
+        },
+        {
+          "id": "d",
+          "pano": "Eqa5eVzsqL47VIjgm4ytGg",
+          "lon": 127.2906562,
+          "lat": 36.6069807,
+          "yaw": 242,
+          "pitch": 15,
+          "axis": [
+            803,
+            450
+          ],
+          "head": [
+            878,
+            428
+          ],
+          "base": [
+            801,
+            829
+          ],
+          "top": [
+            807,
+            231
+          ],
+          "photodate": "2025-04-09 15:01:53",
+          "camera_local_xy_m": [
+            284.87603434573975,
+            -833.5729109836975
+          ]
+        },
+        {
+          "id": "f",
+          "pano": "eYMv83XNvB9Tg3xdrRGFzA",
+          "lon": 127.2904395,
+          "lat": 36.6071197,
+          "yaw": 155,
+          "pitch": 0,
+          "axis": [
+            803,
+            360
+          ],
+          "top": [
+            805,
+            226
+          ],
+          "head": [
+            791,
+            342
+          ],
+          "photodate": "2025-04-09 14:59:36",
+          "camera_local_xy_m": [
+            265.4416837999888,
+            -818.2066107499413
+          ]
+        }
+      ],
+      "internal_ray_residual_m": [
+        0.3426671355254608,
+        0.4787210152210949,
+        0.4121672027648553,
+        0.681084126649508
+      ],
+      "weighted_height_fit_m": {
+        "top": 11.607360908439595,
+        "main": 7.122919532001359
+      }
+    }
+  ],
+  "detail_region_overrides": {
+    "seochang": {
+      "center": [
+        281.7200646236306,
+        -868.4111752656172
+      ],
+      "size": [
+        320,
+        340
+      ],
+      "basis": "Preserve former northern/western/eastern tile bounds; extend80m south to cover the photo-matched river-side lamp and road receivers."
+    },
+    "hongik": {
+      "center": [
+        -115.65265506619471,
+        548.8146737165516
+      ],
+      "size": [
+        320,
+        660
+      ],
+      "basis": "Preserve former north/west/east bounds; extend400m south to cover the existing Seopgol-gil photo candidate and surrounding road receivers. No new actual-facility claim."
+    }
+  },
+  "style_refinements": [
+    {
+      "id": "streetview-H-NEW-LIGHT-ROBIN-0247",
+      "style_only": true,
+      "numeric_pose_admitted": false,
+      "height_field_verified": false,
+      "absolute_coordinate_accuracy_verified": false,
+      "base_xy": [
+        -107.80783299790346,
+        302.9640863330569
+      ],
+      "support_height_m": 6.0,
+      "height_basis": "unverified_builder_default_head_height",
+      "photo_observed_head_count": 1,
+      "imagery_date": "2025-04-09",
+      "source_receipt": "data/raw/aside/overnight/reality-alignment-20261030/manual-next/robin/receipt.json",
+      "extra_source_receipt": "data/raw/map_verification/reality_alignment_20261030/robin-next/receipt.json",
+      "pole_style": {
+        "material": "metal",
+        "base_diameter_m": 0.15,
+        "top_diameter_m": 0.12,
+        "color_linear_rgb": [
+          0.44,
+          0.46,
+          0.45
+        ],
+        "head_color_linear_rgb": [
+          0.12,
+          0.14,
+          0.14
+        ],
+        "arm_color_linear_rgb": [
+          0.44,
+          0.46,
+          0.45
+        ],
+        "dimensions_are_conditional": true
+      },
+      "heads": [
+        {
+          "index": 1,
+          "xy": [
+            -108.11454772949219,
+            304.0724182128906
+          ],
+          "center_height_m": 6.0,
+          "arm_attach_height_m": 5.92,
+          "shape": "slim_oval",
+          "size_m": [
+            0.6,
+            0.23,
+            0.08
+          ],
+          "radiant_power_w": 75.0,
+          "power_basis": "retained illustrative model output, not measured lumens/electrical watts",
+          "display_label": "섭골골목길 표지 옆 · 사진 후보 조명주"
+        }
+      ],
+      "note": "같은 금속 조명주와 타원형 등머리·굽은 암을 새 거리뷰에서 확인했습니다. 서로 다른 촬영점의 수치 정합이 일치하지 않아 위치와6m 높이는 기존 미확인 가정을 유지했습니다. 외형 치수도 실측값이 아닙니다.",
+      "photos": [
+        {
+          "url": "https://map.naver.com/p/?p=OB2ebgisqFFoTjBylkoung,316,0,80,Float",
+          "month": "2025-04"
+        },
+        {
+          "url": "https://map.naver.com/p/?p=HTtGz3YHUJgZ2dACJaTFSg,136,0,80,Float",
+          "month": "2025-04"
+        },
+        {
+          "url": "https://map.naver.com/p/?p=lBoFalOa9Q9SqXgpwRrvVw,120,0,80,Float",
+          "month": "2025-04"
+        }
+      ]
+    }
+  ]
+}

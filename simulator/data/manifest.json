@@ -1,0 +1,1052 @@
+{
+  "version": 1,
+  "datasetId": "bcc2ed7759248bc19a46",
+  "geometryRevision": "c02d014058bdc85e86ad",
+  "datasetIdPolicy": "Retain controls only when every global emitter pose/default/category is unchanged and every old regional light remains available. A view may expand to existing global emitters. Geometry revision separately identifies changed occlusion/domain.",
+  "sourceBlend": "output/reality_alignment_20261101/batch43-integration/jochiwon_batch43_house_appearance.blend",
+  "reference": 1.40012433116,
+  "referencePolicy": "One pooled baseline95th-percentile reference for all regions; fixed across scenario changes. Index is not lux.",
+  "regions": [
+    {
+      "id": "demo",
+      "name": "돌마루5길 · 대표 시연",
+      "center": [
+        537.3624,
+        -712.7106
+      ],
+      "size": [
+        180,
+        160
+      ],
+      "lights": 34,
+      "samples": 1179,
+      "mode": "3d"
+    },
+    {
+      "id": "all",
+      "name": "전체 다섯 구역 · 등록 조명 전체",
+      "center": [
+        -7.745778566604713,
+        501.4501061460469
+      ],
+      "size": [
+        1805.3653764605406,
+        3417.062190051656
+      ],
+      "lights": 339,
+      "samples": 20464,
+      "mode": "map"
+    },
+    {
+      "id": "ku",
+      "name": "고려대 세종캠 주변",
+      "center": [
+        1.2022198547201697,
+        -458.88664172089193
+      ],
+      "size": [
+        320,
+        260
+      ],
+      "lights": 6,
+      "samples": 2623,
+      "mode": "3d"
+    },
+    {
+      "id": "hongik",
+      "name": "홍익대 세종캠 주변",
+      "center": [
+        -15.652655066194711,
+        648.8146737165516
+      ],
+      "size": [
+        520,
+        860
+      ],
+      "lights": 112,
+      "samples": 4854,
+      "mode": "3d"
+    },
+    {
+      "id": "nongshim",
+      "name": "농심국제관 뒤쪽 동네",
+      "center": [
+        -174.9509614019771,
+        -661.0421322969487
+      ],
+      "size": [
+        320,
+        410
+      ],
+      "lights": 38,
+      "samples": 2467,
+      "mode": "3d"
+    },
+    {
+      "id": "suki",
+      "name": "숙이네밥상 쪽 동네",
+      "center": [
+        369.3226945355418,
+        -614.4474504856626
+      ],
+      "size": [
+        320,
+        260
+      ],
+      "lights": 60,
+      "samples": 2679,
+      "mode": "3d"
+    },
+    {
+      "id": "seochang",
+      "name": "서창해물칼국수 쪽 동네",
+      "center": [
+        294.2200646236306,
+        -843.4111752656172
+      ],
+      "size": [
+        495,
+        390
+      ],
+      "lights": 110,
+      "samples": 7639,
+      "mode": "3d"
+    }
+  ],
+  "assetCoverage": "Full five-area source extent and all336modeled emitters in5m analysis map; six bounded2.5m detailed3Dtiles.",
+  "buildingPresenceReview": {
+    "review": "output/reality_alignment_20261101/batch37-integration/presence-overrides.json",
+    "excluded_ids": [
+      "0000225695533454211000000000",
+      "0000225746073449507600000000",
+      "0000225746613449701100000000",
+      "0000225747383449748100000000",
+      "0000225748713454026600000000",
+      "0000225749883449436900000000",
+      "0000225750523454163100000000",
+      "0000225750883449719100000000",
+      "0000225751893449793400000000",
+      "0000225753393449483500000000",
+      "0000225755073454232900000000",
+      "0000225756513449632800000000",
+      "0000225757813449524100000000",
+      "0000225757913449700600000000",
+      "0000225759593454335400000000",
+      "0000225760263449539500000000",
+      "0000225768383454396400000000",
+      "0000225774653454357400000000",
+      "0000225791503454314400000000",
+      "0000225801513454324300000000",
+      "0000225819093454287600000000",
+      "1942225526183461530900000000",
+      "1947225833723451873200000000",
+      "1958225950273451989600000000",
+      "1984225750333449598700000000",
+      "1985225535893452265500000000",
+      "2000225718953454378600000000",
+      "2003225794363472285500000000",
+      "2003225794863472432800000000",
+      "2003225806893472263400000000"
+    ],
+    "source_position_masses_withheld": [
+      "0000225746073449507600000000",
+      "0000225746613449701100000000",
+      "0000225747383449748100000000",
+      "0000225749883449436900000000",
+      "0000225750883449719100000000",
+      "0000225751893449793400000000",
+      "0000225753393449483500000000",
+      "0000225756513449632800000000",
+      "0000225757813449524100000000",
+      "0000225757913449700600000000",
+      "0000225760263449539500000000",
+      "1942225526183461530900000000",
+      "1947225833723451873200000000",
+      "1958225950273451989600000000",
+      "1984225750333449598700000000",
+      "1985225535893452265500000000",
+      "2003225794363472285500000000",
+      "2003225794863472432800000000",
+      "2003225806893472263400000000"
+    ],
+    "basis": "Individual imagery comparison at source positions; no parcel-wide deletion, verified physical identity, current legal status or demolition date.",
+    "other_buildings_current_presence_verified": false
+  },
+  "buildingFootprintReview": {
+    "registry": "data/processed/building_footprint_refinements.json",
+    "admitted_ids": [
+      "2013226028523450910300000000",
+      "2012225506523451122300000000",
+      "2013226017463450875600000000",
+      "2013226157003450667400000000",
+      "2013225385883452730400000000",
+      "2012225807543452896600000000",
+      "2013225906943453870500000000",
+      "2013225973493460200400000000"
+    ],
+    "raw_register_geometry_preserved": true,
+    "official_heights_unchanged": true,
+    "field_boundaries_verified": false,
+    "other_footprints_individually_verified": false
+  },
+  "limitations": [
+    "No field-calibrated lux or current real on/off status.",
+    "Most lamp heights/directions and generic cone photometry assumed.",
+    "Source building height missing for1818of2576active footprints.",
+    "Numeric occlusion uses building masses and30mDSM; detailed facade/tree shadows are not in the numeric model.",
+    "Road widths and pedestrian access not fully verified.",
+    "Official update dates do not establish physical presence. 30 source-position masses withheld by imagery review; physical identity, exact boundary and current legal status remain unverified. Other buildings not exhaustively checked.",
+    "Watercourse widths, banks, flow strip and levels are illustrative, not surveyed current observations.",
+    "8 register micro-polygons replaced by individually reviewed OSM display footprints. Original register geometry and A16 heights retained; mapped roofs are not surveyed wall outlines and facades remain unverified.",
+    "Photo-referenced entry recesses and columns use assumed dimensions; they are not surveyed complete garages or verified through routes. Their modeled body geometry participates in numeric occlusion.",
+    "Photo-proportional roof envelopes preserve source maximum heights/footprints, but eaves, setbacks, curve profiles, skylight dimensions and hidden rear completion are assumptions. These opaque envelopes participate in numerical occlusion; glass transmission is not modeled.",
+    "Building-base offsets align displayed entrances to modeled ground using photo relationships. They are not surveyed absolute elevations; original ground and official building heights are retained.",
+    "Expanded view statistics use a different sampled domain; changes from older version totals are not measured lighting improvements. Saved controls recalculate on the current domain.",
+    "Bare earth display nearSeopgol24-1 is limited to source-position hold minus retained buildings/roads/FarmMap. True yard boundary, grade, albedo and access are unknown.",
+    "Seochang142-2 parking/paint is image-source display; aerial dateunknown and April2025street earth/grass disagree in time. OriginalFarmMapcrop classification retained under the newer display skin; no measured present land-use/marking capacity or access claim.",
+    "One unmeasured photo-observed candidate building is display-only;9.5mridge/7.2meaves and wallbase are assumptions, excluded from numeric occlusion.",
+    "B40 upper south/west brick, bands, windows and balconies are conditional photo-reference motifs. Exact wall alignment, individual dimensions and lower/roof completion are unmeasured; foreground house22 was not assigned to source22-1.",
+    "B42 eastern15.071m2glass/frame motifs only; western6.851m2and eastern3mdefaultheights/footprints retained. LegalID/base/roof/undergroundopening/glass transmission andmetricdimensions unverified; no new fixture or height adopted.",
+    "B43 partialhousewall/roofcolour motifs only. Grayhouse131.999m2 retains1sourcefloor and3.1m derivedassumption; brickhouse154.753m2retains sourceA16=7.5m/2floors. Allfootprints/ground/roofgeometry unchanged. Small7.256m2source/3massumption retained,HOLD wall/roof/paving correspondence. Physicallegalidentity/metricdimensions/currentstate/hiddenfaces notverified; no new fixture or measuredheight."
+  ],
+  "lightIds": [
+    "2003226185913452493500000000/sign-light-1",
+    "2003226185913452493500000000/sign-light-2",
+    "2003226185913452493500000000/sign-light-3",
+    "2003226185913452493500000000/sign-light-4",
+    "2003226185913452493500000000/sign-light-5",
+    "candidate/all/1",
+    "candidate/all/2",
+    "candidate/all/3",
+    "candidate/demo/1",
+    "candidate/demo/2",
+    "candidate/demo/3",
+    "candidate/hongik/1",
+    "candidate/hongik/2",
+    "candidate/hongik/3",
+    "candidate/ku/1",
+    "candidate/ku/2",
+    "candidate/ku/3",
+    "candidate/nongshim/1",
+    "candidate/nongshim/2",
+    "candidate/nongshim/3",
+    "candidate/seochang/1",
+    "candidate/seochang/2",
+    "candidate/seochang/3",
+    "candidate/suki/1",
+    "candidate/suki/2",
+    "candidate/suki/3",
+    "osm-4403654425/modeled-head-1",
+    "public-security-1/modeled-head-1",
+    "public-security-10/modeled-head-1",
+    "public-security-100/modeled-head-1",
+    "public-security-101/modeled-head-1",
+    "public-security-102/modeled-head-1",
+    "public-security-103/modeled-head-1",
+    "public-security-104/modeled-head-1",
+    "public-security-105/modeled-head-1",
+    "public-security-106/modeled-head-1",
+    "public-security-107/modeled-head-1",
+    "public-security-108/modeled-head-1",
+    "public-security-109/modeled-head-1",
+    "public-security-11/modeled-head-1",
+    "public-security-110/modeled-head-1",
+    "public-security-111/modeled-head-1",
+    "public-security-112/modeled-head-1",
+    "public-security-113/modeled-head-1",
+    "public-security-114/modeled-head-1",
+    "public-security-115/modeled-head-1",
+    "public-security-116/modeled-head-1",
+    "public-security-117/modeled-head-1",
+    "public-security-118/modeled-head-1",
+    "public-security-119/modeled-head-1",
+    "public-security-12/modeled-head-1",
+    "public-security-120/modeled-head-1",
+    "public-security-121/modeled-head-1",
+    "public-security-122/modeled-head-1",
+    "public-security-123/modeled-head-1",
+    "public-security-124/modeled-head-1",
+    "public-security-125/modeled-head-1",
+    "public-security-126/modeled-head-1",
+    "public-security-127/modeled-head-1",
+    "public-security-128/modeled-head-1",
+    "public-security-129/modeled-head-1",
+    "public-security-13/modeled-head-1",
+    "public-security-130/modeled-head-1",
+    "public-security-131/modeled-head-1",
+    "public-security-132/modeled-head-1",
+    "public-security-133/modeled-head-1",
+    "public-security-134/modeled-head-1",
+    "public-security-135/modeled-head-1",
+    "public-security-136/modeled-head-1",
+    "public-security-137/modeled-head-1",
+    "public-security-138/modeled-head-1",
+    "public-security-139/modeled-head-1",
+    "public-security-14/modeled-head-1",
+    "public-security-140/modeled-head-1",
+    "public-security-141/modeled-head-1",
+    "public-security-142/modeled-head-1",
+    "public-security-143/modeled-head-1",
+    "public-security-144/modeled-head-1",
+    "public-security-145/modeled-head-1",
+    "public-security-146/modeled-head-1",
+    "public-security-147/modeled-head-1",
+    "public-security-148/modeled-head-1",
+    "public-security-149/modeled-head-1",
+    "public-security-15/modeled-head-1",
+    "public-security-150/modeled-head-1",
+    "public-security-151/modeled-head-1",
+    "public-security-152/modeled-head-1",
+    "public-security-153/modeled-head-1",
+    "public-security-154/modeled-head-1",
+    "public-security-155/modeled-head-1",
+    "public-security-156/modeled-head-1",
+    "public-security-157/modeled-head-1",
+    "public-security-158/modeled-head-1",
+    "public-security-159/modeled-head-1",
+    "public-security-16/modeled-head-1",
+    "public-security-160/modeled-head-1",
+    "public-security-161/modeled-head-1",
+    "public-security-162/modeled-head-1",
+    "public-security-163/modeled-head-1",
+    "public-security-164/modeled-head-1",
+    "public-security-165/modeled-head-1",
+    "public-security-166/modeled-head-1",
+    "public-security-167/modeled-head-1",
+    "public-security-168/modeled-head-1",
+    "public-security-169/modeled-head-1",
+    "public-security-17/modeled-head-1",
+    "public-security-170/modeled-head-1",
+    "public-security-171/modeled-head-1",
+    "public-security-172/modeled-head-1",
+    "public-security-173/modeled-head-1",
+    "public-security-174/modeled-head-1",
+    "public-security-175/modeled-head-1",
+    "public-security-176/modeled-head-1",
+    "public-security-177/modeled-head-1",
+    "public-security-178/modeled-head-1",
+    "public-security-179/modeled-head-1",
+    "public-security-18/modeled-head-1",
+    "public-security-180/modeled-head-1",
+    "public-security-181/modeled-head-1",
+    "public-security-182/modeled-head-1",
+    "public-security-183/modeled-head-1",
+    "public-security-184/modeled-head-1",
+    "public-security-185/modeled-head-1",
+    "public-security-186/modeled-head-1",
+    "public-security-187/modeled-head-1",
+    "public-security-188/modeled-head-1",
+    "public-security-189/modeled-head-1",
+    "public-security-19/modeled-head-1",
+    "public-security-190/modeled-head-1",
+    "public-security-191/modeled-head-1",
+    "public-security-192/modeled-head-1",
+    "public-security-193/modeled-head-1",
+    "public-security-194/modeled-head-1",
+    "public-security-195/modeled-head-1",
+    "public-security-196/modeled-head-1",
+    "public-security-197/modeled-head-1",
+    "public-security-198/modeled-head-1",
+    "public-security-199/modeled-head-1",
+    "public-security-2/modeled-head-1",
+    "public-security-20/modeled-head-1",
+    "public-security-200/modeled-head-1",
+    "public-security-201/modeled-head-1",
+    "public-security-202/modeled-head-1",
+    "public-security-203/modeled-head-1",
+    "public-security-204/modeled-head-1",
+    "public-security-205/modeled-head-1",
+    "public-security-206/modeled-head-1",
+    "public-security-207/modeled-head-1",
+    "public-security-208/modeled-head-1",
+    "public-security-209/modeled-head-1",
+    "public-security-21/modeled-head-1",
+    "public-security-210/modeled-head-1",
+    "public-security-211/modeled-head-1",
+    "public-security-212/modeled-head-1",
+    "public-security-213/modeled-head-1",
+    "public-security-214/modeled-head-1",
+    "public-security-215/modeled-head-1",
+    "public-security-216/modeled-head-1",
+    "public-security-217/modeled-head-1",
+    "public-security-218/modeled-head-1",
+    "public-security-219/modeled-head-1",
+    "public-security-22/modeled-head-1",
+    "public-security-220/modeled-head-1",
+    "public-security-221/modeled-head-1",
+    "public-security-222/modeled-head-1",
+    "public-security-223/modeled-head-1",
+    "public-security-224/modeled-head-1",
+    "public-security-225/modeled-head-1",
+    "public-security-226/modeled-head-1",
+    "public-security-227/modeled-head-1",
+    "public-security-228/modeled-head-1",
+    "public-security-229/modeled-head-1",
+    "public-security-23/modeled-head-1",
+    "public-security-230/modeled-head-1",
+    "public-security-231/modeled-head-1",
+    "public-security-232/modeled-head-1",
+    "public-security-233/modeled-head-1",
+    "public-security-234/modeled-head-1",
+    "public-security-235/modeled-head-1",
+    "public-security-236/modeled-head-1",
+    "public-security-237/modeled-head-1",
+    "public-security-238/modeled-head-1",
+    "public-security-239/modeled-head-1",
+    "public-security-24/modeled-head-1",
+    "public-security-240/modeled-head-1",
+    "public-security-241/modeled-head-1",
+    "public-security-242/modeled-head-1",
+    "public-security-243/modeled-head-1",
+    "public-security-244/modeled-head-1",
+    "public-security-245/modeled-head-1",
+    "public-security-246/modeled-head-1",
+    "public-security-247/modeled-head-1",
+    "public-security-248/modeled-head-1",
+    "public-security-249/modeled-head-1",
+    "public-security-25/modeled-head-1",
+    "public-security-250/modeled-head-1",
+    "public-security-251/modeled-head-1",
+    "public-security-252/modeled-head-1",
+    "public-security-253/modeled-head-1",
+    "public-security-254/modeled-head-1",
+    "public-security-255/modeled-head-1",
+    "public-security-256/modeled-head-1",
+    "public-security-257/modeled-head-1",
+    "public-security-258/modeled-head-1",
+    "public-security-259/modeled-head-1",
+    "public-security-26/modeled-head-1",
+    "public-security-260/modeled-head-1",
+    "public-security-261/modeled-head-1",
+    "public-security-262/modeled-head-1",
+    "public-security-263/modeled-head-1",
+    "public-security-264/modeled-head-1",
+    "public-security-265/modeled-head-1",
+    "public-security-266/modeled-head-1",
+    "public-security-267/modeled-head-1",
+    "public-security-268/modeled-head-1",
+    "public-security-269/modeled-head-1",
+    "public-security-27/modeled-head-1",
+    "public-security-270/modeled-head-1",
+    "public-security-271/modeled-head-1",
+    "public-security-272/modeled-head-1",
+    "public-security-273/modeled-head-1",
+    "public-security-274/modeled-head-1",
+    "public-security-275/modeled-head-1",
+    "public-security-276/modeled-head-1",
+    "public-security-277/modeled-head-1",
+    "public-security-278/modeled-head-1",
+    "public-security-279/modeled-head-1",
+    "public-security-28/modeled-head-1",
+    "public-security-280/modeled-head-1",
+    "public-security-281/modeled-head-1",
+    "public-security-282/modeled-head-1",
+    "public-security-283/modeled-head-1",
+    "public-security-284/modeled-head-1",
+    "public-security-285/modeled-head-1",
+    "public-security-286/modeled-head-1",
+    "public-security-287/modeled-head-1",
+    "public-security-288/modeled-head-1",
+    "public-security-289/modeled-head-1",
+    "public-security-29/modeled-head-1",
+    "public-security-290/modeled-head-1",
+    "public-security-291/modeled-head-1",
+    "public-security-292/modeled-head-1",
+    "public-security-293/modeled-head-1",
+    "public-security-294/modeled-head-1",
+    "public-security-295/modeled-head-1",
+    "public-security-296/modeled-head-1",
+    "public-security-297/modeled-head-1",
+    "public-security-298/modeled-head-1",
+    "public-security-299/modeled-head-1",
+    "public-security-3/modeled-head-1",
+    "public-security-30/modeled-head-1",
+    "public-security-300/modeled-head-1",
+    "public-security-301/modeled-head-1",
+    "public-security-302/modeled-head-1",
+    "public-security-303/modeled-head-1",
+    "public-security-304/modeled-head-1",
+    "public-security-305/modeled-head-1",
+    "public-security-306/modeled-head-1",
+    "public-security-307/modeled-head-1",
+    "public-security-308/modeled-head-1",
+    "public-security-309/modeled-head-1",
+    "public-security-31/modeled-head-1",
+    "public-security-310/modeled-head-1",
+    "public-security-311/modeled-head-1",
+    "public-security-312/modeled-head-1",
+    "public-security-313/modeled-head-1",
+    "public-security-314/modeled-head-1",
+    "public-security-315/modeled-head-1",
+    "public-security-316/modeled-head-1",
+    "public-security-317/modeled-head-1",
+    "public-security-318/modeled-head-1",
+    "public-security-319/modeled-head-1",
+    "public-security-32/modeled-head-1",
+    "public-security-320/modeled-head-1",
+    "public-security-321/modeled-head-1",
+    "public-security-322/modeled-head-1",
+    "public-security-323/modeled-head-1",
+    "public-security-324/modeled-head-1",
+    "public-security-325/modeled-head-1",
+    "public-security-326/modeled-head-1",
+    "public-security-33/modeled-head-1",
+    "public-security-34/modeled-head-1",
+    "public-security-35/modeled-head-1",
+    "public-security-36/modeled-head-1",
+    "public-security-37/modeled-head-1",
+    "public-security-38/modeled-head-1",
+    "public-security-39/modeled-head-1",
+    "public-security-4/modeled-head-1",
+    "public-security-40/modeled-head-1",
+    "public-security-41/modeled-head-1",
+    "public-security-42/modeled-head-1",
+    "public-security-43/modeled-head-1",
+    "public-security-44/modeled-head-1",
+    "public-security-45/modeled-head-1",
+    "public-security-46/modeled-head-1",
+    "public-security-47/modeled-head-1",
+    "public-security-48/modeled-head-1",
+    "public-security-49/modeled-head-1",
+    "public-security-5/modeled-head-1",
+    "public-security-50/modeled-head-1",
+    "public-security-51/modeled-head-1",
+    "public-security-52/modeled-head-1",
+    "public-security-53/modeled-head-1",
+    "public-security-54/modeled-head-1",
+    "public-security-55/modeled-head-1",
+    "public-security-56/modeled-head-1",
+    "public-security-57/modeled-head-1",
+    "public-security-58/modeled-head-1",
+    "public-security-59/modeled-head-1",
+    "public-security-6/modeled-head-1",
+    "public-security-60/modeled-head-1",
+    "public-security-61/modeled-head-1",
+    "public-security-62/modeled-head-1",
+    "public-security-63/modeled-head-1",
+    "public-security-64/modeled-head-1",
+    "public-security-65/modeled-head-1",
+    "public-security-66/modeled-head-1",
+    "public-security-67/modeled-head-1",
+    "public-security-68/modeled-head-1",
+    "public-security-69/modeled-head-1",
+    "public-security-7/modeled-head-1",
+    "public-security-70/modeled-head-1",
+    "public-security-71/modeled-head-1",
+    "public-security-72/modeled-head-1",
+    "public-security-73/modeled-head-1",
+    "public-security-74/modeled-head-1",
+    "public-security-75/modeled-head-1",
+    "public-security-76/modeled-head-1",
+    "public-security-77/modeled-head-1",
+    "public-security-78/modeled-head-1",
+    "public-security-79/modeled-head-1",
+    "public-security-8/modeled-head-1",
+    "public-security-80/modeled-head-1",
+    "public-security-81/modeled-head-1",
+    "public-security-82/modeled-head-1",
+    "public-security-83/modeled-head-1",
+    "public-security-84/modeled-head-1",
+    "public-security-85/modeled-head-1",
+    "public-security-86/modeled-head-1",
+    "public-security-87/modeled-head-1",
+    "public-security-88/modeled-head-1",
+    "public-security-89/modeled-head-1",
+    "public-security-9/modeled-head-1",
+    "public-security-90/modeled-head-1",
+    "public-security-91/modeled-head-1",
+    "public-security-92/modeled-head-1",
+    "public-security-93/modeled-head-1",
+    "public-security-94/modeled-head-1",
+    "public-security-95/modeled-head-1",
+    "public-security-96/modeled-head-1",
+    "public-security-97/modeled-head-1",
+    "public-security-98/modeled-head-1",
+    "public-security-99/modeled-head-1",
+    "streetview-H-NEW-LIGHT-ROBIN-0247/modeled-head-1",
+    "streetview-KR-BREAD-STREETLIGHT-001/modeled-head-1",
+    "streetview-KR-BREAD-STREETLIGHT-001/modeled-head-2",
+    "streetview-SEO-POLE-M01/modeled-head-1"
+  ],
+  "watercourseDisplay": {
+    "source": "OpenStreetMap named watercourse centerlines",
+    "records": 5,
+    "lengthM": 5114.877017506596,
+    "widthWaterLevelAndFlowVerified": false,
+    "limits": [
+      "Mapped OSM course only; width/banks/water strip are illustrative and not photographically verified along the full course.",
+      "Skins follow unchanged filtered30m DSM; no surveyed water level, channel depth, hydraulic flow or excavation.",
+      "Road/building/crop display surfaces take priority; road gaps are not proof that the watercourse physically stops."
+    ]
+  },
+  "photoReferencedRecesses": [
+    {
+      "officialIdCandidate": "2012225815653452727000000000",
+      "edge": [
+        5,
+        6
+      ],
+      "u0": 0.08,
+      "u1": 0.92,
+      "height_m": 3.2,
+      "depth_m": 2.2,
+      "mode": "recess",
+      "basis": "Visible open entry candidate; width/height/depth illustrative from photographs and A16 proportions. Shallow recess only, not verified garage/back or through route.",
+      "fieldMeasured": false
+    },
+    {
+      "officialIdCandidate": "2014225741323452549600000000",
+      "edge": [
+        0,
+        1
+      ],
+      "u0": 0.06,
+      "u1": 0.94,
+      "height_m": 2.8,
+      "depth_m": 2.2,
+      "mode": "recess",
+      "columns_u": [
+        0.34,
+        0.67
+      ],
+      "basis": "Visible piloti frontage; recess depth/height and column section/locations are illustrative photo proportions. Rear extent and through-access unverified.",
+      "fieldMeasured": false
+    },
+    {
+      "officialIdCandidate": "2013225906943453870500000000",
+      "edge": [
+        8,
+        0
+      ],
+      "u0": 0.035,
+      "u1": 0.965,
+      "height_m": 2.8,
+      "depth_m": 2.2,
+      "mode": "recess",
+      "solid_spans": [
+        {
+          "u0": 0.35,
+          "u1": 0.69
+        }
+      ],
+      "ray_check_u": [
+        0.2,
+        0.83
+      ],
+      "basis": "Two visible parking bays separated by entrance core; modeled as a bounded recess with central solid span. Width,2.8mheight,2.2mdepth and hidden extent are photo-proportional assumptions, not field dimensions or a through route.",
+      "fieldMeasured": false
+    },
+    {
+      "officialIdCandidate": "2012225374953451664800000000",
+      "edge": [
+        5,
+        6
+      ],
+      "u0": 0.06,
+      "u1": 0.94,
+      "height_m": 2.65,
+      "depth_m": 2.0,
+      "mode": "recess",
+      "columns_u": [
+        0.64
+      ],
+      "basis": "Visible street-front piloti/parking opening;2.65mheight,2.0mdepth, width fractions and column dimensions are illustrative photo proportions. Bounded back wall retained; no full garage or through-access claim.",
+      "fieldMeasured": false
+    },
+    {
+      "officialIdCandidate": "2012225374953451664800000000",
+      "edge": [
+        7,
+        8
+      ],
+      "u0": 0.06,
+      "u1": 0.94,
+      "height_m": 2.65,
+      "depth_m": 2.0,
+      "mode": "recess",
+      "columns_u": [],
+      "basis": "Visible street-front piloti/parking opening;2.65mheight,2.0mdepth, width fractions and column dimensions are illustrative photo proportions. Bounded back wall retained; no full garage or through-access claim.",
+      "fieldMeasured": false
+    }
+  ],
+  "photoRoofProxies": [
+    {
+      "buildingId": "1988225699083465484300000000",
+      "kind": "photo_proportional_parabolic_barrel_with_low_entry_and_triangular_skylight",
+      "source_round": "B19",
+      "origin": [
+        75.76654542027973,
+        592.8793607034604
+      ],
+      "across": [
+        -0.772626644477795,
+        0.6348606683698266
+      ],
+      "inward": [
+        -0.6348606683698266,
+        -0.772626644477795
+      ],
+      "barrel_width_m": 23.659687469424142,
+      "max_height_m": 8.8,
+      "eave_height_m": 5.0,
+      "entry_depth_m": 4.5,
+      "entry_height_m": 4.2,
+      "skylight": {
+        "center_u_m": 11.829843734712071,
+        "half_width_m": 3.9,
+        "base_height_m": 4.2,
+        "peak_height_m": 7.5,
+        "depth0_m": 1.0,
+        "depth1_m": 5.5
+      },
+      "fieldMeasured": false,
+      "shapeObservedInPhotos": true,
+      "dimensionsAndRearExtentAssumed": true,
+      "glassTransmissionModeled": false,
+      "basis": "Visible low brick entry, triangular glazed roof and curved main roof in two2025-04NAVER views. Original footprint and source8.8mmaximum retained;5.0meaves,4.2mentry,4.5msetback, skylight dimensions and parabolic/hidden rear completion are photo-proportional assumptions, not metric rectification or measurements. Opaque union is used for numerical occlusion.",
+      "source_receipt": "data/raw/aside/overnight/reality-alignment-20261031/batch19/receipt.json",
+      "photos": [
+        "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-206/originals/naver-oMA-gym-front.png",
+        "data/raw/aside/overnight/reality-alignment-20261031/batch19/public-security-206/originals/naver-zzv-gym-side.png"
+      ]
+    }
+  ],
+  "displayBaseCorrections": {
+    "2013225906943453870500000000": {
+      "offset_m": 0.6,
+      "basis": "Photo entry/curb relation; +0.60m display alignment to existing filtered DSM frontage, absolute grade unmeasured"
+    }
+  },
+  "regionScopeChanges": {
+    "seochang": {
+      "previous": {
+        "center": [
+          244.2200646236306,
+          -843.4111752656172
+        ],
+        "size": [
+          395,
+          390
+        ]
+      },
+      "current": {
+        "center": [
+          294.2200646236306,
+          -843.4111752656172
+        ],
+        "size": [
+          495,
+          390
+        ]
+      },
+      "eastExtensionM": 100,
+      "allOldLightControlsAndSamplesMustRemain": true,
+      "wholeFiveAreaExtentUnchanged": true
+    },
+    "nongshim": {
+      "previous": {
+        "center": [
+          -174.9509614019771,
+          -586.0421322969487
+        ],
+        "size": [
+          320,
+          260
+        ]
+      },
+      "current": {
+        "center": [
+          -174.9509614019771,
+          -661.0421322969487
+        ],
+        "size": [
+          320,
+          410
+        ]
+      },
+      "southExtensionM": 150,
+      "allOldLightControlsAndSamplesMustRemain": true,
+      "wholeFiveAreaExtentUnchanged": true
+    },
+    "hongik": {
+      "previous": {
+        "center": [
+          -115.65265506619471,
+          548.8146737165516
+        ],
+        "size": [
+          320,
+          660
+        ]
+      },
+      "current": {
+        "center": [
+          -15.652655066194711,
+          648.8146737165516
+        ],
+        "size": [
+          520,
+          860
+        ]
+      },
+      "eastExtensionM": 200,
+      "northExtensionM": 200,
+      "allOldLightControlsAndSamplesMustRemain": true,
+      "wholeFiveAreaExtentUnchanged": true,
+      "newPhysicalFacilitiesAdded": false
+    }
+  },
+  "surfaceDetail": {
+    "file": "surface-recipes.json",
+    "sourceSha256": "af588f03fb888a6779c0e7a96dc80f02a19a4c30152f27b5c2aa58d5bd57e666",
+    "recipeCount": 123,
+    "fieldMeasured": false,
+    "individualPatternObserved": false,
+    "numericLightingChanged": false
+  },
+  "materialRevision": "db4c6cb478a3f52a560e",
+  "analyticalSourceBlend": "output/reality_alignment_20261101/batch37-integration/jochiwon_batch37_source_position.blend",
+  "analyticalSourceSha256": "28b35a4ec8d53a7fe8230b5dcf4d6dbedb87ec987dcaa456bdfcc541c103963f",
+  "pavedSurfaceDisplay": {
+    "source": "OSM industrial/depot1412505009 + B29photo material category",
+    "derivedDisplayAreaM2": 877.1800078128051,
+    "sourceBoundaryNotSurveyedPavementEdge": true,
+    "terrainFromUnchanged30mDSM": true,
+    "albedoRoughnessGradeFenceAndAccessUnverified": true,
+    "numericPavingObstacleAdded": false
+  },
+  "sourceReviewedGroundDisplay": {
+    "bareEarthAreaM2": 50.592150677997125,
+    "basis": "B32April2025observed ground category, source-position-only bounded display patch; actual yard edges/grade/albedo/access not surveyed",
+    "numericObstacleAdded": false
+  },
+  "parkingSourceDisplay": {
+    "sourceOsmWay": "1559296626",
+    "derivedDisplayAreaM2": 781.95018597698,
+    "paintDisplayAreaM2": 33.30747205573566,
+    "temporalConflict": "OSMparking mapping update2026-09-16 and aerial dateunknown versus April2025street earth/grass. Parking display is imagery-source condition, not verified present land use, surveyed edge or access right. Underlying official FarmMap remains preserved, not reclassified.",
+    "originalFarmMapClassesPreserved": true,
+    "underlyingFarmMapOverlap": [
+      {
+        "fieldId": "361102503400277",
+        "class": "밭",
+        "areaM2": 71.90282639975453
+      },
+      {
+        "fieldId": "361102503400278",
+        "class": "밭",
+        "areaM2": 710.0473595772255
+      }
+    ],
+    "fieldBoundaryHeightPaintAlbedoAndAccessUnverified": true,
+    "numericObstacleAdded": false,
+    "sourcePinCorrection": "output/reality_alignment_20261101/batch35-roof/registration-correction.json",
+    "removedUnsubstantiatedExtrapolatedPatchM2": 26.414106296241584
+  },
+  "mapRegistrationCorrection": {
+    "report": "output/reality_alignment_20261101/batch35-roof/registration-correction.json",
+    "visiblePinDetectionFixed": true,
+    "priorEmptyMaskRejected": true,
+    "oldSourceRecordsAndPhysicalCoordinateAssumptionsPreserved": true,
+    "fieldAccuracyVerified": false
+  },
+  "sourcePositionReviewB37": {
+    "sourceId": "1958225950273451989600000000",
+    "sourceAreaM2": 31.367,
+    "oldDisplayHeightAssumptionM": 4.2,
+    "conditionalPositionHold": true,
+    "currentPhysicalAbsenceConfirmed": false,
+    "physicalLightIdConfirmed": false,
+    "publicLightCoordinatesAndControlsUnchanged": true,
+    "registrationEvidence": "output/reality_alignment_20261101/batch37-source-check/map-registration.json"
+  },
+  "displayOnlySourceUpdate": {
+    "nativeInvariantProof": "output/reality_alignment_20261101/batch43-integration/native-validation.json",
+    "bodyTerrainRoadsAndLampTransformsUnchanged": true,
+    "newPartialWallProfiles": 3,
+    "preservedSourceBodyHeightsM": [
+      3.1,
+      7.5
+    ],
+    "roofColourOnly": true,
+    "small7mSourceBodyHeld": true,
+    "sourcePhysicalIdentityHeld": true
+  },
+  "analysisDomainChange": {
+    "region": "hongik",
+    "reason": "Extend detailed existing-source view200m east/north; obstacle geometry unchanged. Keep all old samples/controls; new mean is different sampling domain, not a measured lighting improvement."
+  },
+  "farmlandMaterialPolicy": "Preserve source FarmMap soil diffuse swatches when flattening procedural shaders; no measured albedo or numerical-lighting change.",
+  "overviewDetail": {
+    "displayRevision": "37b64842ed8f9064b4a3",
+    "sourceReferencedFrontageObjects": 121,
+    "sourceReferencedBuildingIds": [
+      "0000225258833460709800000000",
+      "0000225655103462873400000000",
+      "1985225696783459709400000000",
+      "1985225708783459712100000000",
+      "1988225699083465484300000000",
+      "1992225936733451393200000000",
+      "1994225958473459156300000000",
+      "1995225550463470113800000000",
+      "1995225576913462700900000000",
+      "1995225796513469256800000000",
+      "1995225800743459442000000000",
+      "1996225409133451323300000000",
+      "1996225635503471907800000000",
+      "1996225641333472244000000000",
+      "1996225929173453979900000000",
+      "1996225940743450276100000000",
+      "1996225945193449920100000000",
+      "1997225641233461461300000000",
+      "1997225771363459716600000000",
+      "1998225500233451943600000000",
+      "1998225586753462582200000000",
+      "1998225622193461898700000000",
+      "1999225502403464269000000000",
+      "2000225947633453756900000000",
+      "2001225409543451189200000000",
+      "2001225475713451501000000000",
+      "2001225475853451305800000000",
+      "2002225335963453063400000000",
+      "2002225399393451805500000000",
+      "2002225441513451275200000000",
+      "2002225778323450587700000000",
+      "2002225897473452361500000000",
+      "2003226044733453617400000000",
+      "2003226182813451738200000000",
+      "2003226185913452493500000000",
+      "2005225475733453620800000000",
+      "2005225509263464106100000000",
+      "2005226142223451859100000000",
+      "2005226177293452153600000000",
+      "2006225914673459601700000000",
+      "2006226005353450141000000000",
+      "2007225960813449840200000000",
+      "2008225840913453184100000000",
+      "2009225772373452649200000000",
+      "2009226027363450472100000000",
+      "2009226057883450102300000000",
+      "2011225849033458932900000000",
+      "2011226050743450754700000000",
+      "2012225374953451664800000000",
+      "2012225494813462725900000000",
+      "2012225638513462158900000000",
+      "2012225815653452727000000000",
+      "2012225838623450372500000000",
+      "2012225937213459919500000000",
+      "2012225953043460123800000000",
+      "2012225958943459574300000000",
+      "2012225968143459732600000000",
+      "2012225979863459553300000000",
+      "2012226192623452185400000000",
+      "2013225388573453252500000000",
+      "2013225597003461329000000000",
+      "2013225792353450115100000000",
+      "2013225906943453870500000000",
+      "2013225927173459789200000000",
+      "2013226104883451716700000000",
+      "2013226105333451564600000000",
+      "2014225706383460338000000000",
+      "2014225741323452549600000000",
+      "2014225818053452422700000000",
+      "2014225827423459436400000000",
+      "2014226022043452629700000000",
+      "2014226164123452450900000000",
+      "2015225512823462903500000000",
+      "2015225522313463492700000000"
+    ],
+    "sourceDetailObjects": 383,
+    "genericUnobservedFacadeMeshesIncluded": false,
+    "photographicTexturesUsed": false,
+    "fieldMeasuredDimensions": false,
+    "canonicalBuildingIdentitiesNewlyVerified": false,
+    "numericLightingChanged": false
+  },
+  "displayOnlyObservedBuildings": [
+    {
+      "id": "photo-candidate-seochang-east-gable-B36",
+      "label": "서창 주차장 동쪽 박공지붕 사진 후보",
+      "officialId": null,
+      "sourceHeightM": null,
+      "displayOnly": true,
+      "includedInNumericOcclusion": false,
+      "imageRoofEaveReferenceAreaM2": 282.2323315966097,
+      "modelEaveHeightM": 7.2,
+      "modelRidgeHeightM": 9.5,
+      "heightBasis": "unrectified_photo_proportion_display_assumption_not_metric_measurement",
+      "photoMonth": "2025-04",
+      "satelliteDateUnknown": true,
+      "modelPositionAndWallBoundarySurveyed": false,
+      "points": [
+        [
+          139.63030985161512,
+          -984.9092355766135
+        ],
+        [
+          162.8050432691016,
+          -982.4796922765684
+        ],
+        [
+          164.79924309519305,
+          -994.634896276289
+        ],
+        [
+          142.04349172284614,
+          -996.8841508901658
+        ]
+      ],
+      "unmodeledObservedFeatures": [
+        "adjoining low flat-roof wing",
+        "exterior stair"
+      ]
+    }
+  ],
+  "photoAppearanceHolds": [
+    {
+      "sourceId": "0000225254863460699700000000",
+      "label": "신안리542 작은 구조 후보(6.851㎡)",
+      "displayHeightM": 3,
+      "sourceHeightM": null,
+      "heightFieldMeasured": false,
+      "sourceIdentityConfirmed": false,
+      "note": "사진의 낮은 격자 구조와 원본 도형의 정확한 대응·높이는 미확인입니다. 추가 시야도 가려져 높이·원본 형상을 바꾸지 않았습니다. 이 표시를 실측 높이나 현재 현황으로 해석하지 않습니다."
+    },
+    {
+      "sourceId": "0000225258833460709800000000",
+      "label": "신안리542 유리 구조 후보(15.071㎡)",
+      "displayHeightM": 3,
+      "sourceHeightM": null,
+      "heightFieldMeasured": false,
+      "sourceIdentityConfirmed": false,
+      "note": "2025-04 사진의 보이는 유리벽·프레임 일부를 참고했습니다. 프레임 간격·색·정밀 벽 대응은 가정이며 실제 높이·용도·법적 ID·미관측 면은 보류입니다. 수치 분석은 기존 불투명 매스를 사용하며 유리 투과·지하 개구부는 계산하지 않습니다."
+    },
+    {
+      "sourceId": "1985225692233459628300000000",
+      "label": "신안리394-15 작은 도형 후보(7.256㎡)",
+      "displayHeightM": 3,
+      "sourceHeightM": null,
+      "heightFieldMeasured": false,
+      "sourceIdentityConfirmed": false,
+      "note": "담장·포장·지붕과의 정확한 대응은 미확인입니다. 18독립영상패치/원본SHP를 대조했지만 부재·철거·실제 도로충돌을 확정하지 않고 원본 도형을 유지했습니다."
+    },
+    {
+      "sourceId": "1985225696783459709400000000",
+      "label": "신안리394-15 단층 주택 후보(131.999㎡)",
+      "displayHeightM": 3.1,
+      "sourceHeightM": null,
+      "heightFieldMeasured": false,
+      "sourceIdentityConfirmed": false,
+      "note": "원본1층은 보존하며 3.1m는 층수에 따른 기존 높이 가정입니다. 회색 외벽·창·녹색 지붕색은 사진 참고이며 지붕의 실제 경사·높이·정밀 벽경계·미관측 면은 보류입니다."
+    },
+    {
+      "sourceId": "1985225708783459712100000000",
+      "label": "신안리394-16 벽돌 주택 후보(154.753㎡)",
+      "displayHeightM": 7.5,
+      "sourceHeightM": 7.5,
+      "heightFieldMeasured": false,
+      "sourceIdentityConfirmed": false,
+      "note": "원본A16=7.5m·2층을 보존했습니다. 벽돌·흰띠·보이는 창 일부와 지붕색만 참고했으며 실제 법적ID·벽경계·지붕 경사·프레임 치수·반사율은 미확인입니다. 현장 높이를 새로 측정한 것이 아닙니다."
+    }
+  ]
+}

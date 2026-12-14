@@ -1,0 +1,501 @@
+[
+  {
+    "osm_id": "777290421",
+    "osm_name": "스타캐슬",
+    "osm_height_m": 14.4,
+    "official_id": "2008226012003450419400000000",
+    "official_height_m": 14.4,
+    "footprint_iou": 0.7052,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290422",
+    "osm_name": "세종빌1",
+    "osm_height_m": 12.35,
+    "official_id": "2015225991233450492100000000",
+    "official_height_m": 12.35,
+    "footprint_iou": 0.7195,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290423",
+    "osm_name": "세종빌2",
+    "osm_height_m": 10.15,
+    "official_id": "2015225996863450332100000000",
+    "official_height_m": 10.15,
+    "footprint_iou": 0.8942,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290424",
+    "osm_name": "영웅홈피스텔",
+    "osm_height_m": 12.55,
+    "official_id": "2009226027363450472100000000",
+    "official_height_m": 12.55,
+    "footprint_iou": 0.6354,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290425",
+    "osm_name": "",
+    "osm_height_m": 10.3,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.4045,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777290426",
+    "osm_name": "성현빌",
+    "osm_height_m": 12.0,
+    "official_id": "2013226036933450256500000000",
+    "official_height_m": 12.0,
+    "footprint_iou": 0.6253,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290427",
+    "osm_name": "",
+    "osm_height_m": 12.4,
+    "official_id": "2011226020983450195400000000",
+    "official_height_m": 12.4,
+    "footprint_iou": 0.6039,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290428",
+    "osm_name": "",
+    "osm_height_m": 14.7,
+    "official_id": "2006226005353450141000000000",
+    "official_height_m": 14.7,
+    "footprint_iou": 0.8216,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290429",
+    "osm_name": "피렌체",
+    "osm_height_m": null,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.1035,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777290430",
+    "osm_name": "서초빌딩",
+    "osm_height_m": 11.1,
+    "official_id": "2008226006523450585000000000",
+    "official_height_m": 11.1,
+    "footprint_iou": 0.6433,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290431",
+    "osm_name": "미니빌딩",
+    "osm_height_m": 11.1,
+    "official_id": "2008226020603450640400000000",
+    "official_height_m": 11.1,
+    "footprint_iou": 0.5159,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290432",
+    "osm_name": "",
+    "osm_height_m": 11.1,
+    "official_id": "2008226034243450693100000000",
+    "official_height_m": 11.1,
+    "footprint_iou": 0.5501,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290433",
+    "osm_name": "영웅하우스",
+    "osm_height_m": 13.15,
+    "official_id": "2011226050743450754700000000",
+    "official_height_m": 13.15,
+    "footprint_iou": 0.5594,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290434",
+    "osm_name": "세영오피스텔",
+    "osm_height_m": 20.88,
+    "official_id": "2007225989063450715100000000",
+    "official_height_m": 20.88,
+    "footprint_iou": 0.6891,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777290435",
+    "osm_name": "세영빌딩",
+    "osm_height_m": 23.26,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.4771,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777290436",
+    "osm_name": "홈인레지던스",
+    "osm_height_m": 15.7,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.4779,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777290437",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.001,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777290438",
+    "osm_name": "크로바하우스",
+    "osm_height_m": null,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.0009,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777470409",
+    "osm_name": "조치원성결교회",
+    "osm_height_m": null,
+    "official_id": "2006226154813451505100000000",
+    "official_height_m": 16.5,
+    "footprint_iou": 0.7801,
+    "status": "spatial_match"
+  },
+  {
+    "osm_id": "777731450",
+    "osm_name": "강원빌",
+    "osm_height_m": null,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.4394,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777731451",
+    "osm_name": "",
+    "osm_height_m": 4.7,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.4204,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777731452",
+    "osm_name": "",
+    "osm_height_m": 5.2,
+    "official_id": "2012226058743450312300000000",
+    "official_height_m": 5.2,
+    "footprint_iou": 0.7281,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777731453",
+    "osm_name": "코너그레이",
+    "osm_height_m": 12.95,
+    "official_id": "2012226053423450577100000000",
+    "official_height_m": 12.95,
+    "footprint_iou": 0.7,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777731454",
+    "osm_name": "쿡노래연습장",
+    "osm_height_m": 5.7,
+    "official_id": "2010226094953450806600000000",
+    "official_height_m": 5.7,
+    "footprint_iou": 0.7423,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777731455",
+    "osm_name": "쌍용자동차 조치원서비스센터",
+    "osm_height_m": 6.1,
+    "official_id": "2007226040773451141700000000",
+    "official_height_m": 6.1,
+    "footprint_iou": 0.829,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777731456",
+    "osm_name": "드림하우스",
+    "osm_height_m": 11.65,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.4386,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777731457",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777731458",
+    "osm_name": "하늘아래우리집",
+    "osm_height_m": null,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.0111,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777731459",
+    "osm_name": "홈인A",
+    "osm_height_m": 12.03,
+    "official_id": "2011226109733451284200000000",
+    "official_height_m": 12.025,
+    "footprint_iou": 0.5542,
+    "status": "spatial_match",
+    "height_difference_m": -0.005
+  },
+  {
+    "osm_id": "777731460",
+    "osm_name": "홈인B",
+    "osm_height_m": 12.1,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.4819,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777731461",
+    "osm_name": "파란채",
+    "osm_height_m": 11.9,
+    "official_id": "2013226105333451564600000000",
+    "official_height_m": 11.9,
+    "footprint_iou": 0.54,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777731462",
+    "osm_name": "예쁜어린이집",
+    "osm_height_m": 13.45,
+    "official_id": "2013226104883451716700000000",
+    "official_height_m": 13.45,
+    "footprint_iou": 0.5516,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "777731492",
+    "osm_name": "럭스빌",
+    "osm_height_m": null,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.0441,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777731493",
+    "osm_name": "",
+    "osm_height_m": 14.0,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.3199,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777731494",
+    "osm_name": "",
+    "osm_height_m": 14.0,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.2222,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "777731497",
+    "osm_name": "은행나무집",
+    "osm_height_m": 13.5,
+    "official_id": "2011226086163450199700000000",
+    "official_height_m": 13.5,
+    "footprint_iou": 0.7821,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "1152878666",
+    "osm_name": "유림빌라",
+    "osm_height_m": 8.3,
+    "official_id": "1996225945193449920100000000",
+    "official_height_m": 8.3,
+    "footprint_iou": 0.6761,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "1152878667",
+    "osm_name": "브레드마마",
+    "osm_height_m": null,
+    "official_id": "2009226057883450102300000000",
+    "official_height_m": 13.9,
+    "footprint_iou": 0.667,
+    "status": "spatial_match"
+  },
+  {
+    "osm_id": "1152878668",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "2008226141753450586800000000",
+    "official_height_m": 4.4,
+    "footprint_iou": 0.5721,
+    "status": "spatial_match"
+  },
+  {
+    "osm_id": "1152878669",
+    "osm_name": "킹덤빌딩",
+    "osm_height_m": 12.1,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.0006,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "1342413701",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "1342413710",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "0000225965523450616000000000",
+    "official_height_m": null,
+    "footprint_iou": 0.8488,
+    "status": "spatial_match"
+  },
+  {
+    "osm_id": "1342413711",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "1983225953883450563700000000",
+    "official_height_m": null,
+    "footprint_iou": 0.6347,
+    "status": "spatial_match"
+  },
+  {
+    "osm_id": "1342413712",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "1986225951663450460800000000",
+    "official_height_m": null,
+    "footprint_iou": 0.66,
+    "status": "spatial_match"
+  },
+  {
+    "osm_id": "1342413713",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "0000225966623450504900000000",
+    "official_height_m": null,
+    "footprint_iou": 0.5651,
+    "status": "spatial_match"
+  },
+  {
+    "osm_id": "1342413714",
+    "osm_name": "",
+    "osm_height_m": 7.98,
+    "official_id": "1996225968493450362800000000",
+    "official_height_m": 7.98,
+    "footprint_iou": 0.7252,
+    "status": "spatial_match",
+    "height_difference_m": 0.0
+  },
+  {
+    "osm_id": "1342413715",
+    "osm_name": "서정원룸",
+    "osm_height_m": null,
+    "official_id": "1996225940743450276100000000",
+    "official_height_m": 11.2,
+    "footprint_iou": 0.6224,
+    "status": "spatial_match"
+  },
+  {
+    "osm_id": "1420199295",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.0006,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "1558520542",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "1991225932083451706700000000",
+    "official_height_m": 12.3,
+    "footprint_iou": 0.7938,
+    "status": "spatial_match"
+  },
+  {
+    "osm_id": "1558520545",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "",
+    "official_height_m": null,
+    "footprint_iou": 0.437,
+    "status": "unmatched"
+  },
+  {
+    "osm_id": "1558520550",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "1991225927653451518600000000",
+    "official_height_m": 12.3,
+    "footprint_iou": 0.7701,
+    "status": "spatial_match"
+  },
+  {
+    "osm_id": "1558520551",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "1992225936733451393200000000",
+    "official_height_m": 7.9,
+    "footprint_iou": 0.8116,
+    "status": "spatial_match"
+  },
+  {
+    "osm_id": "1559296553",
+    "osm_name": "",
+    "osm_height_m": null,
+    "official_id": "2002225914643451179600000000",
+    "official_height_m": 10.8,
+    "footprint_iou": 0.8124,
+    "status": "spatial_match"
+  }
+]

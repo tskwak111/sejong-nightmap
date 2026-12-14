@@ -1,0 +1,2292 @@
+[
+  {
+    "id": "H-NEW-SINAN251-0658-v1",
+    "status": "candidate_with_manual_matching_review",
+    "name": "세종 조치원읍 신안새동네길 25-1",
+    "address": "세종 조치원읍 신안새동네길 25-1",
+    "parcel": "신안리 389",
+    "official_building_id": null,
+    "official_building_id_candidate": "1994225958473459156300000000",
+    "official_building_id_A19": "24511",
+    "official_building_id_candidate_A19": "24511",
+    "source_declared_status": "pending_independent_review_latest_dedup",
+    "source_declared_status_key": "sinan251_mapping_0658_v1.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": null,
+    "official_floor_count": 2,
+    "official_height_m": 7.6,
+    "official_height_source_value": 7.6,
+    "identity_basis": "지도 신안새동네길25-1 신안389 세종캠퍼스공인중개사 핀 개별 윤곽과 큰 GIS Polygon 139㎡ 남서면 수동 정합. 같은 지번 작은 무속성 A1 1994225958803459221900000000 별도 도형, 회색 이웃 제외. 붉은 주황 본체 노란 세종캠퍼스공인중개사 간판과 파란 25-1판, 아리랑PC가 같은 벽. 차량이 하단 가림, 오른쪽 큰 회색 건물 별동. 옥상면·후면·주거문 미관측.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "남서측 중개사 간판·25-1판 상가 관측벽만. 주거문·사진 총층수·옥상면·후면·가린 모서리 미확정.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 202.1233003047796,
+    "front_normal_deg": 202.1233003047796,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "큰 GIS 3→4 실제 외곽변 위도 cos 보정 좌측 법선, 사진·지도 수동 정합. 남서측 중개사 간판·25-1판 상가 관측벽만. 주거문·사진 총층수·옥상면·후면·가린 모서리 미확정.",
+    "source_previous_normal_candidate_deg": 202.12,
+    "selected_edge_coordinates": [
+      [
+        127.29102003218075,
+        36.61397869726004
+      ],
+      [
+        127.29089009981512,
+        36.61402109568649
+      ]
+    ],
+    "unselected_source_gis_features": [
+      {
+        "A1": "1994225958803459221900000000",
+        "A19": "",
+        "A25": null,
+        "photo_match_status": "not_linked_to_this_observation"
+      }
+    ],
+    "computed_edge_bearing_deg": 292.12330030477955,
+    "computed_outward_normal_deg": 202.1233003047796,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "붉은 주황 본체 노란 세종캠퍼스공인중개사 간판과 파란 25-1판, 아리랑PC가 같은 벽. 차량이 하단 가림, 오른쪽 큰 회색 건물 별동. 옥상면·후면·주거문 미관측.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "sinan251_view_0657.png",
+    "image_files": [
+      "sinan251_view_0657.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T21:57:13.845Z",
+    "pano_url": "https://map.naver.com/p/entry/place/32873120?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280656%26locale%3Dko%26svcName%3Dmap_pcv5&p=D0oWqPhlCCb7Tik9Fo8wOg,78,9.69,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "sinan251_view_0657.png",
+        "capture_time": "2026-10-27T21:57:13.845Z",
+        "pano_url": "https://map.naver.com/p/entry/place/32873120?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280656%26locale%3Dko%26svcName%3Dmap_pcv5&p=D0oWqPhlCCb7Tik9Fo8wOg,78,9.69,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "sinan251_map_0658.png",
+        "capture_time": null,
+        "pano_url": null,
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "sinan251_map_0658.png",
+    "geometry_evidence": "sinan251_gis_0657.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_quFMggKNp7LLH4td/artifacts/sinan251_mapping_0658_v1.jsonl",
+    "independent_review_file": "review-agent251.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "pending_independent_review_latest_dedup",
+      "source_declared_status_key": "sinan251_mapping_0658_v1.jsonl.status",
+      "source_facade_status": "pending_independent_review_latest_dedup",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "pending_independent_review_latest_dedup"
+        },
+        "source_facade_metadata": {
+          "status": "pending_independent_review_latest_dedup"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "남서측 중개사 간판·25-1판 상가 관측벽만. 주거문·사진 총층수·옥상면·후면·가린 모서리 미확정.",
+      "source_review_file": "review-agent251.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/hongik-agent251-0658/review-agent251.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "1994225958473459156300000000",
+      "candidate_A19": "24511",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.29102003218075,
+          36.61397869726004
+        ],
+        [
+          127.29089009981512,
+          36.61402109568649
+        ]
+      ],
+      "outward_normal_deg": 202.1233003047796,
+      "adopted_normal_deg": 202.1233003047796,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/hongik-agent251-0658/sinan251_view_0657.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "sinan251_view_0657.png",
+          "capture_time": "2026-10-27T21:57:13.845Z",
+          "pano_url": "https://map.naver.com/p/entry/place/32873120?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280656%26locale%3Dko%26svcName%3Dmap_pcv5&p=D0oWqPhlCCb7Tik9Fo8wOg,78,9.69,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "sinan251_map_0658.png",
+          "capture_time": null,
+          "pano_url": null,
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/hongik-agent251-0658/sinan251_mapping_0658_v1.jsonl",
+        "identified/hongik-agent251-0658/sinan251_observe_0657.txt",
+        "identified/hongik-agent251-0658/sinan251_view_0657.png",
+        "identified/hongik-agent251-0658/sinan251_map_0658.png",
+        "identified/hongik-agent251-0658/sinan251_gis_0657.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/hongik-agent251-0658/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/2d3b11da2758372d4bae22dedecad32aa2384f6015167f3b74b7c2b3ad62da7c.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "D0oWqPhlCCb7Tik9Fo8wOg",
+    "model_edge": [
+      4,
+      5
+    ],
+    "model_edge_error_m": 9.89530235528946e-10,
+    "model_width_m": 12.539924065891396,
+    "model_height_m": 7.6,
+    "model_levels": 2
+  },
+  {
+    "id": "H-NEW-SINAN31-0648-v1",
+    "status": "candidate_with_manual_matching_review",
+    "name": "세종 조치원읍 신안새동네길 31",
+    "address": "세종 조치원읍 신안새동네길 31",
+    "parcel": "신안리 391-1",
+    "official_building_id": null,
+    "official_building_id_candidate": "2006225914673459601700000000",
+    "official_building_id_A19": "18662",
+    "official_building_id_candidate_A19": "18662",
+    "source_declared_status": "pending_independent_review_and_latest_dedup",
+    "source_declared_status_key": "sinan31_mapping_0648_v1.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": null,
+    "official_floor_count": 4,
+    "official_height_m": 13.3,
+    "official_height_source_value": 13.3,
+    "identity_basis": "지도 선택 31 신안391-1에 은하수빌라와 GS25 함께 표시, 30 포인세티아는 도로 건너 별도. GS25 매장 정면은 사진에서 포인세티아와 마주하는 긴 도로측 면으로, 코너의 우측 출입벽과 구별. 단일 GIS Polygon 북동 15→0 긴 변에 수동 정합; A25 공란. GS25 매장과 위 회색 패널·갈색 띠가 같은 본체, 코너 글자 하·수만 보임. 전체 은하수 이름·31 번호 미판독. 오른쪽 유리문 기능 미확인, 옥상면·후면·전체 모서리 미관측.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "포인세티아와 마주하는 GS25 매장 북동측 벽만. 코너 옆 출입문 벽·주거문·사진 총층수·옥상면·후면·모서리 미확정.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 31.89408216288797,
+    "front_normal_deg": 31.89408216288797,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "GIS 15→0 폐합 실제 경계변 위도 cos 보정 좌측 외향법선, GS25 면 사진·지도 수동 대응; 교차로 옆 수직 측벽 미포함. 포인세티아와 마주하는 GS25 매장 북동측 벽만. 코너 옆 출입문 벽·주거문·사진 총층수·옥상면·후면·모서리 미확정.",
+    "source_previous_normal_candidate_deg": 31.89,
+    "selected_edge_coordinates": [
+      [
+        127.29043960186978,
+        36.61453404931623
+      ],
+      [
+        127.29059654160173,
+        36.61445565777125
+      ]
+    ],
+    "unselected_source_gis_features": [],
+    "computed_edge_bearing_deg": 121.89408216288797,
+    "computed_outward_normal_deg": 31.89408216288797,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "GS25 매장과 위 회색 패널·갈색 띠가 같은 본체, 코너 글자 하·수만 보임. 전체 은하수 이름·31 번호 미판독. 오른쪽 유리문 기능 미확인, 옥상면·후면·전체 모서리 미관측.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "sinan31_view2_0647.png",
+    "image_files": [
+      "sinan31_view2_0647.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T21:47:10.406Z",
+    "pano_url": "https://map.naver.com/p/entry/place/17731294?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280646%26locale%3Dko%26svcName%3Dmap_pcv5&p=x74CSD972WDlZTnHMFID_g,66,10,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "sinan31_view2_0647.png",
+        "capture_time": "2026-10-27T21:47:10.406Z",
+        "pano_url": "https://map.naver.com/p/entry/place/17731294?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280646%26locale%3Dko%26svcName%3Dmap_pcv5&p=x74CSD972WDlZTnHMFID_g,66,10,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "sinan31_map_0646.png",
+        "capture_time": null,
+        "pano_url": null,
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "sinan31_map_0646.png",
+    "geometry_evidence": "sinan31_gis_0647.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_quFMggKNp7LLH4td/artifacts/sinan31_mapping_0648_v1.jsonl",
+    "independent_review_file": "review-eunhasu31.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "pending_independent_review_and_latest_dedup",
+      "source_declared_status_key": "sinan31_mapping_0648_v1.jsonl.status",
+      "source_facade_status": "pending_independent_review_and_latest_dedup",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "pending_independent_review_and_latest_dedup"
+        },
+        "source_facade_metadata": {
+          "status": "pending_independent_review_and_latest_dedup"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "포인세티아와 마주하는 GS25 매장 북동측 벽만. 코너 옆 출입문 벽·주거문·사진 총층수·옥상면·후면·모서리 미확정.",
+      "source_review_file": "review-eunhasu31.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/hongik-eunhasu31-0648/review-eunhasu31.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "2006225914673459601700000000",
+      "candidate_A19": "18662",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.29043960186978,
+          36.61453404931623
+        ],
+        [
+          127.29059654160173,
+          36.61445565777125
+        ]
+      ],
+      "outward_normal_deg": 31.89408216288797,
+      "adopted_normal_deg": 31.89408216288797,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/hongik-eunhasu31-0648/sinan31_view2_0647.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "sinan31_view2_0647.png",
+          "capture_time": "2026-10-27T21:47:10.406Z",
+          "pano_url": "https://map.naver.com/p/entry/place/17731294?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280646%26locale%3Dko%26svcName%3Dmap_pcv5&p=x74CSD972WDlZTnHMFID_g,66,10,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "sinan31_map_0646.png",
+          "capture_time": null,
+          "pano_url": null,
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/hongik-eunhasu31-0648/sinan31_mapping_0648_v1.jsonl",
+        "identified/hongik-eunhasu31-0648/sinan31_observe2_0647.txt",
+        "identified/hongik-eunhasu31-0648/sinan31_view2_0647.png",
+        "identified/hongik-eunhasu31-0648/sinan31_map_0646.png",
+        "identified/hongik-eunhasu31-0648/sinan31_gis_0647.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/hongik-eunhasu31-0648/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/a27b8e44118e1385ca77aa668892f2880fd992eb911d8a3d02ac59c30ab498c5.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "x74CSD972WDlZTnHMFID_g",
+    "model_edge": [
+      0,
+      1
+    ],
+    "model_edge_error_m": 7.081267575614875e-10,
+    "model_width_m": 16.516419088682063,
+    "model_height_m": 13.3,
+    "model_levels": 4
+  },
+  {
+    "id": "H-NEW-SINAN326-0650-v1",
+    "status": "candidate_with_manual_matching_review",
+    "name": "세종 조치원읍 신안새동네길 32-6",
+    "address": "세종 조치원읍 신안새동네길 32-6",
+    "parcel": "신안리 387-10",
+    "official_building_id": null,
+    "official_building_id_candidate": "2012225937213459919500000000",
+    "official_building_id_A19": "5000003002",
+    "official_building_id_candidate_A19": "5000003002",
+    "source_declared_status": "pending_independent_review_and_latest_dedup",
+    "source_declared_status_key": "sinan326_mapping_0650_v1.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": "1동",
+    "official_floor_count": 4,
+    "official_height_m": 12.9,
+    "official_height_source_value": 12.9,
+    "identity_basis": "선택 지도 32-6 신안387-10 조은빌 본체, 길 건너 미라클빌리지 별개. 단일 GIS 1동 Polygon의 서북 골목변과 사진 관측벽 수동 정합. 흰벽돌 오른쪽 본체 붉은 기단 조은빌과 파란 32-6 표지, 필로티 주차 개구부 확인. 왼쪽 후방 흰 동 별도. 상부·우측 일부 프레임 밖, 내부 차량과 그늘 가림.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "서북측 이름·32-6판 주차벽만. 주거문·사진 총층수·옥상면·후면·모서리 미확인.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 304.52197386175953,
+    "front_normal_deg": 304.52197386175953,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "GIS 0→1 외곽변 위도 cos 보정 좌측 외향 법선; 지도·사진 수동 정합. 서북측 이름·32-6판 주차벽만. 주거문·사진 총층수·옥상면·후면·모서리 미확인.",
+    "source_previous_normal_candidate_deg": 304.52,
+    "selected_edge_coordinates": [
+      [
+        127.29062696823011,
+        36.61472503114032
+      ],
+      [
+        127.29070977961347,
+        36.61482166572708
+      ]
+    ],
+    "unselected_source_gis_features": [],
+    "computed_edge_bearing_deg": 34.521973861759534,
+    "computed_outward_normal_deg": 304.52197386175953,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "흰벽돌 오른쪽 본체 붉은 기단 조은빌과 파란 32-6 표지, 필로티 주차 개구부 확인. 왼쪽 후방 흰 동 별도. 상부·우측 일부 프레임 밖, 내부 차량과 그늘 가림.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "sinan326_view_0649.png",
+    "image_files": [
+      "sinan326_view_0649.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T21:48:57.479Z",
+    "pano_url": "https://map.naver.com/p/entry/place/33017253?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280648%26locale%3Dko%26svcName%3Dmap_pcv5&p=waQffZh9YzcW_uyFofJLEw,74,10,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "sinan326_view_0649.png",
+        "capture_time": "2026-10-27T21:48:57.479Z",
+        "pano_url": "https://map.naver.com/p/entry/place/33017253?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280648%26locale%3Dko%26svcName%3Dmap_pcv5&p=waQffZh9YzcW_uyFofJLEw,74,10,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "sinan326_map2_0650.png",
+        "capture_time": null,
+        "pano_url": null,
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "sinan326_map2_0650.png",
+    "geometry_evidence": "sinan326_gis_0649.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_quFMggKNp7LLH4td/artifacts/sinan326_mapping_0650_v1.jsonl",
+    "independent_review_file": "review-joeun326.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "pending_independent_review_and_latest_dedup",
+      "source_declared_status_key": "sinan326_mapping_0650_v1.jsonl.status",
+      "source_facade_status": "pending_independent_review_and_latest_dedup",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "pending_independent_review_and_latest_dedup"
+        },
+        "source_facade_metadata": {
+          "status": "pending_independent_review_and_latest_dedup"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "서북측 이름·32-6판 주차벽만. 주거문·사진 총층수·옥상면·후면·모서리 미확인.",
+      "source_review_file": "review-joeun326.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/hongik-joeun326-0650/review-joeun326.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "2012225937213459919500000000",
+      "candidate_A19": "5000003002",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.29062696823011,
+          36.61472503114032
+        ],
+        [
+          127.29070977961347,
+          36.61482166572708
+        ]
+      ],
+      "outward_normal_deg": 304.52197386175953,
+      "adopted_normal_deg": 304.52197386175953,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/hongik-joeun326-0650/sinan326_view_0649.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "sinan326_view_0649.png",
+          "capture_time": "2026-10-27T21:48:57.479Z",
+          "pano_url": "https://map.naver.com/p/entry/place/33017253?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280648%26locale%3Dko%26svcName%3Dmap_pcv5&p=waQffZh9YzcW_uyFofJLEw,74,10,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "sinan326_map2_0650.png",
+          "capture_time": null,
+          "pano_url": null,
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/hongik-joeun326-0650/sinan326_mapping_0650_v1.jsonl",
+        "identified/hongik-joeun326-0650/sinan326_observe_0649.txt",
+        "identified/hongik-joeun326-0650/sinan326_view_0649.png",
+        "identified/hongik-joeun326-0650/sinan326_map2_0650.png",
+        "identified/hongik-joeun326-0650/sinan326_gis_0649.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/hongik-joeun326-0650/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/2b98c461b6fcdd9d670e964feff3dab8b55229c36bcfb4ad7dd885b3b41fcb13.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "waQffZh9YzcW_uyFofJLEw",
+    "model_edge": [
+      3,
+      0
+    ],
+    "model_edge_error_m": 1.4551915228366852e-09,
+    "model_width_m": 13.033781194968425,
+    "model_height_m": 12.9,
+    "model_levels": 4
+  },
+  {
+    "id": "H-NEW-SINAN323-0627",
+    "status": "candidate_with_manual_matching_review",
+    "name": "세종 조치원읍 신안새동네길 32-3",
+    "address": "세종 조치원읍 신안새동네길 32-3",
+    "parcel": "신안리 387",
+    "official_building_id": null,
+    "official_building_id_candidate": "2012225953043460123800000000",
+    "official_building_id_A19": "5000003781",
+    "official_building_id_candidate_A19": "5000003781",
+    "source_declared_status": "pending_independent_review_and_latest_dedup",
+    "source_declared_status_key": "sinan323_mapping_0627.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": "1동",
+    "official_floor_count": 4,
+    "official_height_m": 12.8,
+    "official_height_source_value": 12.8,
+    "identity_basis": "선택 지도 신안새동네길32-3 신안387 미라클빌리지, 길 건너 조은빌 별개. 선택된 개별 본체와 GIS 단일 1동 Polygon, 동남 골목측 벽을 수동 정합. 왼쪽 밝은 벽돌 건물 검은 기단에 금색 Miracle Village, 골목측 주차 개구부. 건너편 밝은 벽돌 건물은 별도. 전주·전선 가림; 주소번호·주거문·옥상면·후면 미관측.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "금색 명판과 동남 골목측 필로티 관측벽만. 주거문·사진 총층수·옥상면·후면·모서리 미확정.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 125.03559377248075,
+    "front_normal_deg": 125.03559377248075,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "GIS 10→11 실제 외곽변 위도 cos 보정 좌측 외향 법선. 지도·사진 수동 정합. 금색 명판과 동남 골목측 필로티 관측벽만. 주거문·사진 총층수·옥상면·후면·모서리 미확정.",
+    "source_previous_normal_candidate_deg": 125,
+    "selected_edge_coordinates": [
+      [
+        127.29099688222756,
+        36.61494154893365
+      ],
+      [
+        127.2908985400888,
+        36.61482896620362
+      ]
+    ],
+    "unselected_source_gis_features": [],
+    "computed_edge_bearing_deg": 215.03559377248078,
+    "computed_outward_normal_deg": 125.03559377248075,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "왼쪽 밝은 벽돌 건물 검은 기단에 금색 Miracle Village, 골목측 주차 개구부. 건너편 밝은 벽돌 건물은 별도. 전주·전선 가림; 주소번호·주거문·옥상면·후면 미관측.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "sinan323_view_0627.png",
+    "image_files": [
+      "sinan323_view_0627.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T21:27:03.793Z",
+    "pano_url": "https://map.naver.com/p/entry/place/33017251?c=19.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280626%26locale%3Dko%26svcName%3Dmap_pcv5&p=kyRN4d2fY9JS77et0TqvBA,104,6.56,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "sinan323_view_0627.png",
+        "capture_time": "2026-10-27T21:27:03.793Z",
+        "pano_url": "https://map.naver.com/p/entry/place/33017251?c=19.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280626%26locale%3Dko%26svcName%3Dmap_pcv5&p=kyRN4d2fY9JS77et0TqvBA,104,6.56,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "sinan323_map_0626.png",
+        "capture_time": null,
+        "pano_url": null,
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "sinan323_map_0626.png",
+    "geometry_evidence": "sinan323_gis_0627.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_quFMggKNp7LLH4td/artifacts/sinan323_mapping_0627.jsonl",
+    "independent_review_file": "review-miracle323.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "pending_independent_review_and_latest_dedup",
+      "source_declared_status_key": "sinan323_mapping_0627.jsonl.status",
+      "source_facade_status": "pending_independent_review_and_latest_dedup",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "pending_independent_review_and_latest_dedup"
+        },
+        "source_facade_metadata": {
+          "status": "pending_independent_review_and_latest_dedup"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "금색 명판과 동남 골목측 필로티 관측벽만. 주거문·사진 총층수·옥상면·후면·모서리 미확정.",
+      "source_review_file": "review-miracle323.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/hongik-miracle323-0627/review-miracle323.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "2012225953043460123800000000",
+      "candidate_A19": "5000003781",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.29099688222756,
+          36.61494154893365
+        ],
+        [
+          127.2908985400888,
+          36.61482896620362
+        ]
+      ],
+      "outward_normal_deg": 125.03559377248075,
+      "adopted_normal_deg": 125.03559377248075,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/hongik-miracle323-0627/sinan323_view_0627.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "sinan323_view_0627.png",
+          "capture_time": "2026-10-27T21:27:03.793Z",
+          "pano_url": "https://map.naver.com/p/entry/place/33017251?c=19.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280626%26locale%3Dko%26svcName%3Dmap_pcv5&p=kyRN4d2fY9JS77et0TqvBA,104,6.56,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "sinan323_map_0626.png",
+          "capture_time": null,
+          "pano_url": null,
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/hongik-miracle323-0627/sinan323_mapping_0627.jsonl",
+        "identified/hongik-miracle323-0627/sinan323_observe_0627.txt",
+        "identified/hongik-miracle323-0627/sinan323_view_0627.png",
+        "identified/hongik-miracle323-0627/sinan323_map_0626.png",
+        "identified/hongik-miracle323-0627/sinan323_gis_0627.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/hongik-miracle323-0627/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/545980f042d03c8574ac109859a3f3a5c231fb43fc2d14adf07771d624bd45f8.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "kyRN4d2fY9JS77et0TqvBA",
+    "model_edge": [
+      1,
+      2
+    ],
+    "model_edge_error_m": 5.820766091346741e-10,
+    "model_width_m": 15.280204420885084,
+    "model_height_m": 12.8,
+    "model_levels": 4
+  },
+  {
+    "id": "H-NEW-ANTER206-C-0715-v1",
+    "status": "candidate_with_manual_matching_review",
+    "name": "세종 조치원읍 안터길 20-6",
+    "address": "세종 조치원읍 안터길 20-6",
+    "parcel": "신안리 172-19",
+    "official_building_id": null,
+    "official_building_id_candidate": "1996225635503471907800000000",
+    "official_building_id_A19": "26340",
+    "official_building_id_candidate_A19": "26340",
+    "source_declared_status": "pending_independent_review_latest_dedup",
+    "source_declared_status_key": "anter206_C_mapping_0715_v1.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": null,
+    "official_floor_count": 3,
+    "official_height_m": null,
+    "official_height_source_value": 0,
+    "identity_basis": "20-6 선택 범위는 172-18 B와 172-19 C 두 동 모두 포함. 지도 개별 표기 C 남쪽, B 북쪽이며 남쪽 GIS 큰 Polygon에 사진 C 명판벽을 수동 정합. A25 공란, 북쪽 B A1 1996225638743472076400000000 별도. 전경 갈색 벽돌의 짧은 벽에 흰 세로 무궁화타운 C, 별도 간판 무궁화타운. 오른쪽 장벽과 구분; 전주·간판·차량이 하부 일부 가림. 20-6 번호·주거문 기능·옥상면·후면 미확인.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "남쪽 C동 동측 명판벽 일부만. 20-6 번호판·주거문·사진 총층수·옥상면·후면·가린 모서리 미확정.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 97.14812246787267,
+    "front_normal_deg": 97.14812246787267,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "C 후보 GIS 0→1 동측 짧은 실제 경계변 위도 cos 보정 좌측 외향법선; 지도 동표기·사진 수동 정합. 남쪽 C동 동측 명판벽 일부만. 20-6 번호판·주거문·사진 총층수·옥상면·후면·가린 모서리 미확정.",
+    "source_previous_normal_candidate_deg": 97.15,
+    "selected_edge_coordinates": [
+      [
+        127.2875187228524,
+        36.62558994395932
+      ],
+      [
+        127.28751047848264,
+        36.6255371845986
+      ]
+    ],
+    "unselected_source_gis_features": [
+      {
+        "A1": "1996225638743472076400000000",
+        "A19": "16100",
+        "A25": null,
+        "photo_match_status": "not_linked_to_this_observation"
+      }
+    ],
+    "computed_edge_bearing_deg": 187.1481224678727,
+    "computed_outward_normal_deg": 97.14812246787267,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "전경 갈색 벽돌의 짧은 벽에 흰 세로 무궁화타운 C, 별도 간판 무궁화타운. 오른쪽 장벽과 구분; 전주·간판·차량이 하부 일부 가림. 20-6 번호·주거문 기능·옥상면·후면 미확인.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "anter206_view_0715.png",
+    "image_files": [
+      "anter206_view_0715.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T22:15:10.336Z",
+    "pano_url": "https://map.naver.com/p/entry/place/17731524?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280714%26locale%3Dko%26svcName%3Dmap_pcv5&p=BXOr-25H5_trnCai-UjYjA,-121,-7.75,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "anter206_view_0715.png",
+        "capture_time": "2026-10-27T22:15:10.336Z",
+        "pano_url": "https://map.naver.com/p/entry/place/17731524?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280714%26locale%3Dko%26svcName%3Dmap_pcv5&p=BXOr-25H5_trnCai-UjYjA,-121,-7.75,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "anter206_map_0714.png",
+        "capture_time": null,
+        "pano_url": null,
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "anter206_map_0714.png",
+    "geometry_evidence": "anter206_gis_0715.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_quFMggKNp7LLH4td/artifacts/anter206_C_mapping_0715_v1.jsonl",
+    "independent_review_file": "review-mugunghwa206C.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "pending_independent_review_latest_dedup",
+      "source_declared_status_key": "anter206_C_mapping_0715_v1.jsonl.status",
+      "source_facade_status": "pending_independent_review_latest_dedup",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "pending_independent_review_latest_dedup"
+        },
+        "source_facade_metadata": {
+          "status": "pending_independent_review_latest_dedup"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "남쪽 C동 동측 명판벽 일부만. 20-6 번호판·주거문·사진 총층수·옥상면·후면·가린 모서리 미확정.",
+      "source_review_file": "review-mugunghwa206C.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/hongik-mugunghwa206c-0715/review-mugunghwa206C.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "1996225635503471907800000000",
+      "candidate_A19": "26340",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.2875187228524,
+          36.62558994395932
+        ],
+        [
+          127.28751047848264,
+          36.6255371845986
+        ]
+      ],
+      "outward_normal_deg": 97.14812246787267,
+      "adopted_normal_deg": 97.14812246787267,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/hongik-mugunghwa206c-0715/anter206_view_0715.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "anter206_view_0715.png",
+          "capture_time": "2026-10-27T22:15:10.336Z",
+          "pano_url": "https://map.naver.com/p/entry/place/17731524?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280714%26locale%3Dko%26svcName%3Dmap_pcv5&p=BXOr-25H5_trnCai-UjYjA,-121,-7.75,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "anter206_map_0714.png",
+          "capture_time": null,
+          "pano_url": null,
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/hongik-mugunghwa206c-0715/anter206_C_mapping_0715_v1.jsonl",
+        "identified/hongik-mugunghwa206c-0715/anter206_observe_0715.txt",
+        "identified/hongik-mugunghwa206c-0715/anter206_view_0715.png",
+        "identified/hongik-mugunghwa206c-0715/anter206_map_0714.png",
+        "identified/hongik-mugunghwa206c-0715/anter206_gis_0715.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/hongik-mugunghwa206c-0715/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/4bbd7592e587b325591fa791f7655a83feaf84a2aceab4030615f27c69dbb740.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "BXOr-25H5_trnCai-UjYjA",
+    "model_edge": [
+      7,
+      0
+    ],
+    "model_edge_error_m": 1.5133991837501526e-09,
+    "model_width_m": 5.901046241531851,
+    "model_height_m": 9.3,
+    "model_levels": 3
+  },
+  {
+    "id": "H-NEW-SINAN30-0645-v1",
+    "status": "candidate_with_manual_matching_review",
+    "name": "세종 조치원읍 신안새동네길 30",
+    "address": "세종 조치원읍 신안새동네길 30",
+    "parcel": "신안리 387-9",
+    "official_building_id": null,
+    "official_building_id_candidate": "2013225927173459789200000000",
+    "official_building_id_A19": "5000004426",
+    "official_building_id_candidate_A19": "5000004426",
+    "source_declared_status": "pending_parent_independent_review_and_latest_dedup",
+    "source_declared_status_key": "sinan30_mapping_0645_v1.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": "1동",
+    "official_floor_count": 4,
+    "official_height_m": 11.95,
+    "official_height_source_value": 11.95,
+    "identity_basis": "지도 선택 신안새동네길30 신안387-9 포인세티아빌라 개별 윤곽 및 도로 반대편 31 GS25 확인. 단일 GIS 1동 Polygon, 남서 도로벽과 사진 수동 정합. 우측 붉은 벽돌 석재띠 포인세티아·작은 지번 표시, 필로티 주차벽. 맞은편 GS25 별동. 파란 도로번호판 숫자 판독 불확실, 상부·전체 모서리 프레임 밖, 주거문·옥상면·후면 미관측.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "남서 도로측 이름·주차벽만. 주소판 숫자·주거문·사진 총층수·옥상면·후면·모서리 미확인.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 216.45003748291833,
+    "front_normal_deg": 216.45003748291833,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "GIS 2→3 실제 외곽변 위도 cos 보정 좌측 외향법선. 지도·사진 수동 대응. 남서 도로측 이름·주차벽만. 주소판 숫자·주거문·사진 총층수·옥상면·후면·모서리 미확인.",
+    "source_previous_normal_candidate_deg": 216.45,
+    "selected_edge_coordinates": [
+      [
+        127.29064087291036,
+        36.61453613836454
+      ],
+      [
+        127.29053141238526,
+        36.61460103302259
+      ]
+    ],
+    "unselected_source_gis_features": [],
+    "computed_edge_bearing_deg": 306.4500374829184,
+    "computed_outward_normal_deg": 216.45003748291833,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "우측 붉은 벽돌 석재띠 포인세티아·작은 지번 표시, 필로티 주차벽. 맞은편 GS25 별동. 파란 도로번호판 숫자 판독 불확실, 상부·전체 모서리 프레임 밖, 주거문·옥상면·후면 미관측.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "sinan30_view_0643.png",
+    "image_files": [
+      "sinan30_view_0643.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T21:43:56.866Z",
+    "pano_url": "https://map.naver.com/p/entry/place/33017250?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280643%26locale%3Dko%26svcName%3Dmap_pcv5&p=wZz8b_Ti-21hK1XgzjIb8Q,-59,10,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "sinan30_view_0643.png",
+        "capture_time": "2026-10-27T21:43:56.866Z",
+        "pano_url": "https://map.naver.com/p/entry/place/33017250?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280643%26locale%3Dko%26svcName%3Dmap_pcv5&p=wZz8b_Ti-21hK1XgzjIb8Q,-59,10,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "sinan30_address_map_0645.png",
+        "capture_time": null,
+        "pano_url": null,
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "sinan30_address_map_0645.png",
+    "geometry_evidence": "sinan30_gis_0644.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_quFMggKNp7LLH4td/artifacts/sinan30_mapping_0645_v1.jsonl",
+    "independent_review_file": "review-poinsettia30.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "pending_parent_independent_review_and_latest_dedup",
+      "source_declared_status_key": "sinan30_mapping_0645_v1.jsonl.status",
+      "source_facade_status": "pending_parent_independent_review_and_latest_dedup",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "pending_parent_independent_review_and_latest_dedup"
+        },
+        "source_facade_metadata": {
+          "status": "pending_parent_independent_review_and_latest_dedup"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "남서 도로측 이름·주차벽만. 주소판 숫자·주거문·사진 총층수·옥상면·후면·모서리 미확인.",
+      "source_review_file": "review-poinsettia30.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/hongik-poinsettia30-0645/review-poinsettia30.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "2013225927173459789200000000",
+      "candidate_A19": "5000004426",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.29064087291036,
+          36.61453613836454
+        ],
+        [
+          127.29053141238526,
+          36.61460103302259
+        ]
+      ],
+      "outward_normal_deg": 216.45003748291833,
+      "adopted_normal_deg": 216.45003748291833,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/hongik-poinsettia30-0645/sinan30_view_0643.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "sinan30_view_0643.png",
+          "capture_time": "2026-10-27T21:43:56.866Z",
+          "pano_url": "https://map.naver.com/p/entry/place/33017250?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280643%26locale%3Dko%26svcName%3Dmap_pcv5&p=wZz8b_Ti-21hK1XgzjIb8Q,-59,10,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "sinan30_address_map_0645.png",
+          "capture_time": null,
+          "pano_url": null,
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/hongik-poinsettia30-0645/sinan30_mapping_0645_v1.jsonl",
+        "identified/hongik-poinsettia30-0645/sinan30_observe_0644.txt",
+        "identified/hongik-poinsettia30-0645/sinan30_view_0643.png",
+        "identified/hongik-poinsettia30-0645/sinan30_address_map_0645.png",
+        "identified/hongik-poinsettia30-0645/sinan30_gis_0644.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/hongik-poinsettia30-0645/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/d981b4675f4b2e1b030ca02f16a7937eda31036ac284a0a29fe31c973cef0569.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "wZz8b_Ti-21hK1XgzjIb8Q",
+    "model_edge": [
+      3,
+      4
+    ],
+    "model_edge_error_m": 5.238689482212067e-10,
+    "model_width_m": 12.15524838921629,
+    "model_height_m": 11.95,
+    "model_levels": 4
+  },
+  {
+    "id": "H-NEW-SEOP65-0725-v1",
+    "status": "candidate_with_manual_matching_review",
+    "name": "세종 조치원읍 섭골길 65",
+    "address": "세종 조치원읍 섭골길 65",
+    "parcel": "신안리 358-1",
+    "official_building_id": null,
+    "official_building_id_candidate": "2013225597003461329000000000",
+    "official_building_id_A19": "5000007261",
+    "official_building_id_candidate_A19": "5000007261",
+    "source_declared_status": "pending_independent_review_latest_dedup",
+    "source_declared_status_key": "seop65_mapping_0725_v1.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": "1동",
+    "official_floor_count": 2,
+    "official_height_m": 10.45,
+    "official_height_source_value": 10.45,
+    "identity_basis": "지도 섭골길65 신안358-1 선택된 단일 큰 도형, 롯데슈퍼 한솔·매니아당구 장소 표시, 봉신길 남동측 장벽. 단일 GIS 1동 Polygon과 사진 점포벽 수동 정합. 회색 패널 한솔마트·LOTTE Super, 상단 Billiards Club MANIA 표지, 봉신길 횡단보도 건너편 점포벽. 트럭·차량·전주가 하단 가림; 65 번호·옥상면·후면·주거문 미관측.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "봉신길측 한솔마트 상가벽만. 65판·주거문·사진 총층수·옥상면·후면·가림 코너 미확정.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 152.8317395627903,
+    "front_normal_deg": 152.8317395627903,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "GIS 8→0 폐합 장변 위도 cos 보정 좌측 외향법선; 사진·지도 수동정합. 봉신길측 한솔마트 상가벽만. 65판·주거문·사진 총층수·옥상면·후면·가림 코너 미확정.",
+    "source_previous_normal_candidate_deg": 152.83,
+    "selected_edge_coordinates": [
+      [
+        127.28710555606217,
+        36.616002360423984
+      ],
+      [
+        127.28682576083808,
+        36.61588710019881
+      ]
+    ],
+    "unselected_source_gis_features": [],
+    "computed_edge_bearing_deg": 242.83173956279035,
+    "computed_outward_normal_deg": 152.8317395627903,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "회색 패널 한솔마트·LOTTE Super, 상단 Billiards Club MANIA 표지, 봉신길 횡단보도 건너편 점포벽. 트럭·차량·전주가 하단 가림; 65 번호·옥상면·후면·주거문 미관측.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "seop65_view_0721.png",
+    "image_files": [
+      "seop65_view_0721.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T22:24:19.272Z",
+    "pano_url": "https://map.naver.com/p/entry/place/31969139?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280724%26locale%3Dko%26svcName%3Dmap_pcv5&p=mGGTplqrefjXkzPKVP8FdA,-113,10.25,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "seop65_view_0721.png",
+        "capture_time": "2026-10-27T22:24:19.272Z",
+        "pano_url": "https://map.naver.com/p/entry/place/31969139?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280724%26locale%3Dko%26svcName%3Dmap_pcv5&p=mGGTplqrefjXkzPKVP8FdA,-113,10.25,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "seop65_map_0724.png",
+        "capture_time": null,
+        "pano_url": null,
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "seop65_map_0724.png",
+    "geometry_evidence": "seop65_gis_0724.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_quFMggKNp7LLH4td/artifacts/seop65_mapping_0725_v1.jsonl",
+    "independent_review_file": "review-seop65.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "pending_independent_review_latest_dedup",
+      "source_declared_status_key": "seop65_mapping_0725_v1.jsonl.status",
+      "source_facade_status": "pending_independent_review_latest_dedup",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "pending_independent_review_latest_dedup"
+        },
+        "source_facade_metadata": {
+          "status": "pending_independent_review_latest_dedup"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "봉신길측 한솔마트 상가벽만. 65판·주거문·사진 총층수·옥상면·후면·가림 코너 미확정.",
+      "source_review_file": "review-seop65.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/hongik-seop65-0725/review-seop65.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "2013225597003461329000000000",
+      "candidate_A19": "5000007261",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.28710555606217,
+          36.616002360423984
+        ],
+        [
+          127.28682576083808,
+          36.61588710019881
+        ]
+      ],
+      "outward_normal_deg": 152.8317395627903,
+      "adopted_normal_deg": 152.8317395627903,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/hongik-seop65-0725/seop65_view_0721.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "seop65_view_0721.png",
+          "capture_time": "2026-10-27T22:24:19.272Z",
+          "pano_url": "https://map.naver.com/p/entry/place/31969139?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280724%26locale%3Dko%26svcName%3Dmap_pcv5&p=mGGTplqrefjXkzPKVP8FdA,-113,10.25,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "seop65_map_0724.png",
+          "capture_time": null,
+          "pano_url": null,
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/hongik-seop65-0725/seop65_mapping_0725_v1.jsonl",
+        "identified/hongik-seop65-0725/seop65_observe_0724.txt",
+        "identified/hongik-seop65-0725/seop65_view_0721.png",
+        "identified/hongik-seop65-0725/seop65_map_0724.png",
+        "identified/hongik-seop65-0725/seop65_gis_0724.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/hongik-seop65-0725/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/f1a37410b1427e7fdabc840e9f33aa8895e031d736a03bea74b0b1f777ce94a3.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "mGGTplqrefjXkzPKVP8FdA",
+    "model_edge": [
+      0,
+      1
+    ],
+    "model_edge_error_m": 8.149072527885437e-10,
+    "model_width_m": 28.10866380871233,
+    "model_height_m": 10.45,
+    "model_levels": 2
+  },
+  {
+    "id": "H-NEW-SEOP66-0727-v1",
+    "status": "candidate_with_manual_matching_review",
+    "name": "세종 조치원읍 섭골길 66",
+    "address": "세종 조치원읍 섭골길 66",
+    "parcel": "신안리 364-3",
+    "official_building_id": null,
+    "official_building_id_candidate": "1997225641233461461300000000",
+    "official_building_id_A19": "27194",
+    "official_building_id_candidate_A19": "27194",
+    "source_declared_status": "pending_independent_review_latest_dedup",
+    "source_declared_status_key": "seop66_mapping_0727_v1.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": null,
+    "official_floor_count": 3,
+    "official_height_m": 10.9,
+    "official_height_source_value": 10.9,
+    "identity_basis": "지도 섭골길66 신안364-3에 세종공감·로망 표시, 선택범위 내 남쪽 모퉁이 GIS 근생 본체와 북쪽 무속성 연결 Polygon A1 1997225636063461583000000000 별개. 본체 서측 섭골길 장변과 사진 왼쪽 면 수동 정합. 교차로 회색 패널 본체에 세종공감 공인중개사 표기가 좌우 도로면에 걸리고 위 로망미용실 표시. 왼쪽 섭골길측 벽과 오른쪽 골목측 벽 구별. 66판 숫자 미확인, 신호등·나무가 일부 가림.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "왼쪽 섭골길 세종공감 관측벽만. 오른쪽 골목측 벽과 북쪽 무속성 도형 별도. 66 숫자·주거문·사진 총층수·옥상면·후면·모서리 미확정.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 248.93023874558332,
+    "front_normal_deg": 248.93023874558332,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "남쪽 본체 GIS 5→0 실제 서남 외곽변 위도 cos 보정 좌측 외향법선; 사진 왼쪽 섭골길 면만 수동 대응. 왼쪽 섭골길 세종공감 관측벽만. 오른쪽 골목측 벽과 북쪽 무속성 도형 별도. 66 숫자·주거문·사진 총층수·옥상면·후면·모서리 미확정.",
+    "source_previous_normal_candidate_deg": 248.93,
+    "selected_edge_coordinates": [
+      [
+        127.2874098566109,
+        36.61607561355365
+      ],
+      [
+        127.28735523419611,
+        36.6161894132432
+      ]
+    ],
+    "unselected_source_gis_features": [
+      {
+        "A1": "1997225636063461583000000000",
+        "A19": "",
+        "A25": null,
+        "photo_match_status": "not_linked_to_this_observation"
+      }
+    ],
+    "computed_edge_bearing_deg": 338.9302387455833,
+    "computed_outward_normal_deg": 248.93023874558332,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "교차로 회색 패널 본체에 세종공감 공인중개사 표기가 좌우 도로면에 걸리고 위 로망미용실 표시. 왼쪽 섭골길측 벽과 오른쪽 골목측 벽 구별. 66판 숫자 미확인, 신호등·나무가 일부 가림.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "seop66_view_0726.png",
+    "image_files": [
+      "seop66_view_0726.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T22:27:09.468Z",
+    "pano_url": "https://map.naver.com/p/entry/place/1632908432?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280726%26locale%3Dko%26svcName%3Dmap_pcv5&p=GzqQy-p7-nvdNXHWZNAnuw,36,6.38,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "seop66_view_0726.png",
+        "capture_time": "2026-10-27T22:27:09.468Z",
+        "pano_url": "https://map.naver.com/p/entry/place/1632908432?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280726%26locale%3Dko%26svcName%3Dmap_pcv5&p=GzqQy-p7-nvdNXHWZNAnuw,36,6.38,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "seop66_map_0726.png",
+        "capture_time": null,
+        "pano_url": null,
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "seop66_map_0726.png",
+    "geometry_evidence": "seop66_gis_0727.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_quFMggKNp7LLH4td/artifacts/seop66_mapping_0727_v1.jsonl",
+    "independent_review_file": "review-seop66.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "pending_independent_review_latest_dedup",
+      "source_declared_status_key": "seop66_mapping_0727_v1.jsonl.status",
+      "source_facade_status": "pending_independent_review_latest_dedup",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "pending_independent_review_latest_dedup"
+        },
+        "source_facade_metadata": {
+          "status": "pending_independent_review_latest_dedup"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "왼쪽 섭골길 세종공감 관측벽만. 오른쪽 골목측 벽과 북쪽 무속성 도형 별도. 66 숫자·주거문·사진 총층수·옥상면·후면·모서리 미확정.",
+      "source_review_file": "review-seop66.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/hongik-seop66-0727/review-seop66.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "1997225641233461461300000000",
+      "candidate_A19": "27194",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.2874098566109,
+          36.61607561355365
+        ],
+        [
+          127.28735523419611,
+          36.6161894132432
+        ]
+      ],
+      "outward_normal_deg": 248.93023874558332,
+      "adopted_normal_deg": 248.93023874558332,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/hongik-seop66-0727/seop66_view_0726.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "seop66_view_0726.png",
+          "capture_time": "2026-10-27T22:27:09.468Z",
+          "pano_url": "https://map.naver.com/p/entry/place/1632908432?c=20.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280726%26locale%3Dko%26svcName%3Dmap_pcv5&p=GzqQy-p7-nvdNXHWZNAnuw,36,6.38,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "seop66_map_0726.png",
+          "capture_time": null,
+          "pano_url": null,
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/hongik-seop66-0727/seop66_mapping_0727_v1.jsonl",
+        "identified/hongik-seop66-0727/seop66_observe_0727.txt",
+        "identified/hongik-seop66-0727/seop66_view_0726.png",
+        "identified/hongik-seop66-0727/seop66_map_0726.png",
+        "identified/hongik-seop66-0727/seop66_gis_0727.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/hongik-seop66-0727/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/625da0eb6fdeb899723c1e0ada07821708085a1187d796ee9850f198e855fe04.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "GzqQy-p7-nvdNXHWZNAnuw",
+    "model_edge": [
+      0,
+      1
+    ],
+    "model_edge_error_m": 5.820766091346741e-10,
+    "model_width_m": 13.540905908726856,
+    "model_height_m": 10.9,
+    "model_levels": 3
+  },
+  {
+    "id": "H-NEW-ANTER204-0714-v1",
+    "status": "candidate_with_manual_matching_review",
+    "name": "세종 조치원읍 안터길 20-4",
+    "address": "세종 조치원읍 안터길 20-4",
+    "parcel": "신안리 172-6",
+    "official_building_id": null,
+    "official_building_id_candidate": "1996225641333472244000000000",
+    "official_building_id_A19": "21879",
+    "official_building_id_candidate_A19": "21879",
+    "source_declared_status": "pending_independent_review_latest_dedup",
+    "source_declared_status_key": "anter204_mapping_0714_v1.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": null,
+    "official_floor_count": 3,
+    "official_height_m": 9.5,
+    "official_height_source_value": 9.5,
+    "identity_basis": "지도 안터길20-4 신안172-6 시그마타운 선택 동서 긴 본체와 주차장측 동단. GIS 큰 198.5㎡ Polygon과 동측 짧은 0→1변 수동 정합. 작은 A1 0000225634593472320000000000 무속성 도형 별개. 붉은벽돌 중앙 본체 시그마타운 흰 세로 이름·창벽·주차공간. 왼쪽 긴 벽돌동과 분리. 작은 파란판 숫자 미판독, 트럭이 하단 가림. 주거문 기능·옥상면·후면·전체층수 미확인.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "동측 시그마타운 명판과 창이 있는 주차장측 부분벽만. 주거문·총층수·옥상면·후면·전체 모서리 미확정.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 101.09949645550307,
+    "front_normal_deg": 101.09949645550307,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "큰 GIS 0→1 동단 경계변 위도 cos 보정 좌측 외향법선; 본동 단차와 사진벽 수동정합. 동측 시그마타운 명판과 창이 있는 주차장측 부분벽만. 주거문·총층수·옥상면·후면·전체 모서리 미확정.",
+    "source_previous_normal_candidate_deg": 101.1,
+    "selected_edge_coordinates": [
+      [
+        127.28761429014463,
+        36.62587495801773
+      ],
+      [
+        127.28760309761736,
+        36.62582917147549
+      ]
+    ],
+    "unselected_source_gis_features": [
+      {
+        "A1": "0000225634593472320000000000",
+        "A19": "",
+        "A25": null,
+        "photo_match_status": "not_linked_to_this_observation"
+      }
+    ],
+    "computed_edge_bearing_deg": 191.09949645550304,
+    "computed_outward_normal_deg": 101.09949645550307,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "붉은벽돌 중앙 본체 시그마타운 흰 세로 이름·창벽·주차공간. 왼쪽 긴 벽돌동과 분리. 작은 파란판 숫자 미판독, 트럭이 하단 가림. 주거문 기능·옥상면·후면·전체층수 미확인.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "anter204_view_0709.png",
+    "image_files": [
+      "anter204_view_0709.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T22:13:17.665Z",
+    "pano_url": "https://map.naver.com/p/entry/place/17731479?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280712%26locale%3Dko%26svcName%3Dmap_pcv5&p=D7WU_XvTMdfQriIPZH0kyg,-65,10,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "anter204_view_0709.png",
+        "capture_time": "2026-10-27T22:13:17.665Z",
+        "pano_url": "https://map.naver.com/p/entry/place/17731479?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280712%26locale%3Dko%26svcName%3Dmap_pcv5&p=D7WU_XvTMdfQriIPZH0kyg,-65,10,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "anter204_map_0713.png",
+        "capture_time": null,
+        "pano_url": null,
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "anter204_map_0713.png",
+    "geometry_evidence": "anter204_gis_0713.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_quFMggKNp7LLH4td/artifacts/anter204_mapping_0714_v1.jsonl",
+    "independent_review_file": "review-sigma204.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "pending_independent_review_latest_dedup",
+      "source_declared_status_key": "anter204_mapping_0714_v1.jsonl.status",
+      "source_facade_status": "pending_independent_review_latest_dedup",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "pending_independent_review_latest_dedup"
+        },
+        "source_facade_metadata": {
+          "status": "pending_independent_review_latest_dedup"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "동측 시그마타운 명판과 창이 있는 주차장측 부분벽만. 주거문·총층수·옥상면·후면·전체 모서리 미확정.",
+      "source_review_file": "review-sigma204.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/hongik-sigma204-0714/review-sigma204.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "1996225641333472244000000000",
+      "candidate_A19": "21879",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.28761429014463,
+          36.62587495801773
+        ],
+        [
+          127.28760309761736,
+          36.62582917147549
+        ]
+      ],
+      "outward_normal_deg": 101.09949645550307,
+      "adopted_normal_deg": 101.09949645550307,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/hongik-sigma204-0714/anter204_view_0709.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "anter204_view_0709.png",
+          "capture_time": "2026-10-27T22:13:17.665Z",
+          "pano_url": "https://map.naver.com/p/entry/place/17731479?c=15.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280712%26locale%3Dko%26svcName%3Dmap_pcv5&p=D7WU_XvTMdfQriIPZH0kyg,-65,10,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "anter204_map_0713.png",
+          "capture_time": null,
+          "pano_url": null,
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/hongik-sigma204-0714/anter204_mapping_0714_v1.jsonl",
+        "identified/hongik-sigma204-0714/anter204_observe_0713.txt",
+        "identified/hongik-sigma204-0714/anter204_view_0709.png",
+        "identified/hongik-sigma204-0714/anter204_map_0713.png",
+        "identified/hongik-sigma204-0714/anter204_gis_0713.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/hongik-sigma204-0714/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/332d61d6bd453370c01d6e7f62434fa679cb42fb8f9f360fac0452a851d8cedf.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "D7WU_XvTMdfQriIPZH0kyg",
+    "model_edge": [
+      5,
+      0
+    ],
+    "model_edge_error_m": 9.317772109982395e-10,
+    "model_width_m": 5.178693392941671,
+    "model_height_m": 9.5,
+    "model_levels": 3
+  },
+  {
+    "id": "NG-GREENHOUSE-2434-provisional",
+    "status": "candidate_with_manual_matching_review",
+    "name": "그린하우스",
+    "address": "세종 조치원읍 모과나무6길 5",
+    "parcel": "서창리 243-4",
+    "official_building_id": null,
+    "official_building_id_candidate": "2001225409543451189200000000",
+    "official_building_id_A19": "21063",
+    "official_building_id_candidate_A19": "21063",
+    "source_declared_status": "individual_gis_sign_wall_partial_coordinator_review",
+    "source_declared_status_key": "greenhouse6-5-observation.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": null,
+    "official_floor_count": 2,
+    "official_height_m": 7.2,
+    "official_height_source_value": 7.2,
+    "identity_basis": "지도 장소 그린하우스 모과나무6길5 서창243-4, 핀은 도로 서쪽 길게 뻗은 개별 본체에 대응. 단일 GIS Polygon 동쪽 단부와 간판벽 수동 정합. 기존 그린빌딩과 A1 별개. 적갈색 벽의 노란 세로 그린하우스 명판, 오른쪽 긴 유리창. 하단 화면 밖이라 주소판·주거문 미관측. 지붕 끝 일부 외 옥상·후면·사진 총층수 불명.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "모과나무6길에서 보이는 동측 간판 부분벽만. 주거 출입문·사진 총층수·옥상면·후면·모서리 미확인.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 87.0411967898043,
+    "front_normal_deg": 87.0411967898043,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "GIS 3→4 동측 경계변 위도 cos 보정 좌측 외향 법선, 사진·지도 수동 정합. 모과나무6길에서 보이는 동측 간판 부분벽만. 주거 출입문·사진 총층수·옥상면·후면·모서리 미확인.",
+    "source_previous_normal_candidate_deg": 87.04,
+    "selected_edge_coordinates": [
+      [
+        127.28494384111661,
+        36.606927115829365
+      ],
+      [
+        127.28494722545963,
+        36.60687455374308
+      ]
+    ],
+    "unselected_source_gis_features": [],
+    "computed_edge_bearing_deg": 177.0411967898043,
+    "computed_outward_normal_deg": 87.0411967898043,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "적갈색 벽의 노란 세로 그린하우스 명판, 오른쪽 긴 유리창. 하단 화면 밖이라 주소판·주거문 미관측. 지붕 끝 일부 외 옥상·후면·사진 총층수 불명.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "greenhouse6-5-view1.png",
+    "image_files": [
+      "greenhouse6-5-view1.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T21:36:47.723Z",
+    "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B44%EA%B8%B8%206?c=18.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280631%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B44%EA%B8%B8%206&p=QF_UWei67a2pMbiNb5qjzw,-86,39.43,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "greenhouse6-5-view1.png",
+        "capture_time": "2026-10-27T21:36:47.723Z",
+        "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B44%EA%B8%B8%206?c=18.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280631%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B44%EA%B8%B8%206&p=QF_UWei67a2pMbiNb5qjzw,-86,39.43,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "greenhouse6-5-map.png",
+        "capture_time": "2026-10-27T21:34:58.643Z",
+        "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B44%EA%B8%B8%206?c=18.00,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280631%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B44%EA%B8%B8%206",
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "greenhouse6-5-map.png",
+    "geometry_evidence": "greenhouse6-5-gis.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_RrjGBIc2rMbxbjCe/artifacts/nongsim/greenhouse6-5-observation.jsonl",
+    "independent_review_file": "review-greenhouse65.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "individual_gis_sign_wall_partial_coordinator_review",
+      "source_declared_status_key": "greenhouse6-5-observation.jsonl.status",
+      "source_facade_status": "individual_gis_sign_wall_partial_coordinator_review",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "individual_gis_sign_wall_partial_coordinator_review"
+        },
+        "source_facade_metadata": {
+          "status": "individual_gis_sign_wall_partial_coordinator_review"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "모과나무6길에서 보이는 동측 간판 부분벽만. 주거 출입문·사진 총층수·옥상면·후면·모서리 미확인.",
+      "source_review_file": "review-greenhouse65.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/korea-greenhouse65-0637/review-greenhouse65.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "2001225409543451189200000000",
+      "candidate_A19": "21063",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.28494384111661,
+          36.606927115829365
+        ],
+        [
+          127.28494722545963,
+          36.60687455374308
+        ]
+      ],
+      "outward_normal_deg": 87.0411967898043,
+      "adopted_normal_deg": 87.0411967898043,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/korea-greenhouse65-0637/greenhouse6-5-view1.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "greenhouse6-5-view1.png",
+          "capture_time": "2026-10-27T21:36:47.723Z",
+          "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B44%EA%B8%B8%206?c=18.00,0,0,0,adh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280631%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B44%EA%B8%B8%206&p=QF_UWei67a2pMbiNb5qjzw,-86,39.43,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "greenhouse6-5-map.png",
+          "capture_time": "2026-10-27T21:34:58.643Z",
+          "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B44%EA%B8%B8%206?c=18.00,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610280631%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B44%EA%B8%B8%206",
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/korea-greenhouse65-0637/greenhouse6-5-observation.jsonl",
+        "identified/korea-greenhouse65-0637/greenhouse6-5-visual-note.jsonl",
+        "identified/korea-greenhouse65-0637/greenhouse6-5-view1.png",
+        "identified/korea-greenhouse65-0637/greenhouse6-5-map.png",
+        "identified/korea-greenhouse65-0637/greenhouse6-5-gis.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/korea-greenhouse65-0637/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/a1a6b742a1181af479a7cf397bb1d792acec228592147de82a8254d5a6b78431.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "QF_UWei67a2pMbiNb5qjzw",
+    "model_edge": [
+      2,
+      3
+    ],
+    "model_edge_error_m": 5.820766091346741e-10,
+    "model_width_m": 5.8407305189438485,
+    "model_height_m": 7.2,
+    "model_levels": 2
+  },
+  {
+    "id": "NG-GREENROOM-2431-provisional",
+    "status": "candidate_with_manual_matching_review",
+    "name": "그린원룸",
+    "address": "세종 조치원읍 모과나무6길 7",
+    "parcel": "서창리 243-1",
+    "official_building_id": null,
+    "official_building_id_candidate": "1996225409133451323300000000",
+    "official_building_id_A19": "16290",
+    "official_building_id_candidate_A19": "16290",
+    "source_declared_status": "address_sign_unique_gis_matched_partial_wall_coordinator_review",
+    "source_declared_status_key": "mogwa6-7-observation.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": null,
+    "official_floor_count": 2,
+    "official_height_m": null,
+    "official_height_source_value": 0,
+    "identity_basis": "선택 지도 모과나무6길7 서창243-1 개별 본체 동쪽 도로면, 통로 옆 5 그린하우스 별동. 단일 GIS Polygon 동측 끝변을 사진 명판벽에 수동 정합. 오른쪽 적갈색 벽의 세로 그린원룸과 7판, 흰문. 왼쪽 그린하우스 5와 통로로 분리. 통로쪽 유리 출입부가 주거문인지 미확정, 상단 지붕선만 보이고 옥상면·후면 미관측.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "동측 그린원룸 7 명판 벽만. 그린하우스 및 통로 출입면 별도. 주거문 기능·사진 총층수·옥상면·후면·모서리 미확정.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 87.73405936653137,
+    "front_normal_deg": 87.73405936653137,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "GIS 2→3 동쪽 실제 경계변 위도 cos 보정 좌측 외향법선, 지도·사진 수동 정합. 동측 그린원룸 7 명판 벽만. 그린하우스 및 통로 출입면 별도. 주거문 기능·사진 총층수·옥상면·후면·모서리 미확정.",
+    "source_previous_normal_candidate_deg": 87.73,
+    "selected_edge_coordinates": [
+      [
+        127.2849300876448,
+        36.60705692961446
+      ],
+      [
+        127.28493440562656,
+        36.60696932928505
+      ]
+    ],
+    "unselected_source_gis_features": [],
+    "computed_edge_bearing_deg": 177.73405936653137,
+    "computed_outward_normal_deg": 87.73405936653137,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "오른쪽 적갈색 벽의 세로 그린원룸과 7판, 흰문. 왼쪽 그린하우스 5와 통로로 분리. 통로쪽 유리 출입부가 주거문인지 미확정, 상단 지붕선만 보이고 옥상면·후면 미관측.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "mogwa6-7-facing.png",
+    "image_files": [
+      "mogwa6-7-facing.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T21:50:00.347Z",
+    "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B46%EA%B8%B8%207?c=18.00,0,0,0,adh&p=V0IGAGooHp77EAU518c1CQ,-91.7,13.82,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "mogwa6-7-facing.png",
+        "capture_time": "2026-10-27T21:50:00.347Z",
+        "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B46%EA%B8%B8%207?c=18.00,0,0,0,adh&p=V0IGAGooHp77EAU518c1CQ,-91.7,13.82,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "mogwa6-7-map.png",
+        "capture_time": "2026-10-27T21:46:48.363Z",
+        "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B46%EA%B8%B8%207?c=18.00,0,0,0,dh",
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "mogwa6-7-map.png",
+    "geometry_evidence": "mogwa6-7-gis.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_RrjGBIc2rMbxbjCe/artifacts/nongsim/mogwa6-7-observation.jsonl",
+    "independent_review_file": "review-greenroom67.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "address_sign_unique_gis_matched_partial_wall_coordinator_review",
+      "source_declared_status_key": "mogwa6-7-observation.jsonl.status",
+      "source_facade_status": "address_sign_unique_gis_matched_partial_wall_coordinator_review",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "address_sign_unique_gis_matched_partial_wall_coordinator_review"
+        },
+        "source_facade_metadata": {
+          "status": "address_sign_unique_gis_matched_partial_wall_coordinator_review"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "동측 그린원룸 7 명판 벽만. 그린하우스 및 통로 출입면 별도. 주거문 기능·사진 총층수·옥상면·후면·모서리 미확정.",
+      "source_review_file": "review-greenroom67.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/korea-greenroom67-0645/review-greenroom67.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "1996225409133451323300000000",
+      "candidate_A19": "16290",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.2849300876448,
+          36.60705692961446
+        ],
+        [
+          127.28493440562656,
+          36.60696932928505
+        ]
+      ],
+      "outward_normal_deg": 87.73405936653137,
+      "adopted_normal_deg": 87.73405936653137,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/korea-greenroom67-0645/mogwa6-7-facing.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "mogwa6-7-facing.png",
+          "capture_time": "2026-10-27T21:50:00.347Z",
+          "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B46%EA%B8%B8%207?c=18.00,0,0,0,adh&p=V0IGAGooHp77EAU518c1CQ,-91.7,13.82,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "mogwa6-7-map.png",
+          "capture_time": "2026-10-27T21:46:48.363Z",
+          "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B46%EA%B8%B8%207?c=18.00,0,0,0,dh",
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/korea-greenroom67-0645/mogwa6-7-observation.jsonl",
+        "identified/korea-greenroom67-0645/mogwa6-7-visual-note.jsonl",
+        "identified/korea-greenroom67-0645/mogwa6-7-facing.png",
+        "identified/korea-greenroom67-0645/mogwa6-7-map.png",
+        "identified/korea-greenroom67-0645/mogwa6-7-gis.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/korea-greenroom67-0645/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/98a0ad4a7275695d2b69a512fd0d55692160950a43ac736c1d93ff26a4f60b1b.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "V0IGAGooHp77EAU518c1CQ",
+    "model_edge": [
+      5,
+      6
+    ],
+    "model_edge_error_m": 5.828037507162891e-10,
+    "model_width_m": 9.72878525956602,
+    "model_height_m": 6.2,
+    "model_levels": 2
+  },
+  {
+    "id": "NG-RAEMIAN-C-13319-provisional",
+    "status": "candidate_with_manual_matching_review",
+    "name": "래미안타운 C동",
+    "address": "세종 조치원읍 모과나무5길 18",
+    "parcel": "서창리 133-19",
+    "official_building_id": null,
+    "official_building_id_candidate": "2001225475713451501000000000",
+    "official_building_id_A19": "20277",
+    "official_building_id_candidate_A19": "20277",
+    "source_declared_status": "individual_C_sign_map_unique_gis_partial_wall_review",
+    "source_declared_status_key": "raemian18-observation.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": null,
+    "official_floor_count": 3,
+    "official_height_m": 10.4,
+    "official_height_source_value": 10.4,
+    "identity_basis": "지도 모과나무5길18 서창133-19 선택 개별 동은 B동16 동쪽, 7길 서쪽. 사진 C동과 B동 관계 및 단일 GIS Polygon 북측 장변을 수동 정합. 14·16은 별동이며 동일 취급 금지. 전경 붉은 벽돌 끝 C동 문자, 뒤 별도 B동. C동의 도로측 긴 창벽·실외기·방범창. 18 번호와 주거문 미관측, 모과나무7길 9는 도로안내판. 전선 및 상하 프레임 밖, 옥상면·후면 불명.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "모과나무5길 측 C동의 관측 창벽만. 7길측 C동 명판 단부·주거문 방향·사진 총층수·옥상면·후면·전체 모서리는 확정 금지.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 354.68765138592437,
+    "front_normal_deg": 354.68765138592437,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "GIS 7→0 실제 북측 장변, 위도 cos 보정 좌측 외향법선. 사진-지도 수동정합. 모과나무5길 측 C동의 관측 창벽만. 7길측 C동 명판 단부·주거문 방향·사진 총층수·옥상면·후면·전체 모서리는 확정 금지.",
+    "source_previous_normal_candidate_deg": 354.69,
+    "selected_edge_coordinates": [
+      [
+        127.28545537129385,
+        36.60722579494772
+      ],
+      [
+        127.28559880199569,
+        36.60723650099495
+      ]
+    ],
+    "unselected_source_gis_features": [],
+    "computed_edge_bearing_deg": 84.68765138592437,
+    "computed_outward_normal_deg": 354.68765138592437,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "전경 붉은 벽돌 끝 C동 문자, 뒤 별도 B동. C동의 도로측 긴 창벽·실외기·방범창. 18 번호와 주거문 미관측, 모과나무7길 9는 도로안내판. 전선 및 상하 프레임 밖, 옥상면·후면 불명.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "raemian18-facing.png",
+    "image_files": [
+      "raemian18-facing.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T22:06:57.896Z",
+    "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B45%EA%B8%B8%2018?c=18.00,0,0,0,adh&p=4X11myl5GIf5kW1g1MZsKw,-91.7,13.82,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "raemian18-facing.png",
+        "capture_time": "2026-10-27T22:06:57.896Z",
+        "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B45%EA%B8%B8%2018?c=18.00,0,0,0,adh&p=4X11myl5GIf5kW1g1MZsKw,-91.7,13.82,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "raemian18-map.png",
+        "capture_time": "2026-10-27T21:58:32.736Z",
+        "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B45%EA%B8%B8%2018?c=18.00,0,0,0,dh",
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "raemian18-map.png",
+    "geometry_evidence": "raemian18-gis.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_RrjGBIc2rMbxbjCe/artifacts/nongsim/raemian18-observation.jsonl",
+    "independent_review_file": "review-raemian18.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "individual_C_sign_map_unique_gis_partial_wall_review",
+      "source_declared_status_key": "raemian18-observation.jsonl.status",
+      "source_facade_status": "individual_C_sign_map_unique_gis_partial_wall_review",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "individual_C_sign_map_unique_gis_partial_wall_review"
+        },
+        "source_facade_metadata": {
+          "status": "individual_C_sign_map_unique_gis_partial_wall_review"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "모과나무5길 측 C동의 관측 창벽만. 7길측 C동 명판 단부·주거문 방향·사진 총층수·옥상면·후면·전체 모서리는 확정 금지.",
+      "source_review_file": "review-raemian18.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/korea-raemian18-0708/review-raemian18.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "2001225475713451501000000000",
+      "candidate_A19": "20277",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.28545537129385,
+          36.60722579494772
+        ],
+        [
+          127.28559880199569,
+          36.60723650099495
+        ]
+      ],
+      "outward_normal_deg": 354.68765138592437,
+      "adopted_normal_deg": 354.68765138592437,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/korea-raemian18-0708/raemian18-facing.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "raemian18-facing.png",
+          "capture_time": "2026-10-27T22:06:57.896Z",
+          "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B45%EA%B8%B8%2018?c=18.00,0,0,0,adh&p=4X11myl5GIf5kW1g1MZsKw,-91.7,13.82,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "raemian18-map.png",
+          "capture_time": "2026-10-27T21:58:32.736Z",
+          "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B45%EA%B8%B8%2018?c=18.00,0,0,0,dh",
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/korea-raemian18-0708/raemian18-observation.jsonl",
+        "identified/korea-raemian18-0708/raemian18-visual-note.jsonl",
+        "identified/korea-raemian18-0708/raemian18-facing.png",
+        "identified/korea-raemian18-0708/raemian18-map.png",
+        "identified/korea-raemian18-0708/raemian18-gis.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/korea-raemian18-0708/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/44a4972a39669b8714f5f0849fb5af7c4a2f4439bf05157f12b70340e3892574.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "4X11myl5GIf5kW1g1MZsKw",
+    "model_edge": [
+      0,
+      1
+    ],
+    "model_edge_error_m": 1.5133991837501526e-09,
+    "model_width_m": 12.887356058011061,
+    "model_height_m": 10.4,
+    "model_levels": 3
+  },
+  {
+    "id": "NG-RAEMIAN-13321-provisional",
+    "status": "candidate_with_manual_matching_review",
+    "name": "래미안타운 (모과나무7길 9)",
+    "address": "세종 조치원읍 모과나무7길 9",
+    "parcel": "서창리 133-21",
+    "official_building_id": null,
+    "official_building_id_candidate": "2001225475853451305800000000",
+    "official_building_id_A19": "23240",
+    "official_building_id_candidate_A19": "23240",
+    "source_declared_status": "address_sign_unique_gis_partial_wall_coordinator_review",
+    "source_declared_status_key": "raemian7-9-observation.jsonl.status",
+    "candidate_state_preserved": true,
+    "photo_map_matching_method": "manual",
+    "legal_register_checked_in_this_investigation": false,
+    "field_survey_performed": false,
+    "official_building_id_type": "AL_D010 A1;주소·사진표지·지도·개별형상수동대응,대장확인·현장실측확정아님",
+    "official_gis_building_label": null,
+    "official_floor_count": 3,
+    "official_height_m": 9.15,
+    "official_height_source_value": 9.15,
+    "identity_basis": "지도 모과나무7길9 서창133-21 선택 본체, 북측 C동18·서쪽 D동9-1과 개별 분리. 단일 GIS Polygon 동쪽 2→3 변과 사진 래미안 명판벽 수동 정합, GIS A25 공란. 붉은 벽돌 동측 세로 래미안과 유리 입구 옆 작은 9판, 창·실외기·우편함. 사진의 문은 후퇴부에 있어 문짝 방향 불명. 상단·좌우 전체 경계 밖, 옥상면·후면 미관측.",
+    "observed_plane_role": "observed_wall_limited_to_independent_review_scope",
+    "observed_plane_scope": "모과나무7길측 래미안 이름이 보이는 동측 부분벽만. 후퇴 주거문 기능·문짝 방향·사진 총층수·옥상면·후면·모서리 미확정.",
+    "primary_entrance_exclusivity_verified": false,
+    "front_direction_deg": 84.26696417709331,
+    "front_normal_deg": 84.26696417709331,
+    "front_direction_uncertainty_deg": 20,
+    "front_normal_uncertainty_deg": 20,
+    "front_direction_basis": "GIS 2→3 동단 실제 외곽변 위도 cos 보정 좌측 외향 법선; 관측 명판벽과 수동 정합, 후퇴 문짝 방향 아님. 모과나무7길측 래미안 이름이 보이는 동측 부분벽만. 후퇴 주거문 기능·문짝 방향·사진 총층수·옥상면·후면·모서리 미확정.",
+    "source_previous_normal_candidate_deg": 84.27,
+    "selected_edge_coordinates": [
+      [
+        127.28563230620742,
+        36.60703710868485
+      ],
+      [
+        127.285639212302,
+        36.60698188885541
+      ]
+    ],
+    "unselected_source_gis_features": [],
+    "computed_edge_bearing_deg": 174.2669641770933,
+    "computed_outward_normal_deg": 84.26696417709331,
+    "outward_normal_polygon_winding_verified": true,
+    "facade": "붉은 벽돌 동측 세로 래미안과 유리 입구 옆 작은 9판, 창·실외기·우편함. 사진의 문은 후퇴부에 있어 문짝 방향 불명. 상단·좌우 전체 경계 밖, 옥상면·후면 미관측.",
+    "total_storeys_observed": null,
+    "roof": "옥상상면미확인",
+    "unobserved_sides": "옥상면·후면·가린외곽·검토범위밖입면",
+    "facade_corners_px": {
+      "TL": null,
+      "TR": null,
+      "BR": null,
+      "BL": null
+    },
+    "image_file": "raemian7-9-facing.png",
+    "image_files": [
+      "raemian7-9-facing.png"
+    ],
+    "image_width": 2880,
+    "image_height": 1800,
+    "capture_time": "2026-10-27T22:20:48.520Z",
+    "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B47%EA%B8%B8%209?c=18.00,0,0,0,adh&p=xN7tITPN-4Qt52liH__GQg,-91.7,22.08,80,Float",
+    "imagery_month": "2025-04",
+    "original_image_provenance": {
+      "view": {
+        "file": "raemian7-9-facing.png",
+        "capture_time": "2026-10-27T22:20:48.520Z",
+        "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B47%EA%B8%B8%209?c=18.00,0,0,0,adh&p=xN7tITPN-4Qt52liH__GQg,-91.7,22.08,80,Float",
+        "width": 2880,
+        "height": 1800
+      },
+      "map": {
+        "file": "raemian7-9-map.png",
+        "capture_time": "2026-10-27T22:17:32.415Z",
+        "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B47%EA%B8%B8%209?c=18.00,0,0,0,dh",
+        "width": 2880,
+        "height": 1800
+      }
+    },
+    "map_evidence": "raemian7-9-map.png",
+    "geometry_evidence": "raemian7-9-gis.geojson",
+    "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_RrjGBIc2rMbxbjCe/artifacts/nongsim/raemian7-9-observation.jsonl",
+    "independent_review_file": "review-raemian79.json",
+    "independent_reviewer": "VnE9N6OdupT1YsdX",
+    "independent_review_model": "openai-codex/gpt-6.1-terra",
+    "independent_review_decision": "usable_matched_facade",
+    "scope_status": "entire_footprint_within_requested_bbox",
+    "coverage": "partially_observed",
+    "texture_use": "observed_wall_reference_only_no_automatic_rectification",
+    "metadata_version": 2,
+    "original_candidate_state": {
+      "preserved": true,
+      "source_declared_status": "address_sign_unique_gis_partial_wall_coordinator_review",
+      "source_declared_status_key": "raemian7-9-observation.jsonl.status",
+      "source_facade_status": "address_sign_unique_gis_partial_wall_coordinator_review",
+      "source_status_fields": {
+        "source_metadata": {
+          "status": "address_sign_unique_gis_partial_wall_coordinator_review"
+        },
+        "source_facade_metadata": {
+          "status": "address_sign_unique_gis_partial_wall_coordinator_review"
+        }
+      },
+      "hold_active_when_staging_version": false,
+      "previous_hold_reason": null
+    },
+    "matching_review_file": "matching_review.v2.json",
+    "matching_review": {
+      "decision": "usable_matched_facade",
+      "method": "independent_photo_map_GIS_manual_correspondence",
+      "scope": "모과나무7길측 래미안 이름이 보이는 동측 부분벽만. 후퇴 주거문 기능·문짝 방향·사진 총층수·옥상면·후면·모서리 미확정.",
+      "source_review_file": "review-raemian79.json",
+      "source_review_file_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/identified/korea-raemian79-0718/review-raemian79.json",
+      "imagery_month": "2025-04",
+      "candidate_A1": "2001225475853451305800000000",
+      "candidate_A19": "23240",
+      "selected_gis_edge_lon_lat": [
+        [
+          127.28563230620742,
+          36.60703710868485
+        ],
+        [
+          127.285639212302,
+          36.60698188885541
+        ]
+      ],
+      "outward_normal_deg": 84.26696417709331,
+      "adopted_normal_deg": 84.26696417709331,
+      "matching_uncertainty_deg": 20,
+      "horizontal_matching_uncertainty_m": null,
+      "photos_root_relative": [
+        "identified/korea-raemian79-0718/raemian7-9-facing.png"
+      ],
+      "source_captures": {
+        "view": {
+          "file": "raemian7-9-facing.png",
+          "capture_time": "2026-10-27T22:20:48.520Z",
+          "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B47%EA%B8%B8%209?c=18.00,0,0,0,adh&p=xN7tITPN-4Qt52liH__GQg,-91.7,22.08,80,Float",
+          "width": 2880,
+          "height": 1800
+        },
+        "map": {
+          "file": "raemian7-9-map.png",
+          "capture_time": "2026-10-27T22:17:32.415Z",
+          "pano_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%20%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D%20%EB%AA%A8%EA%B3%BC%EB%82%98%EB%AC%B47%EA%B8%B8%209?c=18.00,0,0,0,dh",
+          "width": 2880,
+          "height": 1800
+        }
+      },
+      "source_files_root_relative": [
+        "identified/korea-raemian79-0718/raemian7-9-observation.jsonl",
+        "identified/korea-raemian79-0718/raemian7-9-visual-note.jsonl",
+        "identified/korea-raemian79-0718/raemian7-9-facing.png",
+        "identified/korea-raemian79-0718/raemian7-9-map.png",
+        "identified/korea-raemian79-0718/raemian7-9-gis.geojson"
+      ],
+      "legal_registry_confirmation": false,
+      "field_survey_confirmation": false,
+      "candidate_status_preserved": true
+    },
+    "source_file": "identified/korea-raemian79-0718/facade_observations.v2.jsonl",
+    "local_image": "data/raw/aside/overnight/objects/9b835181a08eb9d579497068e7317ebab00e8a0161e599967b09aaa1f91f8aaa.png",
+    "image_integrity_status": "available imported bytes preserved by hash; screenshot authenticity relies on recorded provenance",
+    "pano_id": "xN7tITPN-4Qt52liH__GQg",
+    "model_edge": [
+      5,
+      6
+    ],
+    "model_edge_error_m": 1.7462298274040222e-09,
+    "model_width_m": 6.15888188362546,
+    "model_height_m": 9.15,
+    "model_levels": 3
+  }
+]

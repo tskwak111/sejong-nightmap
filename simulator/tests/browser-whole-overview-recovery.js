@@ -1,0 +1,11 @@
+async page => {
+ const ready=id=>page.waitForFunction(id=>window.nightmapDebug?.regionId===id&&document.body.dataset.calculating==='false'&&document.querySelector('#loading').hidden,id,{timeout:60000});
+ const assert=(ok,m)=>{if(!ok)throw Error(m);};await page.reload();await page.waitForFunction(()=>window.nightmapDebug&&document.body.dataset.calculating==='false');await page.locator('#regions button[data-id="all"]').click();await ready('all');
+ await page.route('**/all-overview.glb',route=>route.abort());await page.locator('#overview3DView').click();await ready('all');assert(await page.locator('#analysisMap').isVisible(),'missing model broke2D fallback');assert(await page.locator('#enabled').isEnabled(),'model failure left controls disabled');await page.unroute('**/all-overview.glb');
+ await page.route('**/all-overview.glb',async route=>{await new Promise(r=>setTimeout(r,600));await route.continue();});await page.locator('#overview3DView').click();await page.locator('#regions button[data-id="demo"]').click();await ready('demo');await page.waitForTimeout(1200);assert(await page.evaluate(()=>nightmapDebug.regionId==='demo'),'stale global load replaced detailed region');await page.unroute('**/all-overview.glb');
+ await page.locator('#regions button[data-id="all"]').click();await ready('all');await page.locator('#overview3DView').click();await ready('all');await page.locator('#orbitView').click();await page.waitForTimeout(700);
+ const bounds=await page.evaluate(()=>nightmapDebug.wholeOverview.projectedBounds);assert(bounds.every(p=>Math.abs(p[0])<1&&Math.abs(p[1])<1&&p[2]>-1&&p[2]<1),'full extent is cropped');
+ await page.screenshot({path:'/Users/ss020/Dev/한두리/output/lighting_controls_20261029/whole-overview-3d.png'});
+ await page.setViewportSize({width:390,height:844});await page.waitForTimeout(400);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'mobile overflow');await page.locator('#overview3DView').click();await ready('all');assert(await page.locator('#analysisMap').isVisible(),'mobile cannot return2D');await page.setViewportSize({width:1600,height:1000});
+ await page.locator('#regions button[data-id="demo"]').click();await ready('demo');return {missingAssetFallback:true,staleLoadDiscarded:true,allBoundsFit:true,mobileToggle:true};
+}

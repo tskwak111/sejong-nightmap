@@ -1,0 +1,504 @@
+{
+  "version": 1,
+  "reviewed_at": "2026-10-29T11:16:17.574217+09:00",
+  "evidence_receipt": "data/raw/map_verification/ku_parking_20261029/receipt.json",
+  "entries": [
+    {
+      "official_id": "2000225718953454378600000000",
+      "action": "exclude_current",
+      "reason": "No corresponding roof/body in NAVER satellite and Kakao latest/2025-selected aerial views; location occupied by front parking/road/landscaping.",
+      "status": "map_observed_absent_not_demolition_date_verified",
+      "source_record_retained": true,
+      "center_xy": [
+        70.56716173924777,
+        -526.6796581142698
+      ],
+      "source_height_m": 4.0
+    },
+    {
+      "official_id": "0000225801513454324300000000",
+      "action": "exclude_current",
+      "reason": "No corresponding roof/body in NAVER satellite and Kakao latest/2025-selected aerial views; location occupied by front parking/road/landscaping.",
+      "status": "map_observed_absent_not_demolition_date_verified",
+      "source_record_retained": true,
+      "center_xy": [
+        153.1340893214807,
+        -532.0913235254993
+      ],
+      "source_height_m": null
+    },
+    {
+      "official_id": "0000225791503454314400000000",
+      "action": "exclude_current",
+      "reason": "No corresponding roof/body in NAVER satellite and Kakao latest/2025-selected aerial views; location occupied by front parking/road/landscaping.",
+      "status": "map_observed_absent_not_demolition_date_verified",
+      "source_record_retained": true,
+      "center_xy": [
+        143.1045386447684,
+        -533.0824742444966
+      ],
+      "source_height_m": null
+    },
+    {
+      "official_id": "0000225750523454163100000000",
+      "action": "exclude_current",
+      "reason": "No corresponding roof/body in NAVER satellite and Kakao latest/2025-selected aerial views; location occupied by front parking/road/landscaping.",
+      "status": "map_observed_absent_not_demolition_date_verified",
+      "source_record_retained": true,
+      "center_xy": [
+        102.14166022268782,
+        -548.2280075650779
+      ],
+      "source_height_m": null
+    },
+    {
+      "official_id": "0000225774653454357400000000",
+      "action": "exclude_current",
+      "reason": "No corresponding roof/body in NAVER satellite and Kakao latest/2025-selected aerial views; location occupied by front parking/road/landscaping.",
+      "status": "map_observed_absent_not_demolition_date_verified",
+      "source_record_retained": true,
+      "center_xy": [
+        126.32456729462402,
+        -528.8417677500984
+      ],
+      "source_height_m": null
+    },
+    {
+      "official_id": "0000225768383454396400000000",
+      "action": "exclude_current",
+      "reason": "No corresponding roof/body in NAVER satellite and Kakao latest/2025-selected aerial views; location occupied by front parking/road/landscaping.",
+      "status": "map_observed_absent_not_demolition_date_verified",
+      "source_record_retained": true,
+      "center_xy": [
+        119.95860100280113,
+        -524.8373969185341
+      ],
+      "source_height_m": null
+    },
+    {
+      "official_id": "0000225748713454026600000000",
+      "action": "exclude_current",
+      "reason": "No corresponding roof/body in NAVER satellite and Kakao latest/2025-selected aerial views; location occupied by front parking/road/landscaping.",
+      "status": "map_observed_absent_not_demolition_date_verified",
+      "source_record_retained": true,
+      "center_xy": [
+        100.30061700385376,
+        -562.00043745531
+      ],
+      "source_height_m": null
+    },
+    {
+      "official_id": "0000225695533454211000000000",
+      "action": "exclude_current",
+      "reason": "No corresponding roof/body in NAVER satellite and Kakao latest/2025-selected aerial views; location occupied by front parking/road/landscaping.",
+      "status": "map_observed_absent_not_demolition_date_verified",
+      "source_record_retained": true,
+      "center_xy": [
+        47.14237061233732,
+        -543.419904954324
+      ],
+      "source_height_m": 9.7
+    },
+    {
+      "official_id": "0000225759593454335400000000",
+      "action": "exclude_current",
+      "reason": "No corresponding roof/body in NAVER satellite and Kakao latest/2025-selected aerial views; location occupied by front parking/road/landscaping.",
+      "status": "map_observed_absent_not_demolition_date_verified",
+      "source_record_retained": true,
+      "center_xy": [
+        120.43887942348097,
+        -532.1447717065166
+      ],
+      "source_height_m": 4.2
+    },
+    {
+      "official_id": "0000225819093454287600000000",
+      "action": "exclude_current",
+      "reason": "No corresponding roof/body in NAVER satellite and Kakao latest/2025-selected aerial views; location occupied by front parking/road/landscaping.",
+      "status": "map_observed_absent_not_demolition_date_verified",
+      "source_record_retained": true,
+      "center_xy": [
+        170.69433916951454,
+        -535.7340227642853
+      ],
+      "source_height_m": 4.2
+    },
+    {
+      "official_id": "0000225755073454232900000000",
+      "action": "exclude_current",
+      "reason": "No corresponding roof/body in NAVER satellite and Kakao latest/2025-selected aerial views; location occupied by front parking/road/landscaping.",
+      "status": "map_observed_absent_not_demolition_date_verified",
+      "source_record_retained": true,
+      "center_xy": [
+        94.33243747723404,
+        -539.112389958027
+      ],
+      "source_height_m": 7.6
+    },
+    {
+      "official_id": "1985225535893452265500000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Visible external road and open ground/cropland across NAVER/Kakao reference imagery conflict with this source-position mass. Original physical ID/relocation/current legal presence and exact boundary remain unresolved; this is not a demolition finding.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "2025-04 NAVER",
+        "2023-03 Kakao"
+      ],
+      "center_xy": [
+        -112.52228528023505,
+        -738.4370040146168
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261031/source-position-review/admission-receipt.json"
+    },
+    {
+      "official_id": "1947225833723451873200000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Visible external road and open ground/cropland across NAVER/Kakao reference imagery conflict with this source-position mass. Original physical ID/relocation/current legal presence and exact boundary remain unresolved; this is not a demolition finding.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "2025-04 NAVER",
+        "2025-09 Kakao"
+      ],
+      "center_xy": [
+        185.3490773012452,
+        -777.1500555803068
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261031/source-position-review/admission-receipt.json"
+    },
+    {
+      "official_id": "2003225794863472432800000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus map registration places this source ring in open paved yard in NAVER aerial imagery; Kakao context and two NAVER2025-04 street stations corroborate the yard/neighbor separation. Exact physical/source ID, current legal presence and demolition date remain unresolved. Do not move the record onto the northern roof.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER satellite (date unknown)",
+        "Kakao satellite (date unknown)",
+        "2025-04 NAVER street context"
+      ],
+      "center_xy": [
+        146.43831854784548,
+        1278.76952474867
+      ],
+      "source_height_m": 7.3,
+      "evidence_receipt": "output/reality_alignment_20261031/batch29-integration/admission-receipt.json"
+    },
+    {
+      "official_id": "2003225806893472263400000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus map registration places this source ring in open paved yard in NAVER aerial imagery; Kakao context and two NAVER2025-04 street stations corroborate the yard/neighbor separation. Exact physical/source ID, current legal presence and demolition date remain unresolved. Do not move the record onto the northern roof.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER satellite (date unknown)",
+        "Kakao satellite (date unknown)",
+        "2025-04 NAVER street context"
+      ],
+      "center_xy": [
+        158.40740972241557,
+        1262.1378321926459
+      ],
+      "source_height_m": 7.2,
+      "evidence_receipt": "output/reality_alignment_20261031/batch29-integration/admission-receipt.json"
+    },
+    {
+      "official_id": "2003225794363472285500000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus map registration places this source ring in open paved yard in NAVER aerial imagery; Kakao context and two NAVER2025-04 street stations corroborate the yard/neighbor separation. Exact physical/source ID, current legal presence and demolition date remain unresolved. Do not move the record onto the northern roof.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER satellite (date unknown)",
+        "Kakao satellite (date unknown)",
+        "2025-04 NAVER street context"
+      ],
+      "center_xy": [
+        145.94291221489883,
+        1264.154123299988
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261031/batch30-pavement/admission-receipt.json"
+    },
+    {
+      "official_id": "1942225526183461530900000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Three-focus approximate map-frame registration places source ring in open earth lot; southern NAVER2025-04 station corroborates visible ground between retained houses while northern station is occluded. Root conditional source-position display/occlusion hold only. Exact legal/physical source ID, current presence, ground/parcel boundary and demolition date remain unknown. Do not move source onto a neighboring roof.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER3focus satellite frames (imagery date unknown)",
+        "2025-04 NAVER southern street context; northern occluded"
+      ],
+      "center_xy": [
+        -122.22319916998296,
+        188.51566887978697
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch32-integration/admission-receipt.json"
+    },
+    {
+      "official_id": "0000225760263449539500000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed drive/parking edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        111.79456355389237,
+        -1009.3640666275169
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch33-integration/admission-receipt.json"
+    },
+    {
+      "official_id": "0000225757813449524100000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed drive/parking edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        109.42169671524094,
+        -1012.1175556546077
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch33-integration/admission-receipt.json"
+    },
+    {
+      "official_id": "0000225756513449632800000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed drive/parking edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        108.12842615123014,
+        -1001.2146544564166
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch33-integration/admission-receipt.json"
+    },
+    {
+      "official_id": "0000225750883449719100000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed drive/parking edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        102.49638465410702,
+        -992.722303291026
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch33-integration/admission-receipt.json"
+    },
+    {
+      "official_id": "0000225751893449793400000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed drive/parking edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        103.45856009615335,
+        -984.8793288450979
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch33-integration/admission-receipt.json"
+    },
+    {
+      "official_id": "1984225750333449598700000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed drive/parking edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        101.9400926965678,
+        -1004.6547266032139
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch33-integration/admission-receipt.json"
+    },
+    {
+      "official_id": "0000225757913449700600000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed drive/parking edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        110.2139077937916,
+        -992.4371967377665
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch33-integration/admission-receipt.json"
+    },
+    {
+      "official_id": "0000225753393449483500000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed drive/parking edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        105.2056145030254,
+        -1016.4745622719056
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch33-integration/admission-receipt.json"
+    },
+    {
+      "official_id": "0000225747383449748100000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed road/curb edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        98.99605032030551,
+        -989.7068802826107
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch34-review/admission-receipt.json"
+    },
+    {
+      "official_id": "0000225746613449701100000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed road/curb edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        98.22986648587961,
+        -994.4398581953428
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch34-review/admission-receipt.json"
+    },
+    {
+      "official_id": "0000225749883449436900000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed road/curb edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        101.4552362883399,
+        -1020.9216175286565
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch34-review/admission-receipt.json"
+    },
+    {
+      "official_id": "0000225746073449507600000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Two-focus approximate map-frame registration with22independent matching patches locates this complete source ring on unroofed road/curb edge. Two April2025public views show exposed earth/grass across that area; individual foreground portions are vehicle-occluded; aerialdate unknown. Conditional source-position display/occlusion hold only; sourceID, current legal existence, demolition and exact field boundary unknown. Do not move onto a neighboring roof or snap roads.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "reference_imagery": [
+        "NAVER2exactfocus aerials (date unknown): unroofed parking/drive ground",
+        "NAVER2independent2025-04west public stations: earth/grass and drive strips"
+      ],
+      "center_xy": [
+        97.65512895167298,
+        -1013.7857667570643
+      ],
+      "source_height_m": null,
+      "evidence_receipt": "output/reality_alignment_20261101/batch34-review/admission-receipt.json"
+    },
+    {
+      "official_id": "1958225950273451989600000000",
+      "action": "withhold_source_position_mass",
+      "status": "source_position_conflicts_with_reference_imagery_physical_identity_unresolved",
+      "reason": "Conditional source-position mass hold for one31.367m2record, not physical absence, demolition, legalID match or measured boundary. Two approximate registered aerials locate this narrow ring over road/forecourt; twoApril2025street stations show open paved junction in that area. Keep source shape/archive and public-security-91 coordinate/head pose; do not substitute nearby larger grey building or infer physical124identity.",
+      "source_record_retained": true,
+      "physical_identity_confirmed": false,
+      "current_physical_absence_verified": false,
+      "center_xy": [
+        302.11328554137015,
+        -765.2147798788792
+      ],
+      "source_height_m": null,
+      "source_display_height_assumption_m": 4.2,
+      "evidence_receipt": "output/reality_alignment_20261101/batch37-integration/admission-receipt.json",
+      "reference_imagery": [
+        "2NAVERaerials, date unknown,16independentmatchingpatches",
+        "2NAVERindependentApril2025streetstations; vehiclepartlyoccludesfrontage"
+      ]
+    }
+  ]
+}

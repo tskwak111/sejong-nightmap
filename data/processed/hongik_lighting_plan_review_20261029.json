@@ -1,0 +1,38 @@
+{
+  "reviewed_at": "2026-10-29T05:32:19.830653+09:00",
+  "source_receipt": "data/raw/public/hongik_road_20230119/receipt.json",
+  "source_page": "https://snh.hongik.ac.kr/snh/sub/0404.do?articleNo=101537&mode=view",
+  "publication_date": "2023-01-19",
+  "project": "홍익대학교 세종캠퍼스 도로포장공사 1차분",
+  "findings": [
+    {
+      "type": "planned_work_quantity",
+      "slide": 3,
+      "source_file": "construction_plan_54115.pptx",
+      "quantity": 40,
+      "unit": "개소",
+      "category": "전기공사 (가로등)",
+      "status": "2023 construction plan, not as-built inventory or current operation confirmation"
+    }
+  ],
+  "visual_review": [
+    {
+      "slide": 4,
+      "embedded_image": "ppt/media/image7.png",
+      "finding": "Road No.1 ancillary plan screenshot; no admitted light symbol legend, georeference or lamp height."
+    },
+    {
+      "slide": 5,
+      "embedded_image": "ppt/media/image8.png",
+      "finding": "Parking/road plan screenshot around dormitory/gym/A building; no admitted fixture coordinates or dimensions."
+    }
+  ],
+  "height_evidence": "No usable luminaire-center or pole-top height in inspected text and location screenshots. Contractor HWP public HTML and review HWPX contain no applicable absolute lamp dimension.",
+  "admission": {
+    "new_facility_positions": 0,
+    "new_absolute_heights": 0,
+    "geometry_changed": false,
+    "reason": "A planned quantity and civil plan do not identify existing modeled light IDs, installed positions, as-built completion, heights or current on/off."
+  },
+  "use": "Further evidence of campus source-coverage limitations; never interpret zero registered direct-light baseline as actual campus darkness. No generic poles filled into the scene."
+}

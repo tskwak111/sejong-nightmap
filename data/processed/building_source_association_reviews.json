@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "scope": "Specific recorded source-record/physical-building association holds; not a full building census",
+  "reviews": [
+    {
+      "buildingId": "1982225302633454227300000000",
+      "sourceName": "문화융합관",
+      "sourceHeightM": 12.65,
+      "sourceFloors": 3,
+      "status": "source_building_association_unresolved",
+      "physicalIdentityConfirmed": false,
+      "heightFieldMeasured": false,
+      "sourceGeometrySha256": "6a6c770708057357145328ee023577ff9ae2a2f2e0fa699195f026f60b2d067e",
+      "sourceRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch16/1982225302633454227300000000/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch16/receipt.json",
+      "importerCheck": "output/reality_alignment_20261031/batch16-culture-source-check.json",
+      "importerCheckSha256": "27c119b4aba36650eb3f40df30811477692f6cb9325eaa470f7680fbee567953",
+      "description": "이 원본 도형 부근의 지도·거리뷰에는 약학대학 연구실험동 표기가 있습니다. 이름·실제 건물·경계·높이의 연결은 미확인이며, 원본 이름이나 높이를 주변 건물에 옮겨 적용하지 않았습니다.",
+      "photos": [
+        {
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch16/1982225302633454227300000000/originals/naver-Ajc-south-lab-sign.png",
+          "url": "https://map.naver.com/p/entry/coordinates/3zuucc,2A7TJ4?c=19.00,0,0,0,adh&p=AjcAVGJkDlCLDT9WRCYp6w,-10,12,80,Float",
+          "month": "2025-04",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "buildingId": "2002225495553452007400000000",
+      "sourceName": "",
+      "sourceAddress": "세종특별자치시  조치원읍 서창리 239-1",
+      "sourceHeightM": null,
+      "sourceFloors": 0,
+      "displayAssumedHeightM": 4.2,
+      "status": "source_building_or_canopy_association_unresolved",
+      "physicalIdentityConfirmed": false,
+      "heightFieldMeasured": false,
+      "sourceGeometrySha256": "f9307c55a13215858249dde2a2ccf816671382eaa4b997f46b24b526994e64f3",
+      "sourceRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch20/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch20/receipt.json",
+      "sourceTargets": "data/raw/aside/overnight/reality-alignment-20261031/batch20/source-targets.json",
+      "captureMetadata": "data/raw/aside/overnight/reality-alignment-20261031/batch20/capture-metadata.json",
+      "sourceSnapshotCheck": "output/reality_alignment_20261031/batch20-integration/source-snapshot-check.json",
+      "sourceSnapshotCheckSha256": "a9737e15a39b8c6caf7199f8a84201df480f727ba52190c0e84de0f862b40f02",
+      "description": "해송타운 두 동 사이 40.93㎡ 원본 도형입니다. NAVER 2025-04·Kakao 2025-09에서 얇은 차양과 그 아래 차량·열린 공간은 보이지만, 이 원본 ID·전체 경계·양 동과의 접합은 미확인입니다. 현재 4.2m 고체 표시를 차양 실측으로 해석할 수 없으며, 가린다는 이유로 삭제하거나 낮추지 않았습니다.",
+      "photos": [
+        {
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch20/originals/naver-kBQ-northeast-gap.png",
+          "url": "https://map.naver.com/p/entry/coordinates/3zuA5v,2A7OlU?c=19.00,0,0,2,adh&p=kBQMKdosoHo4dds6qwtZ-w,-155,5,80,Float",
+          "month": "2025-04",
+          "provider": "NAVER"
+        },
+        {
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch20/originals/kakao-west-gap.png",
+          "url": "https://map.kakao.com/?panoid=1201520551&pan=90&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=563885.0&urlY=863778.0",
+          "month": "2025-09",
+          "provider": "Kakao"
+        }
+      ]
+    },
+    {
+      "schema": "batch32-building-association-v1",
+      "buildingId": "1995225786253459921300000000",
+      "sourceName": "",
+      "sourceAddress": "세종특별자치시  조치원읍 신안리 383-14",
+      "sourceHeightM": 4.7,
+      "sourceFloors": 1,
+      "status": "source_wall_roof_road_association_unresolved",
+      "physicalIdentityConfirmed": false,
+      "heightFieldMeasured": false,
+      "sourceGeometrySha256": "79309607ddb64f8c2966582f1c8e0c87a2414410ac61f4c5a44cedd5f2581f8e",
+      "sourceRecord": "data/raw/aside/overnight/reality-alignment-20261031/batch32/findings.json",
+      "sourceReceipt": "data/raw/aside/overnight/reality-alignment-20261031/batch32/receipt.json",
+      "sourceTargets": "data/raw/aside/overnight/reality-alignment-20261031/batch32/input.json",
+      "sourceOriginalCheck": "output/reality_alignment_20261101/batch32-review/source-original-validation.json",
+      "sourceOriginalCheckSha256": "9b2186e822b0d58a0b5df5e96a0a01c333b19b41708b775f6cfa9c716da7c640",
+      "mapRegistration": "output/reality_alignment_20261101/batch32-review/map-registration.json",
+      "mapRegistrationSha256": "4c81a726cb299a127661f0c0633db6b90bb9ca93f933111c66b8cb46a39997ee",
+      "description": "지도 정합에서 이 137.782㎡ 원본 도형이 세탁소 후보 지붕 일부와 도로·앞마당에 걸쳐 보입니다. NAVER 2025-04 사진의 건물과 이 공식 ID·실제 벽·처마 경계의 대응은 미확인입니다. 원본 높이 4.7m와 도형은 보존했으며 세탁소의 실측 높이로 확정하거나 도로에 맞춰 잘라내지 않았습니다. 로딩되지 않은 위성 화면 1장은 제외하고 새 화면으로 대조했습니다.",
+      "photos": [
+        {
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch32/B/originals/naver-station1.png",
+          "url": "https://map.naver.com/p/entry/coordinates/3zuJK8,2A889O?c=19.00,0,0,2,adh&p=JVVfVPiz85UFGOzR-30lcg,-135,10,80,Float",
+          "month": "2025-04",
+          "provider": "NAVER"
+        },
+        {
+          "file": "data/raw/aside/overnight/reality-alignment-20261031/batch32/B/originals/naver-station2.png",
+          "url": "https://map.naver.com/p/entry/coordinates/3zuJK8,2A889O?c=19.00,0,0,2,adh&p=1EPDNxJapUlcuayNUzieSQ,45,10,80,Float",
+          "month": "2025-04",
+          "provider": "NAVER"
+        }
+      ]
+    }
+  ]
+}

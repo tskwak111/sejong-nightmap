@@ -1,0 +1,76 @@
+{
+  "building_records": 2606,
+  "building_parts": 2606,
+  "height_records": 765,
+  "missing_height": 1841,
+  "courtyards": 1,
+  "triangulated_roofs": 765,
+  "invalid_geometry_skipped": [],
+  "light_rows": 396,
+  "unique_light_coordinates": 326,
+  "invalid_light_rows": 0,
+  "lights_source_available": true,
+  "regions": {
+    "ku": {
+      "name": "고려대 세종캠 주변",
+      "building_records": 1517,
+      "height_records": 398,
+      "light_rows": 199,
+      "unique_light_coordinates": 166
+    },
+    "hongik": {
+      "name": "홍익대 세종캠 주변",
+      "building_records": 659,
+      "height_records": 228,
+      "light_rows": 139,
+      "unique_light_coordinates": 110
+    },
+    "nongshim": {
+      "name": "농심국제관 뒤쪽 동네",
+      "building_records": 560,
+      "height_records": 132,
+      "light_rows": 71,
+      "unique_light_coordinates": 60
+    },
+    "suki": {
+      "name": "숙이네밥상 쪽 동네",
+      "building_records": 534,
+      "height_records": 152,
+      "light_rows": 62,
+      "unique_light_coordinates": 56
+    },
+    "seochang": {
+      "name": "서창해물칼국수 쪽 동네",
+      "building_records": 613,
+      "height_records": 228,
+      "light_rows": 103,
+      "unique_light_coordinates": 93
+    }
+  },
+  "region_counts_overlap": true,
+  "aoi_area_km2": 3.265,
+  "bbox_wgs84": [
+    127.27805733209433,
+    36.604323908020426,
+    127.29658233816967,
+    36.62657210387748
+  ],
+  "selection": "Individual SHP feature representative point in the convex hull of campus boundaries plus300m and requested landmark neighborhoods.",
+  "source_crs": "EPSG:5186",
+  "origin_xy": [
+    225719.4979011773,
+    446270.95180735376
+  ],
+  "origin_lonlat": [
+    127.2875,
+    36.6145
+  ],
+  "sources": {
+    "buildings": "https://www.vworld.kr/dtmk/dtmk_ntads_s002.do?svcCde=NA&dsId=18&sidoCd=36&fileGbnCd=AL",
+    "roads": "OpenStreetMap API, north/south bbox in raw filenames; ODbL",
+    "security_lights": "https://www.data.go.kr/tcs/dss/selectDpkDetailInfo.do?publicDataDetailPk=uddi%3A23159b59-1abe-481e-9e56-f4ffaed3859f",
+    "security_lights_reference_date": "2026-08-31",
+    "security_lights_sha256": "e7dc6990743abdd5adc5b3c53bdd367b756fd51f10168a277796fcb6ec0f8ecd"
+  },
+  "limits": "Flat terrain. Roof silhouettes simplified. Unknown heights only outlines. Lamp markers show XY only; no assumed pole height, output or on/off state."
+}

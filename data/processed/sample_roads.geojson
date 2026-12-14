@@ -1,0 +1,4484 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922322,
+            36.605833
+          ],
+          [
+            127.2922188,
+            36.6059112
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715428",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루2길",
+          "name:en": "Dolmaru 2-gil",
+          "name:ko": "돌마루2길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922188,
+            36.6059112
+          ],
+          [
+            127.2921966,
+            36.6060405
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715428",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루2길",
+          "name:en": "Dolmaru 2-gil",
+          "name:ko": "돌마루2길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921966,
+            36.6060405
+          ],
+          [
+            127.2921625,
+            36.6062393
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715428",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루2길",
+          "name:en": "Dolmaru 2-gil",
+          "name:ko": "돌마루2길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921625,
+            36.6062393
+          ],
+          [
+            127.2920997,
+            36.6066377
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715428",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루2길",
+          "name:en": "Dolmaru 2-gil",
+          "name:ko": "돌마루2길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920997,
+            36.6066377
+          ],
+          [
+            127.2920312,
+            36.6071473
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715428",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루2길",
+          "name:en": "Dolmaru 2-gil",
+          "name:ko": "돌마루2길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920312,
+            36.6071473
+          ],
+          [
+            127.2920204,
+            36.6072222
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715428",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루2길",
+          "name:en": "Dolmaru 2-gil",
+          "name:ko": "돌마루2길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920204,
+            36.6072222
+          ],
+          [
+            127.2920008,
+            36.6072832
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715428",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루2길",
+          "name:en": "Dolmaru 2-gil",
+          "name:ko": "돌마루2길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920008,
+            36.6072832
+          ],
+          [
+            127.2919842,
+            36.6073519
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715428",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루2길",
+          "name:en": "Dolmaru 2-gil",
+          "name:ko": "돌마루2길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.29141177986374,
+            36.6057
+          ],
+          [
+            127.2912988,
+            36.6059832
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715430",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루1길",
+          "name:en": "Dolmaru 1-gil",
+          "name:ko": "돌마루1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2912988,
+            36.6059832
+          ],
+          [
+            127.2911372,
+            36.6063514
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715430",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루1길",
+          "name:en": "Dolmaru 1-gil",
+          "name:ko": "돌마루1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2911372,
+            36.6063514
+          ],
+          [
+            127.2910686,
+            36.6065075
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715430",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루1길",
+          "name:en": "Dolmaru 1-gil",
+          "name:ko": "돌마루1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2912988,
+            36.6059832
+          ],
+          [
+            127.2917895,
+            36.6061318
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715431",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루4길",
+          "name:en": "Dolmaru 4-gil",
+          "name:ko": "돌마루4길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2917895,
+            36.6061318
+          ],
+          [
+            127.2920948,
+            36.6062198
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715431",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루4길",
+          "name:en": "Dolmaru 4-gil",
+          "name:ko": "돌마루4길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920948,
+            36.6062198
+          ],
+          [
+            127.2921625,
+            36.6062393
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715431",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루4길",
+          "name:en": "Dolmaru 4-gil",
+          "name:ko": "돌마루4길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921625,
+            36.6062393
+          ],
+          [
+            127.2922293,
+            36.6062694
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715431",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루4길",
+          "name:en": "Dolmaru 4-gil",
+          "name:ko": "돌마루4길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922293,
+            36.6062694
+          ],
+          [
+            127.2924315,
+            36.6063607
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715431",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루4길",
+          "name:en": "Dolmaru 4-gil",
+          "name:ko": "돌마루4길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2924315,
+            36.6063607
+          ],
+          [
+            127.2925985,
+            36.6064562
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715431",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루4길",
+          "name:en": "Dolmaru 4-gil",
+          "name:ko": "돌마루4길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2925985,
+            36.6064562
+          ],
+          [
+            127.2929915,
+            36.6066817
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715431",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루4길",
+          "name:en": "Dolmaru 4-gil",
+          "name:ko": "돌마루4길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2929915,
+            36.6066817
+          ],
+          [
+            127.2931029,
+            36.6067477
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715431",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루4길",
+          "name:en": "Dolmaru 4-gil",
+          "name:ko": "돌마루4길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2931029,
+            36.6067477
+          ],
+          [
+            127.2932,
+            36.60680524806518
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715431",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루4길",
+          "name:en": "Dolmaru 4-gil",
+          "name:ko": "돌마루4길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2911372,
+            36.6063514
+          ],
+          [
+            127.292062,
+            36.6066265
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715433",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루1길",
+          "name:en": "Dolmaru 1-gil",
+          "name:ko": "돌마루1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.292062,
+            36.6066265
+          ],
+          [
+            127.2920997,
+            36.6066377
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715433",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루1길",
+          "name:en": "Dolmaru 1-gil",
+          "name:ko": "돌마루1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2929915,
+            36.6066817
+          ],
+          [
+            127.2928988,
+            36.6073215
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715434",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루3길",
+          "name:en": "Dolmaru 3-gil",
+          "name:ko": "돌마루3길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2928988,
+            36.6073215
+          ],
+          [
+            127.29288580427827,
+            36.6074
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715434",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루3길",
+          "name:en": "Dolmaru 3-gil",
+          "name:ko": "돌마루3길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.29234853474291,
+            36.6074
+          ],
+          [
+            127.2921844,
+            36.6072578
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715436",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루5길",
+          "name:en": "Dolmaru 5-gil",
+          "name:ko": "돌마루5길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921844,
+            36.6072578
+          ],
+          [
+            127.2920312,
+            36.6071473
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715436",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루5길",
+          "name:en": "Dolmaru 5-gil",
+          "name:ko": "돌마루5길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920312,
+            36.6071473
+          ],
+          [
+            127.2919838,
+            36.6071063
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715436",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루5길",
+          "name:en": "Dolmaru 5-gil",
+          "name:ko": "돌마루5길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2919838,
+            36.6071063
+          ],
+          [
+            127.2914905,
+            36.6067306
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715436",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루5길",
+          "name:en": "Dolmaru 5-gil",
+          "name:ko": "돌마루5길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2914905,
+            36.6067306
+          ],
+          [
+            127.2913593,
+            36.6066618
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715436",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루5길",
+          "name:en": "Dolmaru 5-gil",
+          "name:ko": "돌마루5길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2913593,
+            36.6066618
+          ],
+          [
+            127.2911083,
+            36.6065302
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715436",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루5길",
+          "name:en": "Dolmaru 5-gil",
+          "name:ko": "돌마루5길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2911083,
+            36.6065302
+          ],
+          [
+            127.2910686,
+            36.6065075
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715436",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루5길",
+          "name:en": "Dolmaru 5-gil",
+          "name:ko": "돌마루5길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2925985,
+            36.6064562
+          ],
+          [
+            127.2925605,
+            36.6066951
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715441",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루6길",
+          "name:en": "Dolmaru 6-gil",
+          "name:ko": "돌마루6길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2925605,
+            36.6066951
+          ],
+          [
+            127.29243621885055,
+            36.6074
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "468715441",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루6길",
+          "name:en": "Dolmaru 6-gil",
+          "name:ko": "돌마루6길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.29083781162791,
+            36.6074
+          ],
+          [
+            127.2908368,
+            36.607313
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "472289689",
+        "tags": {
+          "highway": "residential",
+          "name": "내창1길",
+          "name:en": "Naechang 1-gil",
+          "name:ko": "내창1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2908368,
+            36.607313
+          ],
+          [
+            127.2908453,
+            36.6072004
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "472289689",
+        "tags": {
+          "highway": "residential",
+          "name": "내창1길",
+          "name:en": "Naechang 1-gil",
+          "name:ko": "내창1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2908453,
+            36.6072004
+          ],
+          [
+            127.2908786,
+            36.6070175
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "472289689",
+        "tags": {
+          "highway": "residential",
+          "name": "내창1길",
+          "name:en": "Naechang 1-gil",
+          "name:ko": "내창1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2908786,
+            36.6070175
+          ],
+          [
+            127.290928,
+            36.6068939
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "472289689",
+        "tags": {
+          "highway": "residential",
+          "name": "내창1길",
+          "name:en": "Naechang 1-gil",
+          "name:ko": "내창1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.290928,
+            36.6068939
+          ],
+          [
+            127.2909587,
+            36.6068278
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "472289689",
+        "tags": {
+          "highway": "residential",
+          "name": "내창1길",
+          "name:en": "Naechang 1-gil",
+          "name:ko": "내창1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2909587,
+            36.6068278
+          ],
+          [
+            127.2909685,
+            36.6068056
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "472289689",
+        "tags": {
+          "highway": "residential",
+          "name": "내창1길",
+          "name:en": "Naechang 1-gil",
+          "name:ko": "내창1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2909685,
+            36.6068056
+          ],
+          [
+            127.2909938,
+            36.6067487
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "472289689",
+        "tags": {
+          "highway": "residential",
+          "name": "내창1길",
+          "name:en": "Naechang 1-gil",
+          "name:ko": "내창1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2908786,
+            36.6070175
+          ],
+          [
+            127.2904,
+            36.606978412997556
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "472289692",
+        "tags": {
+          "highway": "residential",
+          "name": "내창2길",
+          "name:en": "Naechang 2-gil",
+          "name:ko": "내창2길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2904,
+            36.6063395838302
+          ],
+          [
+            127.2909978,
+            36.6066688
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "657116034",
+        "tags": {
+          "highway": "primary",
+          "lanes": "2",
+          "maxspeed": "80",
+          "name": "세종로",
+          "name:en": "Sejong-ro",
+          "name:ko": "세종로",
+          "oneway": "yes",
+          "ref": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2909978,
+            36.6066688
+          ],
+          [
+            127.2910612,
+            36.6067048
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "657116034",
+        "tags": {
+          "highway": "primary",
+          "lanes": "2",
+          "maxspeed": "80",
+          "name": "세종로",
+          "name:en": "Sejong-ro",
+          "name:ko": "세종로",
+          "oneway": "yes",
+          "ref": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2910612,
+            36.6067048
+          ],
+          [
+            127.2914081,
+            36.6068965
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "657116034",
+        "tags": {
+          "highway": "primary",
+          "lanes": "2",
+          "maxspeed": "80",
+          "name": "세종로",
+          "name:en": "Sejong-ro",
+          "name:ko": "세종로",
+          "oneway": "yes",
+          "ref": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2914081,
+            36.6068965
+          ],
+          [
+            127.2917044,
+            36.6071122
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "657116034",
+        "tags": {
+          "highway": "primary",
+          "lanes": "2",
+          "maxspeed": "80",
+          "name": "세종로",
+          "name:en": "Sejong-ro",
+          "name:ko": "세종로",
+          "oneway": "yes",
+          "ref": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2917044,
+            36.6071122
+          ],
+          [
+            127.2919842,
+            36.6073519
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "657116034",
+        "tags": {
+          "highway": "primary",
+          "lanes": "2",
+          "maxspeed": "80",
+          "name": "세종로",
+          "name:en": "Sejong-ro",
+          "name:ko": "세종로",
+          "oneway": "yes",
+          "ref": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2919842,
+            36.6073519
+          ],
+          [
+            127.29203111403508,
+            36.6074
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "657116034",
+        "tags": {
+          "highway": "primary",
+          "lanes": "2",
+          "maxspeed": "80",
+          "name": "세종로",
+          "name:en": "Sejong-ro",
+          "name:ko": "세종로",
+          "oneway": "yes",
+          "ref": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2904,
+            36.60598506367688
+          ],
+          [
+            127.2905781,
+            36.605955
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939978",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루1길",
+          "name:en": "Dolmaru 1-gil",
+          "name:ko": "돌마루1길",
+          "review": "no"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2905781,
+            36.605955
+          ],
+          [
+            127.2907405,
+            36.6059259
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939978",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루1길",
+          "name:en": "Dolmaru 1-gil",
+          "name:ko": "돌마루1길",
+          "review": "no"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2907405,
+            36.6059259
+          ],
+          [
+            127.29093,
+            36.6058632
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939978",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루1길",
+          "name:en": "Dolmaru 1-gil",
+          "name:ko": "돌마루1길",
+          "review": "no"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.29093,
+            36.6058632
+          ],
+          [
+            127.29121788187919,
+            36.6057
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939978",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루1길",
+          "name:en": "Dolmaru 1-gil",
+          "name:ko": "돌마루1길",
+          "review": "no"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2918189088729,
+            36.6057
+          ],
+          [
+            127.2919012,
+            36.6057254
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939979",
+        "tags": {
+          "highway": "residential",
+          "maxspeed": "30",
+          "maxspeed:type": "sign",
+          "name": "돌마루길",
+          "name:en": "Dolmaru-gil",
+          "name:ko": "돌마루길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2919012,
+            36.6057254
+          ],
+          [
+            127.2921619,
+            36.6058059
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939979",
+        "tags": {
+          "highway": "residential",
+          "maxspeed": "30",
+          "maxspeed:type": "sign",
+          "name": "돌마루길",
+          "name:en": "Dolmaru-gil",
+          "name:ko": "돌마루길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921619,
+            36.6058059
+          ],
+          [
+            127.2922322,
+            36.605833
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939979",
+        "tags": {
+          "highway": "residential",
+          "maxspeed": "30",
+          "maxspeed:type": "sign",
+          "name": "돌마루길",
+          "name:en": "Dolmaru-gil",
+          "name:ko": "돌마루길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922322,
+            36.605833
+          ],
+          [
+            127.2923053,
+            36.605861
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939979",
+        "tags": {
+          "highway": "residential",
+          "maxspeed": "30",
+          "maxspeed:type": "sign",
+          "name": "돌마루길",
+          "name:en": "Dolmaru-gil",
+          "name:ko": "돌마루길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2923053,
+            36.605861
+          ],
+          [
+            127.2925882,
+            36.6059695
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939979",
+        "tags": {
+          "highway": "residential",
+          "maxspeed": "30",
+          "maxspeed:type": "sign",
+          "name": "돌마루길",
+          "name:en": "Dolmaru-gil",
+          "name:ko": "돌마루길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2925882,
+            36.6059695
+          ],
+          [
+            127.292711,
+            36.6060165
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939979",
+        "tags": {
+          "highway": "residential",
+          "maxspeed": "30",
+          "maxspeed:type": "sign",
+          "name": "돌마루길",
+          "name:en": "Dolmaru-gil",
+          "name:ko": "돌마루길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.292711,
+            36.6060165
+          ],
+          [
+            127.2930609,
+            36.6062348
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939979",
+        "tags": {
+          "highway": "residential",
+          "maxspeed": "30",
+          "maxspeed:type": "sign",
+          "name": "돌마루길",
+          "name:en": "Dolmaru-gil",
+          "name:ko": "돌마루길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2930609,
+            36.6062348
+          ],
+          [
+            127.2932,
+            36.606324662718706
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939979",
+        "tags": {
+          "highway": "residential",
+          "maxspeed": "30",
+          "maxspeed:type": "sign",
+          "name": "돌마루길",
+          "name:en": "Dolmaru-gil",
+          "name:ko": "돌마루길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2932,
+            36.60586936449347
+          ],
+          [
+            127.2931441,
+            36.6058295
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939982",
+        "tags": {
+          "highway": "residential",
+          "lanes": "2",
+          "maxspeed": "40",
+          "maxspeed:type": "sign",
+          "name": "행복6길",
+          "name:en": "Haengbok 6-gil",
+          "name:ko": "행복6길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2931441,
+            36.6058295
+          ],
+          [
+            127.2929599,
+            36.6057189
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939982",
+        "tags": {
+          "highway": "residential",
+          "lanes": "2",
+          "maxspeed": "40",
+          "maxspeed:type": "sign",
+          "name": "행복6길",
+          "name:en": "Haengbok 6-gil",
+          "name:ko": "행복6길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2929599,
+            36.6057189
+          ],
+          [
+            127.29291500097561,
+            36.6057
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "676939982",
+        "tags": {
+          "highway": "residential",
+          "lanes": "2",
+          "maxspeed": "40",
+          "maxspeed:type": "sign",
+          "name": "행복6길",
+          "name:en": "Haengbok 6-gil",
+          "name:ko": "행복6길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2918974099856,
+            36.6074
+          ],
+          [
+            127.2917262,
+            36.6072536
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "775170353",
+        "tags": {
+          "highway": "primary",
+          "lanes": "2",
+          "maxspeed": "80",
+          "name": "세종로",
+          "name:en": "Sejong-ro",
+          "name:ko": "세종로",
+          "oneway": "yes",
+          "ref": "1",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2917262,
+            36.6072536
+          ],
+          [
+            127.2914653,
+            36.607046
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "775170353",
+        "tags": {
+          "highway": "primary",
+          "lanes": "2",
+          "maxspeed": "80",
+          "name": "세종로",
+          "name:en": "Sejong-ro",
+          "name:ko": "세종로",
+          "oneway": "yes",
+          "ref": "1",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2914653,
+            36.607046
+          ],
+          [
+            127.2909938,
+            36.6067487
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "775170353",
+        "tags": {
+          "highway": "primary",
+          "lanes": "2",
+          "maxspeed": "80",
+          "name": "세종로",
+          "name:en": "Sejong-ro",
+          "name:ko": "세종로",
+          "oneway": "yes",
+          "ref": "1",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2909938,
+            36.6067487
+          ],
+          [
+            127.2904,
+            36.60642494673767
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "775170353",
+        "tags": {
+          "highway": "primary",
+          "lanes": "2",
+          "maxspeed": "80",
+          "name": "세종로",
+          "name:en": "Sejong-ro",
+          "name:ko": "세종로",
+          "oneway": "yes",
+          "ref": "1",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2931441,
+            36.6058295
+          ],
+          [
+            127.2931545,
+            36.6057636
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777459724",
+        "tags": {
+          "highway": "residential",
+          "lane_markings": "no",
+          "maxspeed:type": "KR:urban",
+          "name": "행복5길",
+          "name:en": "Haengbok 5-gil",
+          "name:ko": "행복5길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2931545,
+            36.6057636
+          ],
+          [
+            127.29316543416422,
+            36.6057
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777459724",
+        "tags": {
+          "highway": "residential",
+          "lane_markings": "no",
+          "maxspeed:type": "KR:urban",
+          "name": "행복5길",
+          "name:en": "Haengbok 5-gil",
+          "name:ko": "행복5길",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2912087,
+            36.606688
+          ],
+          [
+            127.2915612,
+            36.606866
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777470412",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2915612,
+            36.606866
+          ],
+          [
+            127.2919529,
+            36.6071519
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777470412",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2919529,
+            36.6071519
+          ],
+          [
+            127.2919684,
+            36.607168
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777470412",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2919684,
+            36.607168
+          ],
+          [
+            127.2920204,
+            36.6072222
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777470412",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920204,
+            36.6072222
+          ],
+          [
+            127.2920835,
+            36.6072775
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777470413",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920835,
+            36.6072775
+          ],
+          [
+            127.2922110923057,
+            36.6074
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777470413",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2928988,
+            36.6073215
+          ],
+          [
+            127.2932,
+            36.60735862047676
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731465",
+        "tags": {
+          "highway": "service",
+          "service": "parking_aisle"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2904,
+            36.60622096428572
+          ],
+          [
+            127.2904906,
+            36.6062846
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456690",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2904906,
+            36.6062846
+          ],
+          [
+            127.2905523,
+            36.6063286
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456690",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2905523,
+            36.6063286
+          ],
+          [
+            127.2906285,
+            36.6064095
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456690",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2906285,
+            36.6064095
+          ],
+          [
+            127.2909187,
+            36.6065635
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456690",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2909187,
+            36.6065635
+          ],
+          [
+            127.2910204,
+            36.6066173
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456690",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2910204,
+            36.6066173
+          ],
+          [
+            127.2912712,
+            36.6067567
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456690",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2912712,
+            36.6067567
+          ],
+          [
+            127.291397,
+            36.6068212
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456690",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.291397,
+            36.6068212
+          ],
+          [
+            127.2914631,
+            36.6068674
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456690",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2914631,
+            36.6068674
+          ],
+          [
+            127.2915926,
+            36.6069528
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456690",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2915926,
+            36.6069528
+          ],
+          [
+            127.2916963,
+            36.6070374
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456690",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2916963,
+            36.6070374
+          ],
+          [
+            127.2919067,
+            36.6072092
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456690",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2912087,
+            36.606688
+          ],
+          [
+            127.2912712,
+            36.6067567
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456691",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2912087,
+            36.606688
+          ],
+          [
+            127.2911209,
+            36.6066394
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456692",
+        "tags": {
+          "bridge": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "layer": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2911209,
+            36.6066394
+          ],
+          [
+            127.2909567,
+            36.6065495
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456692",
+        "tags": {
+          "bridge": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "layer": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2909567,
+            36.6065495
+          ],
+          [
+            127.2909304,
+            36.6065526
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456693",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2909304,
+            36.6065526
+          ],
+          [
+            127.2909187,
+            36.6065635
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456693",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2911209,
+            36.6066394
+          ],
+          [
+            127.2909295,
+            36.6068356
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456694",
+        "tags": {
+          "bridge": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "layer": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2909295,
+            36.6068356
+          ],
+          [
+            127.2910263,
+            36.606886
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456695",
+        "tags": {
+          "bridge": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "layer": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2909295,
+            36.6068356
+          ],
+          [
+            127.2907847,
+            36.6067452
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456696",
+        "tags": {
+          "bridge": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "layer": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2910766,
+            36.6068906
+          ],
+          [
+            127.2910459,
+            36.6068693
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456697",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2910459,
+            36.6068693
+          ],
+          [
+            127.2909587,
+            36.6068278
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456697",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2909587,
+            36.6068278
+          ],
+          [
+            127.2907562,
+            36.606709
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456697",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2907562,
+            36.606709
+          ],
+          [
+            127.2905051,
+            36.6065828
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456698",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2905051,
+            36.6065828
+          ],
+          [
+            127.2904,
+            36.60654404943687
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456698",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.29178695110434,
+            36.6074
+          ],
+          [
+            127.2916859,
+            36.6073139
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456699",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2916859,
+            36.6073139
+          ],
+          [
+            127.2915788,
+            36.607227
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456699",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2915788,
+            36.607227
+          ],
+          [
+            127.2913955,
+            36.6071233
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456699",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2913955,
+            36.6071233
+          ],
+          [
+            127.2913228,
+            36.6070733
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456699",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2913228,
+            36.6070733
+          ],
+          [
+            127.2912201,
+            36.607
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456699",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2912201,
+            36.607
+          ],
+          [
+            127.2910766,
+            36.6068906
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456699",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2910263,
+            36.606886
+          ],
+          [
+            127.2910585,
+            36.606903
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456700",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2910585,
+            36.606903
+          ],
+          [
+            127.2910766,
+            36.6068906
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456700",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2910686,
+            36.6065075
+          ],
+          [
+            127.2910204,
+            36.6066173
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456702",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루1길",
+          "name:ko": "돌마루1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2910204,
+            36.6066173
+          ],
+          [
+            127.2909978,
+            36.6066688
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456703",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루1길",
+          "name:ko": "돌마루1길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2919067,
+            36.6072092
+          ],
+          [
+            127.2920008,
+            36.6072832
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456705",
+        "tags": {
+          "crossing": "marked",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920008,
+            36.6072832
+          ],
+          [
+            127.292078,
+            36.6073519
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800456705",
+        "tags": {
+          "crossing": "marked",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.292078,
+            36.6073519
+          ],
+          [
+            127.29212355334217,
+            36.6074
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800468655",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2904,
+            36.60652207950739
+          ],
+          [
+            127.2905573,
+            36.6065819
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800468692",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2905573,
+            36.6065819
+          ],
+          [
+            127.2909685,
+            36.6068056
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800468692",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2909685,
+            36.6068056
+          ],
+          [
+            127.2910844,
+            36.6068687
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800468692",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2910844,
+            36.6068687
+          ],
+          [
+            127.2912518,
+            36.607005
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800468692",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2912518,
+            36.607005
+          ],
+          [
+            127.2914144,
+            36.6071174
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800468692",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2914144,
+            36.6071174
+          ],
+          [
+            127.291602,
+            36.6072219
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800468692",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.291602,
+            36.6072219
+          ],
+          [
+            127.2917024,
+            36.607304
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800468692",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2917024,
+            36.607304
+          ],
+          [
+            127.29182030361446,
+            36.6074
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "800468692",
+        "tags": {
+          "highway": "cycleway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2932,
+            36.60627581610738
+          ],
+          [
+            127.2931164,
+            36.6062234
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "802414269",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2931164,
+            36.6062234
+          ],
+          [
+            127.2930049,
+            36.6061508
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "802414269",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2930049,
+            36.6061508
+          ],
+          [
+            127.2928985,
+            36.6060839
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "802414269",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2928985,
+            36.6060839
+          ],
+          [
+            127.2927872,
+            36.6060119
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "802414269",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2927872,
+            36.6060119
+          ],
+          [
+            127.292603,
+            36.605935
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "802414269",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.292603,
+            36.605935
+          ],
+          [
+            127.2923169,
+            36.6058173
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "802414269",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2923169,
+            36.6058173
+          ],
+          [
+            127.2923005,
+            36.6057953
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "802414269",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2923005,
+            36.6057953
+          ],
+          [
+            127.2923066,
+            36.6057525
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "802414269",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.29220071801241,
+            36.6057
+          ],
+          [
+            127.2922347,
+            36.6057099
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "824788670",
+        "tags": {
+          "bicycle": "designated",
+          "check_date:surface": "2024-04-29",
+          "cycleway:surface": "asphalt",
+          "foot": "designated",
+          "footway:surface": "asphalt",
+          "highway": "cycleway",
+          "segregated": "yes",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922347,
+            36.6057099
+          ],
+          [
+            127.2924405,
+            36.6057776
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "824788670",
+        "tags": {
+          "bicycle": "designated",
+          "check_date:surface": "2024-04-29",
+          "cycleway:surface": "asphalt",
+          "foot": "designated",
+          "footway:surface": "asphalt",
+          "highway": "cycleway",
+          "segregated": "yes",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2924405,
+            36.6057776
+          ],
+          [
+            127.292706,
+            36.6058911
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "824788670",
+        "tags": {
+          "bicycle": "designated",
+          "check_date:surface": "2024-04-29",
+          "cycleway:surface": "asphalt",
+          "foot": "designated",
+          "footway:surface": "asphalt",
+          "highway": "cycleway",
+          "segregated": "yes",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.292706,
+            36.6058911
+          ],
+          [
+            127.2931708,
+            36.6061777
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "824788671",
+        "tags": {
+          "bicycle": "designated",
+          "check_date:surface": "2024-04-25",
+          "cycleway:surface": "asphalt",
+          "foot": "designated",
+          "footway:surface": "asphalt",
+          "highway": "cycleway",
+          "segregated": "yes",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2931708,
+            36.6061777
+          ],
+          [
+            127.2932,
+            36.60619749203414
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "824788671",
+        "tags": {
+          "bicycle": "designated",
+          "check_date:surface": "2024-04-25",
+          "cycleway:surface": "asphalt",
+          "foot": "designated",
+          "footway:surface": "asphalt",
+          "highway": "cycleway",
+          "segregated": "yes",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.29258487811492,
+            36.6057
+          ],
+          [
+            127.2926211,
+            36.6057121
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "824788673",
+        "tags": {
+          "bicycle": "designated",
+          "check_date:surface": "2024-04-25",
+          "cycleway:surface": "asphalt",
+          "foot": "designated",
+          "footway:surface": "asphalt",
+          "highway": "cycleway",
+          "segregated": "yes",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2926211,
+            36.6057121
+          ],
+          [
+            127.2928918,
+            36.6058343
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "824788673",
+        "tags": {
+          "bicycle": "designated",
+          "check_date:surface": "2024-04-25",
+          "cycleway:surface": "asphalt",
+          "foot": "designated",
+          "footway:surface": "asphalt",
+          "highway": "cycleway",
+          "segregated": "yes",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2928918,
+            36.6058343
+          ],
+          [
+            127.2932,
+            36.60605069929597
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "824788673",
+        "tags": {
+          "bicycle": "designated",
+          "check_date:surface": "2024-04-25",
+          "cycleway:surface": "asphalt",
+          "foot": "designated",
+          "footway:surface": "asphalt",
+          "highway": "cycleway",
+          "segregated": "yes",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2929915,
+            36.6066817
+          ],
+          [
+            127.2930609,
+            36.6062348
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "824788674",
+        "tags": {
+          "highway": "residential",
+          "name": "돌마루3길",
+          "name:ko": "돌마루3길"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2904,
+            36.60662821144082
+          ],
+          [
+            127.2904602,
+            36.6066585
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "842153055",
+        "tags": {
+          "highway": "construction"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2904602,
+            36.6066585
+          ],
+          [
+            127.290928,
+            36.6068939
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "842153055",
+        "tags": {
+          "highway": "construction"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2932,
+            36.605978349047014
+          ],
+          [
+            127.2931025,
+            36.6059086
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "843993820",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2931025,
+            36.6059086
+          ],
+          [
+            127.2929278,
+            36.6057836
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "843993820",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2929278,
+            36.6057836
+          ],
+          [
+            127.292857,
+            36.6057406
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "843993820",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.292857,
+            36.6057406
+          ],
+          [
+            127.29274327012843,
+            36.6057
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "843993820",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922322,
+            36.605833
+          ],
+          [
+            127.2922425,
+            36.6057577
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "843993823",
+        "tags": {
+          "bridge:name": "침서교",
+          "bridge:name:ko": "침서교",
+          "highway": "residential",
+          "lanes": "2",
+          "name:ko-Latn": "침서교",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922425,
+            36.6057577
+          ],
+          [
+            127.29225451445623,
+            36.6057
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "843993824",
+        "tags": {
+          "bridge": "yes",
+          "bridge:name": "침서교",
+          "bridge:name:ko": "침서교",
+          "highway": "residential",
+          "lanes": "2",
+          "layer": "1",
+          "maxweight:signed": "no",
+          "name": "침서교",
+          "name:ko": "침서교",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.29199952051583,
+            36.6057
+          ],
+          [
+            127.292101,
+            36.6057315
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "846884523",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.292101,
+            36.6057315
+          ],
+          [
+            127.2921641,
+            36.6057455
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "846884523",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2907847,
+            36.6067452
+          ],
+          [
+            127.2907432,
+            36.6067217
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1035607255",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2907432,
+            36.6067217
+          ],
+          [
+            127.2907562,
+            36.606709
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1035607255",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2931936,
+            36.6061564
+          ],
+          [
+            127.2931708,
+            36.6061777
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1290617110",
+        "tags": {
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2932,
+            36.606150467153284
+          ],
+          [
+            127.2931936,
+            36.6061564
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1290617111",
+        "tags": {
+          "bridge": "yes",
+          "highway": "footway",
+          "layer": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.29220164884319,
+            36.6057
+          ],
+          [
+            127.2921967,
+            36.6057279
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1342413704",
+        "tags": {
+          "bridge": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "layer": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921967,
+            36.6057279
+          ],
+          [
+            127.2921641,
+            36.6057455
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1342413704",
+        "tags": {
+          "bridge": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "layer": "1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2923066,
+            36.6057525
+          ],
+          [
+            127.29231621591033,
+            36.6057
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1342413708",
+        "tags": {
+          "bridge": "yes",
+          "footway": "sidewalk",
+          "highway": "footway",
+          "layer": "1",
+          "surface": "asphalt"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.29125666841045,
+            36.6057
+          ],
+          [
+            127.2912813,
+            36.6057341
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1408494579",
+        "tags": {
+          "crossing": "uncontrolled",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921836,
+            36.6058977
+          ],
+          [
+            127.2922188,
+            36.6059112
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410396842",
+        "tags": {
+          "crossing": "uncontrolled",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922188,
+            36.6059112
+          ],
+          [
+            127.2922774,
+            36.6059336
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410396842",
+        "tags": {
+          "crossing": "uncontrolled",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922908,
+            36.6059157
+          ],
+          [
+            127.2923053,
+            36.605861
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410396843",
+        "tags": {
+          "crossing": "uncontrolled",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2923053,
+            36.605861
+          ],
+          [
+            127.2923169,
+            36.6058173
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410396843",
+        "tags": {
+          "crossing": "uncontrolled",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921603,
+            36.605851
+          ],
+          [
+            127.2921619,
+            36.6058059
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410396844",
+        "tags": {
+          "crossing": "uncontrolled",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921619,
+            36.6058059
+          ],
+          [
+            127.2921641,
+            36.6057455
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410396844",
+        "tags": {
+          "crossing": "uncontrolled",
+          "crossing:markings": "yes",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921124,
+            36.6062751
+          ],
+          [
+            127.2921162,
+            36.6063058
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414572",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921162,
+            36.6063058
+          ],
+          [
+            127.2920696,
+            36.6065784
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414572",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2919987,
+            36.6069967
+          ],
+          [
+            127.2920522,
+            36.606669
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414573",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920778,
+            36.6071162
+          ],
+          [
+            127.292186,
+            36.6063749
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414574",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.292186,
+            36.6063749
+          ],
+          [
+            127.2922197,
+            36.6063319
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414574",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920696,
+            36.6065784
+          ],
+          [
+            127.292062,
+            36.6066265
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414575",
+        "tags": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.292062,
+            36.6066265
+          ],
+          [
+            127.2920522,
+            36.606669
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414575",
+        "tags": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922351,
+            36.6062324
+          ],
+          [
+            127.2922064,
+            36.6062035
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414576",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922064,
+            36.6062035
+          ],
+          [
+            127.2922774,
+            36.6059336
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414576",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922774,
+            36.6059336
+          ],
+          [
+            127.2922908,
+            36.6059157
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414576",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.292092,
+            36.6061783
+          ],
+          [
+            127.2921363,
+            36.6061487
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414577",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921363,
+            36.6061487
+          ],
+          [
+            127.2921836,
+            36.6058977
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414577",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2921836,
+            36.6058977
+          ],
+          [
+            127.2921603,
+            36.605851
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414577",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922351,
+            36.6062324
+          ],
+          [
+            127.2922293,
+            36.6062694
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414578",
+        "tags": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2922293,
+            36.6062694
+          ],
+          [
+            127.2922197,
+            36.6063319
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414578",
+        "tags": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.292092,
+            36.6061783
+          ],
+          [
+            127.2920948,
+            36.6062198
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414579",
+        "tags": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2920948,
+            36.6062198
+          ],
+          [
+            127.2921124,
+            36.6062751
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1410414579",
+        "tags": {
+          "crossing": "unmarked",
+          "crossing:markings": "no",
+          "footway": "crossing",
+          "highway": "footway"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2932,
+            36.60600665380461
+          ],
+          [
+            127.2930853,
+            36.6059245
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1552059835",
+        "tags": {
+          "bicycle": "designated",
+          "foot": "designated",
+          "highway": "cycleway",
+          "incline": "up"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2930853,
+            36.6059245
+          ],
+          [
+            127.2931025,
+            36.6059086
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1552059836",
+        "tags": {
+          "bicycle": "designated",
+          "foot": "designated",
+          "highway": "cycleway"
+        }
+      }
+    }
+  ]
+}

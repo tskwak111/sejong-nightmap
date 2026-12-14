@@ -1,0 +1,135 @@
+{
+  "building_footprints": 2595,
+  "height_basis": {
+    "official_A16": 760,
+    "estimated_official_levels_times_3.1m": 233,
+    "assumed_mass_by_footprint_area_unverified": 1601,
+    "estimated_OSM_levels_times_3.1m": 1
+  },
+  "public_security_positions": 326,
+  "osm_fixtures": 1,
+  "observed_positioned_rows": 10,
+  "observed_support_assemblies": 8,
+  "observed_unpositioned_rows": 32,
+  "alias_observations_not_separate_geometry": 2,
+  "source_held_facilities": [
+    {
+      "id": "H-F10",
+      "hold": {
+        "active": true,
+        "rules": [
+          {
+            "active": true,
+            "status": "manual_position_candidate_not_accepted_independent_review",
+            "keys": [
+              "H-F10"
+            ],
+            "source_patterns": [],
+            "scope": "position_only_not_retraction_of_visible_attached_light",
+            "reason": "전주부착등과정상GIS기준점/산술은확인했으나사진낮은건물과지도2동유일대응및가린밑동확인불가. 제안점/18m타당성미확인으로현재좌표null유지.",
+            "correction_source_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/proposals/fixture-survey-next-0710/review-facility-HF10-0710.json",
+            "raw_proposal_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/proposals/fixture-survey-next-0710/H-F10-proposal.json",
+            "registered_at": "2026-10-27T22:26:50.535Z"
+          }
+        ],
+        "source_file": "data/raw/aside/overnight/objects/9271cebb9d47414775b5091d2eb8dbe5a323cbf912402911e7bbb006f2c6e1b9.json"
+      }
+    },
+    {
+      "id": "H-F13",
+      "hold": {
+        "active": true,
+        "rules": [
+          {
+            "active": true,
+            "status": "manual_position_candidate_not_accepted_independent_review",
+            "keys": [
+              "H-F13"
+            ],
+            "source_patterns": [],
+            "scope": "position_only_not_a_retraction_of_visible_fixture_existence",
+            "reason": "독립검토에서78표지/SAKAMO·GIS기준점·산술은확인했으나등밑동차량가림,사진붉은집과지도개별윤곽불확실로후보점및25m타당성미확인. 로빈/80등동일성도미확정. 활성좌표채택금지.",
+            "correction_source_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/proposals/fixture-survey-next-0634/review-facility-HF13-0634.json",
+            "raw_proposal_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_Q2qoOsQUYzyMpZgS/artifacts/jochiwon-overnight/proposals/fixture-survey-next-0634/H-F13-proposal.json",
+            "registered_at": "2026-10-27T21:51:44.479Z"
+          }
+        ],
+        "source_file": "data/raw/aside/overnight/objects/9271cebb9d47414775b5091d2eb8dbe5a323cbf912402911e7bbb006f2c6e1b9.json"
+      }
+    },
+    {
+      "id": "H-NEW-POLE-80-0241",
+      "hold": {
+        "active": true,
+        "rules": [
+          {
+            "active": true,
+            "review_key": "hongik-seop80-pole-visual-position",
+            "keys": [
+              "H-NEW-POLE-80-0241",
+              "H-NEW-SUPPORT-80-0241"
+            ],
+            "source_patterns": [
+              "seop80-pole",
+              "seop80_fixture"
+            ],
+            "status": "source_visual_claims_retracted_independent_review_pending",
+            "reason": "원관측자가픽셀을직접확인할수없었다고밝힘. 고은빌사진-도형정합,두시설의두뷰동일성/수동위치를독립검증전임시보류. 부모의기존단일화면외형비교를위치·두시점검증으로확대하지않음.",
+            "source_record_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_quFMggKNp7LLH4td/artifacts/seop80_fixture_mapping_0242.jsonl",
+            "candidate_position": {
+              "lon": 127.286707,
+              "lat": 36.617162
+            },
+            "registered_at": "2026-10-27T18:35:15.222Z"
+          }
+        ],
+        "source_file": "data/raw/aside/overnight/objects/9271cebb9d47414775b5091d2eb8dbe5a323cbf912402911e7bbb006f2c6e1b9.json"
+      }
+    },
+    {
+      "id": "H-NEW-POLE-86-0301",
+      "hold": {
+        "active": true,
+        "rules": [
+          {
+            "active": true,
+            "keys": [
+              "H-NEW-POLE-86-0301",
+              "H-NEW-SUPPORT-86-0301",
+              "H-NEW-SUPPORT-86-0301"
+            ],
+            "source_patterns": [
+              "seop86"
+            ],
+            "status": "retracted_coordinate_unusable",
+            "reason": "원관측자가도로측면·장소동정모순으로초기좌표와거리기반독립성주장을철회. v2좌표null,신규지지체미집계.",
+            "old_candidate_position": {
+              "lon": 127.286206,
+              "lat": 36.617653
+            },
+            "adopted_position": null,
+            "correction_source_absolute": "/Users/ss020/.aside/u/0/sessions/2026-10-28_quFMggKNp7LLH4td/artifacts/seop86_pole_correction_v2_0306.jsonl",
+            "registered_at": "2026-10-27T18:09:02.114Z"
+          }
+        ],
+        "source_file": "data/raw/aside/overnight/objects/9271cebb9d47414775b5091d2eb8dbe5a323cbf912402911e7bbb006f2c6e1b9.json"
+      }
+    }
+  ],
+  "terrain_elevation_min": 21.855302810668945,
+  "terrain_elevation_max": 197.6947479248047,
+  "terrain_source_resolution_m": 30,
+  "terrain_mesh_spacing_m": 10,
+  "vegetation_polygons": 388,
+  "procedural_tree_instances": 1667,
+  "road_segments": 3223,
+  "water_polygons": 9,
+  "limitations": [
+    "Ground is filtered30m DSM, not surveyed bare-earth terrain.",
+    "Unknown heights and most facades are provisional estimates.",
+    "Lamp height, arm direction, output and state are assumed.",
+    "OSM road widths are frequently assumed.",
+    "Vegetation instances within mapped polygons are procedural, not surveyed trees."
+  ],
+  "current_absent_source_features_excluded": 11
+}

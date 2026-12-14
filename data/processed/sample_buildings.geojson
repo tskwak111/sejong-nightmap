@@ -1,0 +1,2977 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2914574,
+              36.6062096
+            ],
+            [
+              127.2915889,
+              36.6062484
+            ],
+            [
+              127.2916452,
+              36.6061299
+            ],
+            [
+              127.2915111,
+              36.6060933
+            ],
+            [
+              127.2914574,
+              36.6062096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290421",
+        "name": "스타캐슬",
+        "height_m": 14.4,
+        "height_raw": "14.4",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "5",
+        "longitude": 127.29155065,
+        "latitude": 36.6061703,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290421",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "3",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루4길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "5",
+          "height": "14.4",
+          "name": "스타캐슬",
+          "name:en": "Star Castle",
+          "name:ko": "스타캐슬"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2912144,
+              36.606302
+            ],
+            [
+              127.2913545,
+              36.6063464
+            ],
+            [
+              127.2914303,
+              36.6061923
+            ],
+            [
+              127.2912546,
+              36.6061367
+            ],
+            [
+              127.2911902,
+              36.6062676
+            ],
+            [
+              127.2912144,
+              36.606302
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290422",
+        "name": "세종빌1",
+        "height_m": 12.35,
+        "height_raw": "12.35",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.2912888,
+        "latitude": 36.606249000000005,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290422",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "10-1",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "12.35",
+          "name": "세종빌1",
+          "name:en": "Sejongville 1",
+          "name:ko": "세종빌1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2912603,
+              36.6061168
+            ],
+            [
+              127.2914238,
+              36.6061602
+            ],
+            [
+              127.2914583,
+              36.6060761
+            ],
+            [
+              127.2912948,
+              36.6060328
+            ],
+            [
+              127.2912603,
+              36.6061168
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290423",
+        "name": "세종빌2",
+        "height_m": 10.15,
+        "height_raw": "10.15",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "3",
+        "longitude": 127.29135930000001,
+        "latitude": 36.606096475,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290423",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "1",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루4길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "3",
+          "height": "10.15",
+          "name": "세종빌2",
+          "name:en": "Sejongville 2",
+          "name:ko": "세종빌2"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2916359,
+              36.6062573
+            ],
+            [
+              127.2917731,
+              36.6062964
+            ],
+            [
+              127.2918249,
+              36.6061794
+            ],
+            [
+              127.2916877,
+              36.6061403
+            ],
+            [
+              127.2916359,
+              36.6062573
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290424",
+        "name": "영웅홈피스텔",
+        "height_m": 12.55,
+        "height_raw": "12.55",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.2917304,
+        "latitude": 36.60621835,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290424",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "5",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루4길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "12.55",
+          "name": "영웅홈피스텔",
+          "name:en": "Hero Homepagetel",
+          "name:ko": "영웅홈피스텔"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2917972,
+              36.6062979
+            ],
+            [
+              127.2918984,
+              36.6063273
+            ],
+            [
+              127.2919411,
+              36.6062327
+            ],
+            [
+              127.2918398,
+              36.6062033
+            ],
+            [
+              127.2917972,
+              36.6062979
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290425",
+        "name": "",
+        "height_m": 10.3,
+        "height_raw": "10.3",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "3",
+        "longitude": 127.291869125,
+        "latitude": 36.6062653,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290425",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "7",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루4길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "3",
+          "height": "10.3"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2919067,
+              36.6060922
+            ],
+            [
+              127.2919439,
+              36.6059949
+            ],
+            [
+              127.2917607,
+              36.6059497
+            ],
+            [
+              127.2917234,
+              36.6060471
+            ],
+            [
+              127.2919067,
+              36.6060922
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290426",
+        "name": "성현빌",
+        "height_m": 12.0,
+        "height_raw": "12",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.29183367499999,
+        "latitude": 36.606020975,
+        "osm_timestamp": "2026-10-24T14:52:33Z",
+        "source_url": "https://www.openstreetmap.org/way/777290426",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "6",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루4길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "12",
+          "name": "성현빌",
+          "name:ko": "성현빌"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2917004,
+              36.6060474
+            ],
+            [
+              127.2917541,
+              36.6059215
+            ],
+            [
+              127.2916173,
+              36.6058839
+            ],
+            [
+              127.2915635,
+              36.6060097
+            ],
+            [
+              127.2917004,
+              36.6060474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290427",
+        "name": "",
+        "height_m": 12.4,
+        "height_raw": "12.4",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.291658825,
+        "latitude": 36.605965625,
+        "osm_timestamp": "2026-10-24T14:52:33Z",
+        "source_url": "https://www.openstreetmap.org/way/777290427",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "2-1",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루4길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "12.4"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2914992,
+              36.6059918
+            ],
+            [
+              127.2915455,
+              36.6058839
+            ],
+            [
+              127.2914197,
+              36.6058491
+            ],
+            [
+              127.2913734,
+              36.605957
+            ],
+            [
+              127.2914992,
+              36.6059918
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290428",
+        "name": "",
+        "height_m": 14.7,
+        "height_raw": "14.7",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "5",
+        "longitude": 127.29145945,
+        "latitude": 36.60592045,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290428",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "2",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루4길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "5",
+          "height": "14.7"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2912364,
+              36.6059717
+            ],
+            [
+              127.2911,
+              36.6059352
+            ],
+            [
+              127.2911444,
+              36.6058283
+            ],
+            [
+              127.2912808,
+              36.6058648
+            ],
+            [
+              127.2912364,
+              36.6059717
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290429",
+        "name": "피렌체",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.2911904,
+        "latitude": 36.6059,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290429",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "3",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "name": "피렌체",
+          "name:ko": "피렌체"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2913988,
+              36.606349
+            ],
+            [
+              127.2915429,
+              36.606392
+            ],
+            [
+              127.2915893,
+              36.6062921
+            ],
+            [
+              127.2914452,
+              36.606249
+            ],
+            [
+              127.2913988,
+              36.606349
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290430",
+        "name": "서초빌딩",
+        "height_m": 11.1,
+        "height_raw": "11.1",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.29149405,
+        "latitude": 36.606320525,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290430",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "10-4",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "11.1",
+          "name": "서초빌딩",
+          "name:ko": "서초빌딩"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2915739,
+              36.6064029
+            ],
+            [
+              127.2917002,
+              36.60644
+            ],
+            [
+              127.2917495,
+              36.6063337
+            ],
+            [
+              127.2916232,
+              36.6062966
+            ],
+            [
+              127.2915739,
+              36.6064029
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290431",
+        "name": "미니빌딩",
+        "height_m": 11.1,
+        "height_raw": "11.1",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.29166169999999,
+        "latitude": 36.6063683,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290431",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "10-6",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "11.1",
+          "name": "미니빌딩",
+          "name:ko": "미니빌딩"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2917317,
+              36.6064504
+            ],
+            [
+              127.2917747,
+              36.6063544
+            ],
+            [
+              127.2918907,
+              36.6063879
+            ],
+            [
+              127.2918477,
+              36.6064839
+            ],
+            [
+              127.2917317,
+              36.6064504
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290432",
+        "name": "",
+        "height_m": 11.1,
+        "height_raw": "11.1",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.2918112,
+        "latitude": 36.60641915,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290432",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "10-8",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "11.1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2919282,
+              36.6065214
+            ],
+            [
+              127.2919495,
+              36.6064749
+            ],
+            [
+              127.2919306,
+              36.6064694
+            ],
+            [
+              127.2919111,
+              36.6064382
+            ],
+            [
+              127.2919309,
+              36.6063949
+            ],
+            [
+              127.2920867,
+              36.606441
+            ],
+            [
+              127.2920353,
+              36.606553
+            ],
+            [
+              127.2919282,
+              36.6065214
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290433",
+        "name": "영웅하우스",
+        "height_m": 13.15,
+        "height_raw": "13.15",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.29196747142858,
+        "latitude": 36.6064704,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290433",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "7",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루2길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "13.15",
+          "name": "영웅하우스",
+          "name:en": "Hero House",
+          "name:ko": "영웅하우스"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2913906,
+              36.6065486
+            ],
+            [
+              127.2914363,
+              36.6064534
+            ],
+            [
+              127.2911717,
+              36.6063714
+            ],
+            [
+              127.291126,
+              36.6064666
+            ],
+            [
+              127.2913906,
+              36.6065486
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290434",
+        "name": "세영오피스텔",
+        "height_m": 20.88,
+        "height_raw": "20.88",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "5",
+        "longitude": 127.29128115,
+        "latitude": 36.60646,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290434",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "2",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루5길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "5",
+          "height": "20.88",
+          "name": "세영오피스텔",
+          "name:ko": "세영오피스텔"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2915017,
+              36.606641
+            ],
+            [
+              127.2915498,
+              36.6065479
+            ],
+            [
+              127.2914327,
+              36.6065089
+            ],
+            [
+              127.2913846,
+              36.606602
+            ],
+            [
+              127.2915017,
+              36.606641
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290435",
+        "name": "세영빌딩",
+        "height_m": 23.26,
+        "height_raw": "23.26",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "6",
+        "longitude": 127.2914672,
+        "latitude": 36.60657495,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290435",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "2-1",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루5길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "6",
+          "height": "23.26",
+          "name": "세영빌딩",
+          "name:en": "Seyoung Building",
+          "name:ko": "세영빌딩"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2919964,
+              36.6067303
+            ],
+            [
+              127.2920351,
+              36.6066401
+            ],
+            [
+              127.2918609,
+              36.606592
+            ],
+            [
+              127.2918223,
+              36.6066822
+            ],
+            [
+              127.2919964,
+              36.6067303
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290436",
+        "name": "홈인레지던스",
+        "height_m": 15.7,
+        "height_raw": "15.7",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "5",
+        "longitude": 127.29192867500001,
+        "latitude": 36.60666115,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290436",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "9",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루2길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "5",
+          "height": "15.7",
+          "name": "홈인레지던스",
+          "name:en": "Home In Residence",
+          "name:ko": "홈인레지던스"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2915664,
+              36.6065819
+            ],
+            [
+              127.2916042,
+              36.6065031
+            ],
+            [
+              127.291696,
+              36.6065315
+            ],
+            [
+              127.2916582,
+              36.6066103
+            ],
+            [
+              127.2915664,
+              36.6065819
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290437",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.2916312,
+        "latitude": 36.6065567,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290437",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "10-5",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.29168,
+              36.6066195
+            ],
+            [
+              127.2917859,
+              36.6066518
+            ],
+            [
+              127.2918229,
+              36.6065736
+            ],
+            [
+              127.291717,
+              36.6065413
+            ],
+            [
+              127.29168,
+              36.6066195
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777290438",
+        "name": "크로바하우스",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29175144999999,
+        "latitude": 36.60659655,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777290438",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "10-7",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "name": "크로바하우스",
+          "name:en": "Clover House",
+          "name:ko": "크로바하우스"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2929492,
+              36.6072136
+            ],
+            [
+              127.2930097,
+              36.6072936
+            ],
+            [
+              127.2931664,
+              36.607328
+            ],
+            [
+              127.2932911,
+              36.6073051
+            ],
+            [
+              127.2933347,
+              36.6070184
+            ],
+            [
+              127.2932319,
+              36.6069953
+            ],
+            [
+              127.2931614,
+              36.6069211
+            ],
+            [
+              127.2929962,
+              36.6069049
+            ],
+            [
+              127.2929492,
+              36.6072136
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777470409",
+        "name": "조치원성결교회",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.293142575,
+        "latitude": 36.6071225,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777470409",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "19",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루4길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "name": "조치원성결교회",
+          "name:en": "Jochiwon Holiness Church",
+          "name:ko": "조치원성결교회",
+          "religion": "christian"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2914874,
+              36.6058001
+            ],
+            [
+              127.2915803,
+              36.6058235
+            ],
+            [
+              127.2916325,
+              36.6056901
+            ],
+            [
+              127.2914814,
+              36.605652
+            ],
+            [
+              127.2914446,
+              36.6056734
+            ],
+            [
+              127.2914294,
+              36.6057122
+            ],
+            [
+              127.2915135,
+              36.6057334
+            ],
+            [
+              127.2914874,
+              36.6058001
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731450",
+        "name": "강원빌",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29150987142857,
+        "latitude": 36.605726385714284,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777731450",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "2",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "name": "강원빌",
+          "name:ko": "강원빌"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2916187,
+              36.6058591
+            ],
+            [
+              127.2917549,
+              36.6058999
+            ],
+            [
+              127.2918313,
+              36.6057359
+            ],
+            [
+              127.2916951,
+              36.605695
+            ],
+            [
+              127.2916187,
+              36.6058591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731451",
+        "name": "",
+        "height_m": 4.7,
+        "height_raw": "4.7",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "1",
+        "longitude": 127.291725,
+        "latitude": 36.605797475,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777731451",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "21",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "commercial",
+          "building:levels": "1",
+          "height": "4.7"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2919629,
+              36.6061442
+            ],
+            [
+              127.2920616,
+              36.6061614
+            ],
+            [
+              127.2920967,
+              36.6061408
+            ],
+            [
+              127.2921009,
+              36.6061252
+            ],
+            [
+              127.2921275,
+              36.6060269
+            ],
+            [
+              127.2919843,
+              36.6060019
+            ],
+            [
+              127.2919578,
+              36.6060996
+            ],
+            [
+              127.2919742,
+              36.6061025
+            ],
+            [
+              127.2919629,
+              36.6061442
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731452",
+        "name": "",
+        "height_m": 5.2,
+        "height_raw": "5.2",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "1",
+        "longitude": 127.2920332375,
+        "latitude": 36.606100312500004,
+        "osm_timestamp": "2025-06-28T19:53:45Z",
+        "source_url": "https://www.openstreetmap.org/way/777731452",
+        "tags": {
+          "addr:housenumber": "3",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루4길",
+          "building": "commercial",
+          "building:levels": "1",
+          "height": "5.2"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2919159,
+              36.6063439
+            ],
+            [
+              127.2920583,
+              36.6063832
+            ],
+            [
+              127.2921066,
+              36.6062841
+            ],
+            [
+              127.2920602,
+              36.6062507
+            ],
+            [
+              127.2919673,
+              36.606224
+            ],
+            [
+              127.2919425,
+              36.6062818
+            ],
+            [
+              127.2919159,
+              36.6063439
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731453",
+        "name": "코너그레이",
+        "height_m": 12.95,
+        "height_raw": "12.95",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.29200846666667,
+        "latitude": 36.606294616666666,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777731453",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "5",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루2길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "12.95",
+          "name": "코너그레이",
+          "name:ko": "코너그레이"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2923853,
+              36.606581
+            ],
+            [
+              127.2925212,
+              36.6065946
+            ],
+            [
+              127.2925404,
+              36.6064716
+            ],
+            [
+              127.2924044,
+              36.606458
+            ],
+            [
+              127.2923853,
+              36.606581
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731454",
+        "name": "쿡노래연습장",
+        "height_m": 5.7,
+        "height_raw": "5.7",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "1",
+        "longitude": 127.292462825,
+        "latitude": 36.6065263,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777731454",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "3",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루6길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "commercial",
+          "building:levels": "1",
+          "height": "5.7",
+          "name": "쿡노래연습장",
+          "name:ko": "쿡노래연습장"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2917068,
+              36.6068375
+            ],
+            [
+              127.2919748,
+              36.6069088
+            ],
+            [
+              127.2920158,
+              36.6068093
+            ],
+            [
+              127.2917478,
+              36.6067381
+            ],
+            [
+              127.2917068,
+              36.6068375
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731455",
+        "name": "쌍용자동차 조치원서비스센터",
+        "height_m": 6.1,
+        "height_raw": "6.1",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "1",
+        "longitude": 127.2918613,
+        "latitude": 36.606823425,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777731455",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "10",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루5길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "yes",
+          "building:levels": "1",
+          "height": "6.1",
+          "name": "쌍용자동차 조치원서비스센터",
+          "name:en": "Ssangyong Motor Jochiwon Service Center",
+          "name:ko": "쌍용자동차 조치원서비스센터",
+          "shop": "car_repair"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2925504,
+              36.6063717
+            ],
+            [
+              127.2926333,
+              36.6062688
+            ],
+            [
+              127.2924888,
+              36.6061937
+            ],
+            [
+              127.2924504,
+              36.6062414
+            ],
+            [
+              127.2924856,
+              36.6062597
+            ],
+            [
+              127.292441,
+              36.606315
+            ],
+            [
+              127.2925504,
+              36.6063717
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731456",
+        "name": "드림하우스",
+        "height_m": 11.65,
+        "height_raw": "11.65",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.29250825000001,
+        "latitude": 36.60627505,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777731456",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "12",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루4길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "11.65",
+          "name": "드림하우스",
+          "name:en": "Dream House",
+          "name:ko": "드림하우스"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2926043,
+              36.606684
+            ],
+            [
+              127.2927656,
+              36.606699
+            ],
+            [
+              127.2927784,
+              36.6066101
+            ],
+            [
+              127.2926663,
+              36.6065558
+            ],
+            [
+              127.2926196,
+              36.6065783
+            ],
+            [
+              127.2926043,
+              36.606684
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731457",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29268683999999,
+        "latitude": 36.60662544,
+        "osm_timestamp": "2026-10-24T14:52:33Z",
+        "source_url": "https://www.openstreetmap.org/way/777731457",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "4",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루6길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2925733,
+              36.6068463
+            ],
+            [
+              127.2927649,
+              36.6068625
+            ],
+            [
+              127.2927833,
+              36.606723
+            ],
+            [
+              127.2925916,
+              36.6067068
+            ],
+            [
+              127.2925733,
+              36.6068463
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731458",
+        "name": "하늘아래우리집",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.292678275,
+        "latitude": 36.60678465,
+        "osm_timestamp": "2026-10-24T14:52:33Z",
+        "source_url": "https://www.openstreetmap.org/way/777731458",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "6",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루6길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "name": "하늘아래우리집",
+          "name:ko": "하늘아래우리집"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.292553,
+              36.6069776
+            ],
+            [
+              127.2927455,
+              36.6069934
+            ],
+            [
+              127.2927573,
+              36.6069015
+            ],
+            [
+              127.2925647,
+              36.6068856
+            ],
+            [
+              127.292553,
+              36.6069776
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731459",
+        "name": "홈인A",
+        "height_m": 12.03,
+        "height_raw": "12.03",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.292655125,
+        "latitude": 36.606939525,
+        "osm_timestamp": "2026-10-24T14:52:33Z",
+        "source_url": "https://www.openstreetmap.org/way/777731459",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "8",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루6길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "12.03",
+          "name": "홈인A",
+          "name:ko": "홈인A"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2925354,
+              36.6070951
+            ],
+            [
+              127.2927208,
+              36.6071085
+            ],
+            [
+              127.2927309,
+              36.6070183
+            ],
+            [
+              127.2925455,
+              36.6070049
+            ],
+            [
+              127.2925354,
+              36.6070951
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731460",
+        "name": "홈인B",
+        "height_m": 12.1,
+        "height_raw": "12.1",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.29263315,
+        "latitude": 36.6070567,
+        "osm_timestamp": "2026-10-24T14:52:33Z",
+        "source_url": "https://www.openstreetmap.org/way/777731460",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "8-1",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루6길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "12.1",
+          "name": "홈인B",
+          "name:ko": "홈인B"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2925084,
+              36.6072321
+            ],
+            [
+              127.2926778,
+              36.6072494
+            ],
+            [
+              127.2926947,
+              36.6071429
+            ],
+            [
+              127.2925253,
+              36.6071255
+            ],
+            [
+              127.2925084,
+              36.6072321
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731461",
+        "name": "파란채",
+        "height_m": 11.9,
+        "height_raw": "11.9",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.29260155,
+        "latitude": 36.607187475,
+        "osm_timestamp": "2026-10-24T14:52:33Z",
+        "source_url": "https://www.openstreetmap.org/way/777731461",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "10-1",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루6길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "11.9",
+          "name": "파란채",
+          "name:ko": "파란채"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2924857,
+              36.6073792
+            ],
+            [
+              127.2926624,
+              36.6073959
+            ],
+            [
+              127.2926774,
+              36.6072935
+            ],
+            [
+              127.2926812,
+              36.6072679
+            ],
+            [
+              127.2925045,
+              36.6072511
+            ],
+            [
+              127.2924857,
+              36.6073792
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731462",
+        "name": "예쁜어린이집",
+        "height_m": 13.45,
+        "height_raw": "13.45",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.29260224,
+        "latitude": 36.607317519999995,
+        "osm_timestamp": "2026-10-24T14:52:33Z",
+        "source_url": "https://www.openstreetmap.org/way/777731462",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "10",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루6길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "kindergarten",
+          "building:levels": "4",
+          "height": "13.45",
+          "name": "예쁜어린이집",
+          "name:ko": "예쁜어린이집"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2927383,
+              36.6071188
+            ],
+            [
+              127.2928694,
+              36.6071296
+            ],
+            [
+              127.2928805,
+              36.6070433
+            ],
+            [
+              127.2927494,
+              36.6070324
+            ],
+            [
+              127.2927383,
+              36.6071188
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731492",
+        "name": "럭스빌",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.2928094,
+        "latitude": 36.607081025,
+        "osm_timestamp": "2026-10-24T14:52:33Z",
+        "source_url": "https://www.openstreetmap.org/way/777731492",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "11",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루3길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "name": "럭스빌",
+          "name:ko": "럭스빌"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.292763,
+              36.6069916
+            ],
+            [
+              127.2928854,
+              36.6070053
+            ],
+            [
+              127.2928985,
+              36.6069299
+            ],
+            [
+              127.2927761,
+              36.6069162
+            ],
+            [
+              127.292763,
+              36.6069916
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731493",
+        "name": "",
+        "height_m": 14.0,
+        "height_raw": "14",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "5",
+        "longitude": 127.29283075000001,
+        "latitude": 36.60696075,
+        "osm_timestamp": "2026-10-24T14:52:33Z",
+        "source_url": "https://www.openstreetmap.org/way/777731493",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "9",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루3길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "5",
+          "height": "14"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2927943,
+              36.6068621
+            ],
+            [
+              127.2929146,
+              36.6068723
+            ],
+            [
+              127.2929234,
+              36.6068056
+            ],
+            [
+              127.2928031,
+              36.6067954
+            ],
+            [
+              127.2927943,
+              36.6068621
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731494",
+        "name": "",
+        "height_m": 14.0,
+        "height_raw": "14",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "5",
+        "longitude": 127.29285885,
+        "latitude": 36.60683385,
+        "osm_timestamp": "2026-10-24T14:52:33Z",
+        "source_url": "https://www.openstreetmap.org/way/777731494",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "7",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루3길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "5",
+          "height": "14"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2922669,
+              36.6059932
+            ],
+            [
+              127.2924198,
+              36.6060505
+            ],
+            [
+              127.2924731,
+              36.6059589
+            ],
+            [
+              127.2923479,
+              36.605912
+            ],
+            [
+              127.2923053,
+              36.6059273
+            ],
+            [
+              127.2922669,
+              36.6059932
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "777731497",
+        "name": "은행나무집",
+        "height_m": 13.5,
+        "height_raw": "13.5",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "4",
+        "longitude": 127.2923626,
+        "latitude": 36.60596838,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/777731497",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "2",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루2길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "building:levels": "4",
+          "height": "13.5",
+          "name": "은행나무집",
+          "name:en": "Ginkgo Tree House",
+          "name:ko": "은행나무집"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2906738,
+              36.6056709
+            ],
+            [
+              127.2906761,
+              36.60573
+            ],
+            [
+              127.2907195,
+              36.6057289
+            ],
+            [
+              127.2907229,
+              36.6058166
+            ],
+            [
+              127.2908381,
+              36.6058137
+            ],
+            [
+              127.2908324,
+              36.6056669
+            ],
+            [
+              127.2906738,
+              36.6056709
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1152878666",
+        "name": "유림빌라",
+        "height_m": 8.3,
+        "height_raw": "8.3",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29074379999999,
+        "latitude": 36.605737833333336,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/1152878666",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "1-5",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "height": "8.3",
+          "name": "유림빌라",
+          "name:ko": "유림빌라"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2919588,
+              36.6059255
+            ],
+            [
+              127.292005,
+              36.6058208
+            ],
+            [
+              127.2921643,
+              36.6058662
+            ],
+            [
+              127.2921181,
+              36.6059708
+            ],
+            [
+              127.2919588,
+              36.6059255
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1152878667",
+        "name": "브레드마마",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29206155,
+        "latitude": 36.605895825,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/1152878667",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "25",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "retail",
+          "indoor_seating": "yes",
+          "name": "브레드마마",
+          "name:en": "Bread Mama",
+          "name:ko": "브레드마마",
+          "opening_hours": "Mo-Su 08:00-23:00",
+          "outdoor_seating": "no",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "phone": "+82 44 862 6666",
+          "shop": "bakery",
+          "wheelchair": "yes"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.292944,
+              36.6063717
+            ],
+            [
+              127.2929613,
+              36.6062887
+            ],
+            [
+              127.2930035,
+              36.6062944
+            ],
+            [
+              127.2929862,
+              36.6063773
+            ],
+            [
+              127.292944,
+              36.6063717
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1152878668",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29297375,
+        "latitude": 36.606333025,
+        "osm_timestamp": "2023-03-09T11:04:00Z",
+        "source_url": "https://www.openstreetmap.org/way/1152878668",
+        "tags": {
+          "building": "yes"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2930542,
+              36.6064382
+            ],
+            [
+              127.2930621,
+              36.6063501
+            ],
+            [
+              127.2931304,
+              36.6063379
+            ],
+            [
+              127.2932149,
+              36.6063848
+            ],
+            [
+              127.2931317,
+              36.6064813
+            ],
+            [
+              127.2930542,
+              36.6064382
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1152878669",
+        "name": "킹덤빌딩",
+        "height_m": 12.1,
+        "height_raw": "12.1",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29311866,
+        "latitude": 36.60639846,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/1152878669",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "2",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루3길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "height": "12.1",
+          "name": "킹덤빌딩",
+          "name:en": "Kingdom Building",
+          "name:ko": "킹덤빌딩"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2922732,
+              36.6072165
+            ],
+            [
+              127.2921325,
+              36.6071325
+            ],
+            [
+              127.2921674,
+              36.6069318
+            ],
+            [
+              127.2923198,
+              36.6069488
+            ],
+            [
+              127.2922732,
+              36.6072165
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1342413701",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.292223225,
+        "latitude": 36.6070574,
+        "osm_timestamp": "2024-12-13T12:25:39Z",
+        "source_url": "https://www.openstreetmap.org/way/1342413701",
+        "tags": {
+          "building": "yes"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2909443,
+              36.6063718
+            ],
+            [
+              127.2909539,
+              36.6063215
+            ],
+            [
+              127.2910729,
+              36.6063361
+            ],
+            [
+              127.2910633,
+              36.6063863
+            ],
+            [
+              127.2909443,
+              36.6063718
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1342413710",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.2910086,
+        "latitude": 36.606353925,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/1342413710",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "9",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2908208,
+              36.6063585
+            ],
+            [
+              127.290837,
+              36.6062682
+            ],
+            [
+              127.2909324,
+              36.6062793
+            ],
+            [
+              127.2909162,
+              36.6063696
+            ],
+            [
+              127.2908208,
+              36.6063585
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1342413711",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.2908766,
+        "latitude": 36.6063189,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/1342413711",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "9",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2908951,
+              36.6062593
+            ],
+            [
+              127.2907805,
+              36.6062486
+            ],
+            [
+              127.2907935,
+              36.6061583
+            ],
+            [
+              127.2908761,
+              36.6061659
+            ],
+            [
+              127.2909049,
+              36.6061913
+            ],
+            [
+              127.2908951,
+              36.6062593
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1342413712",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29085002,
+        "latitude": 36.60620468,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/1342413712",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "7",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2909518,
+              36.6062869
+            ],
+            [
+              127.2909622,
+              36.6062345
+            ],
+            [
+              127.2910962,
+              36.6062517
+            ],
+            [
+              127.2910857,
+              36.6063041
+            ],
+            [
+              127.2909518,
+              36.6062869
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1342413713",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.291023975,
+        "latitude": 36.6062693,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/1342413713",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "7",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2911087,
+              36.6061689
+            ],
+            [
+              127.2909581,
+              36.6061475
+            ],
+            [
+              127.2909771,
+              36.6060612
+            ],
+            [
+              127.2911278,
+              36.6060826
+            ],
+            [
+              127.2911087,
+              36.6061689
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1342413714",
+        "name": "",
+        "height_m": 7.98,
+        "height_raw": "7.98",
+        "height_status": "osm_record_unverified",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.291042925,
+        "latitude": 36.60611505,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/1342413714",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "5",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "height": "7.98"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2906246,
+              36.6060934
+            ],
+            [
+              127.290641,
+              36.605976
+            ],
+            [
+              127.2907979,
+              36.6059901
+            ],
+            [
+              127.2907815,
+              36.6061075
+            ],
+            [
+              127.2906246,
+              36.6060934
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1342413715",
+        "name": "서정원룸",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29071125,
+        "latitude": 36.60604175,
+        "osm_timestamp": "2025-11-07T02:09:29Z",
+        "source_url": "https://www.openstreetmap.org/way/1342413715",
+        "tags": {
+          "addr:city": "세종특별자치시",
+          "addr:housenumber": "1-8",
+          "addr:postcode": "30018",
+          "addr:street": "돌마루1길",
+          "addr:subdistrict": "서창리",
+          "addr:town": "조치원읍",
+          "building": "residential",
+          "name": "서정원룸",
+          "name:en": "Seongjeong Won Room",
+          "name:ko": "서정원룸"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2906006,
+              36.6056651
+            ],
+            [
+              127.2906445,
+              36.6057947
+            ],
+            [
+              127.2904718,
+              36.6058311
+            ],
+            [
+              127.2904265,
+              36.6057026
+            ],
+            [
+              127.2906006,
+              36.6056651
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1420199295",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29053585,
+        "latitude": 36.605748375000005,
+        "osm_timestamp": "2025-08-05T14:53:20Z",
+        "source_url": "https://www.openstreetmap.org/way/1420199295",
+        "tags": {
+          "building": "yes"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2905546,
+              36.6073633
+            ],
+            [
+              127.2907419,
+              36.6073919
+            ],
+            [
+              127.2907614,
+              36.6073095
+            ],
+            [
+              127.2905741,
+              36.6072809
+            ],
+            [
+              127.2905546,
+              36.6073633
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1558520542",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.290658,
+        "latitude": 36.6073364,
+        "osm_timestamp": "2026-09-13T12:09:58Z",
+        "source_url": "https://www.openstreetmap.org/way/1558520542",
+        "tags": {
+          "building": "yes"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2904051,
+              36.6074423
+            ],
+            [
+              127.2905085,
+              36.6073958
+            ],
+            [
+              127.2904656,
+              36.6073342
+            ],
+            [
+              127.2903621,
+              36.6073807
+            ],
+            [
+              127.2904051,
+              36.6074423
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1558520545",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.290435325,
+        "latitude": 36.60738825,
+        "osm_timestamp": "2026-09-13T12:09:58Z",
+        "source_url": "https://www.openstreetmap.org/way/1558520545",
+        "tags": {
+          "building": "yes"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2904576,
+              36.6072082
+            ],
+            [
+              127.2907343,
+              36.6072362
+            ],
+            [
+              127.2907386,
+              36.6072089
+            ],
+            [
+              127.2907557,
+              36.6072106
+            ],
+            [
+              127.2907671,
+              36.6071381
+            ],
+            [
+              127.2904733,
+              36.6071084
+            ],
+            [
+              127.2904576,
+              36.6072082
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1558520550",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29065443333333,
+        "latitude": 36.607185066666666,
+        "osm_timestamp": "2026-09-13T12:09:58Z",
+        "source_url": "https://www.openstreetmap.org/way/1558520550",
+        "tags": {
+          "building": "yes"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2905663,
+              36.6070943
+            ],
+            [
+              127.2908171,
+              36.6071157
+            ],
+            [
+              127.2908279,
+              36.6070344
+            ],
+            [
+              127.2905771,
+              36.6070129
+            ],
+            [
+              127.2905663,
+              36.6070943
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1558520551",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29069709999999,
+        "latitude": 36.607064325,
+        "osm_timestamp": "2026-09-13T12:09:58Z",
+        "source_url": "https://www.openstreetmap.org/way/1558520551",
+        "tags": {
+          "building": "yes"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2903666,
+              36.606916
+            ],
+            [
+              127.2905381,
+              36.6069271
+            ],
+            [
+              127.2905515,
+              36.6067945
+            ],
+            [
+              127.290495,
+              36.6067908
+            ],
+            [
+              127.2904926,
+              36.6068142
+            ],
+            [
+              127.2903776,
+              36.6068067
+            ],
+            [
+              127.2903666,
+              36.606916
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "1559296553",
+        "name": "",
+        "height_m": null,
+        "height_raw": "",
+        "height_status": "missing",
+        "height_source": "",
+        "levels": "",
+        "longitude": 127.29047023333334,
+        "latitude": 36.60684155,
+        "osm_timestamp": "2026-09-16T12:08:05Z",
+        "source_url": "https://www.openstreetmap.org/way/1559296553",
+        "tags": {
+          "building": "yes"
+        }
+      }
+    }
+  ]
+}
